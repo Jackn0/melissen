@@ -1,0 +1,3 @@
+cover 12997 bins 495 total [4398023989324,4398069032652] / 4398046511104
+constant x1e9 [2475628047,2477410560]
+PASS ab boxes 6831 skipped 0 proved 3416 depth 18 trigonometric nodes 64118

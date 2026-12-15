@@ -1,0 +1,3 @@
+corner_gap {'split': 73, 'max_depth': 8, 'proved': 74} gap >= 1791232851 / 10^12
+malfatti {'split': 724, 'max_depth': 16, 'exterior': 90, 'proved': 635} gap >= 114621721 / 10^12
+bipyramid {'split': 664, 'max_depth': 12, 'proved': 650, 'exterior': 15} gap >= 41011920 / 10^12

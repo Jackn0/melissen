@@ -1,0 +1,16 @@
+m 1 all 1 trunks 0 by peeled size {0: 1} trunk_sha256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+m 2 all 3 trunks 0 by peeled size {0: 3} trunk_sha256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+m 3 all 13 trunks 1 by peeled size {0: 12, 3: 1} trunk_sha256 94fe6ce1037d26aeeb75f9abd499d452398a1de546532755a7c9fad3f330ba60
+m 4 all 68 trunks 6 by peeled size {0: 55, 3: 7, 4: 6} trunk_sha256 99302df9d164b218cd9fe4869404e0e6dd37a52c60a6ee6369adc515b079199a
+m 5 all 399 trunks 30 by peeled size {0: 273, 3: 42, 4: 54, 5: 30} trunk_sha256 a7c9fe059b2cd2a39c5be398d89055a6a6c51f80a9af80596cb0a69d925f9775
+m 6 all 2530 trunks 149 by peeled size {0: 1428, 3: 245, 4: 378, 5: 330, 6: 149} trunk_sha256 9a4acc3aed6904831fe220960ecc8a393d6ab28ea35cb88ba839976eb6abb78f
+m 7 all 16965 trunks 760 by peeled size {0: 7752, 3: 1428, 4: 2448, 5: 2640, 6: 1937, 7: 760} trunk_sha256 35a978ee6b8395d015304861a6de5f1b39d75275a90d2d8803cbfe41d1e0e3a9
+m 8 all 118668 trunks 3993 by peeled size {0: 43263, 3: 8379, 4: 15390, 5: 18810, 6: 17433, 7: 11400, 8: 3993} trunk_sha256 a61554773296716f82adfe665a19420b0bd2361e71b4929b1d04074039dacc3d
+PASS exact match 1 0
+PASS exact match 2 0
+PASS exact match 3 1
+PASS exact match 4 6
+PASS exact match 5 30
+PASS exact match 6 149
+PASS exact match 7 760
+PASS exact match 8 3993

@@ -1,0 +1,6 @@
+PASS 10 face radicals
+PASS shifted chain and side radical
+PASS coefficient formula for every projected address
+PASS six addresses with A<20
+PASS 512 boxes: [25508, 332567, 6919408728]
+PASS 32 finite blocks: [25181, 33564, 7040660]

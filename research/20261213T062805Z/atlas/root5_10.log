@@ -1,0 +1,2 @@
+start 5 5 10 12 0 12
+done 5 5 10 0 12 34.11 {'split': 224431, 'depth': 20, 'outside': 4537, 'y': 814, 'width': 18, 'size': 3241, 'area': 215833, 'graphs': 12}

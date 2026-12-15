@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六圆结果的证明核查</title><style>
+:root{--ink:#173733;--text:#243e3b;--link:#006454;--tint:#eef4f1;--edge:#dce6df;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:auto;background:var(--paper);color:var(--text);font:17px/1.88 system-ui,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,b,strong{color:var(--ink)}h1{font-size:clamp(27px,3.3vw,40px);line-height:1.4;margin:0 0 .25em;letter-spacing:-.02em}
+h2{border-top:1px solid var(--edge);padding-top:1.3em;font-size:25px;line-height:1.46;margin:2.2em 0 .9em}
+h3{font-size:20px;line-height:1.48;margin:1.55em 0 .6em}
+nav{max-width:1190px;margin:0 auto 40px;padding:21px 32px;font-size:14px;display:flex;align-items:center;flex-wrap:wrap;gap:16px;border-bottom:1px solid var(--edge)}
+nav a:first-child{margin-right:auto;color:var(--ink);font-weight:650}nav a{text-decoration:none}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#9d461e;text-decoration:underline}
+main{display:grid;grid-template-columns:230px minmax(0,825px);gap:60px;max-width:1190px;margin:0 auto 90px;padding:0 32px;align-items:start}
+aside{position:sticky;top:30px;font-size:14px;max-height:90vh;overflow:auto}
+aside p{font-weight:600;color:#64756c;margin:4px 0 11px}
+aside a{display:block;color:#34534e;text-decoration:none;border-left:2px solid var(--edge);padding:6px 13px;line-height:1.55}
+aside a:hover{border-color:#be693a}
+h1+p{color:#63746d;font-size:14px}
+p,ul,ol{margin:1.05em 0}li{margin:.55em 0}li::marker{color:#006454;font-weight:600}
+ul,ol{padding-left:1.55em}
+code,pre{font: .88em/1.6 "SFMono-Regular",Consolas,monospace}
+code{background:var(--tint);padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}pre{background:var(--tint);padding:12px 16px;overflow:auto}pre code{padding:0;font-size:1em}
+.wide{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;font-variant-numeric:tabular-nums}tr{border-bottom:1px solid var(--edge)}th,td{padding:10px 13px;text-align:left}th{background:var(--tint);white-space:nowrap}
+math{font-family:math,"STIX Two Math","Cambria Math","STIXGeneral","DejaVu Serif",serif;font-size:1.10em;color:#173733}mi[mathvariant=normal]{text-transform:none}math[display=block]{font-size:1.18em;margin:.35em auto;min-width:max-content}
+.equation{overflow-x:auto;overflow-y:hidden;max-width:100%;margin:1em 0;padding:8px;background:#f5f8f5;border-radius:6px}
+.entry{border-left:4px solid #146555;background:#f2f7f2;padding:15px 20px}
+footer{margin-top:45px;padding-top:14px;border-top:1px solid var(--edge);font-size:14px}
+footer a{margin-right:20px}
+@media(max-width:880px){main{display:block;padding:0 20px;margin-bottom:50px}nav{padding:18px 20px;margin-bottom:25px}aside{position:static;margin-bottom:28px}aside p{display:none}aside a{display:inline-block;padding:3px 8px;margin:3px;border:1px solid var(--edge);border-radius:5px;font-size:13px}body{font-size:16px}h2{font-size:21px}td{padding:8px}}
+@media print{aside,nav,footer{display:none}main{display:block;padding:0}body{font-size:11pt}h2,h3{break-after:avoid}table,.equation{break-inside:avoid}.equation{background:white}.wide,pre,.equation{overflow:visible}pre{white-space:pre-wrap}a{text-decoration:none;color:inherit}}
+</style></head>
+<body id="top"><nav><a href="index.html">← 六圆研究</a><a href="REPORT.html">数学报告</a><a href="REVIEW.html">证明核查</a><a href="README.html">复现</a><a href="layout.html">构造演示 ↗</a></nav>
+<main><aside><p>本文目录</p><a href="#sec1">1. 比对题意</a>
+<a href="#sec2">2. 上游与源文件</a>
+<a href="#sec3">3. 公理及编译声明</a>
+<a href="#sec4">4. 尝试推翻结论</a>
+<a href="#sec5">5. 前缀等价定理与精确程序</a>
+<a href="#sec6">6. 附加检查与局限</a></aside><article><h1>六圆结果的证明核查</h1>
+<p>2026 年 12 月 14 日 · 上海时间 · Linux x86-64 DSW · <a href="logs/version.log">Lean 4.34.1</a></p>
+<p><strong>结论</strong>　核查范围内没有发现五圆、六圆定理仍需要的外加数学假设。主定理涵盖每个非退化欧氏三角形以及 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>1</mn><mo>&#x02264;</mo><mi>n</mi><mo>&#x02264;</mo><mn>6</mn></mrow></math> 的全部贪心选择。下文记录的是本次研究内部的独立题面、重建、内核重放和额外程序复算，尚无第三方同行评议或第二套 Lean 内核核验。</p>
+<h2 id="sec1">1. 比对题意</h2>
+<p>单独阅读 <a href="Independent/Statement.lean">Statement.lean</a> 即可看到被证明的命题。该文件只导入 Mathlib，不导入圆填充工程。其 <code>Rule</code> 定义把当前候选量化为平面上任何一点 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>x</mi></mrow></math> 和任意实半径 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>s</mi><mo>&#x02265;</mo><mn>0</mn></mrow></math>。候选必须在三角形内，内部只需避开所有更早的圆。可以合法地与此前的圆以及边相切。没有要求它要为将来留出空间。</p>
+<div class="wide"><table>
+<thead>
+<tr>
+<th>可能出现的误读</th>
+<th>实际检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只比较角链或指定位置</td>
+<td>候选没有角链、相切、网格、朝向或特殊圆心要求。</td>
+</tr>
+<tr>
+<td>只证明已有贪心序列的上界，未证明存在</td>
+<td><code>melissen_through_six</code> 证明已有前缀可继续，<code>checked</code> 和 <code>positive_result</code> 都有存在量词。</td>
+</tr>
+<tr>
+<td>只需一种并列选法能达到最优</td>
+<td>对任意满足 <code>Rule</code> 的序列，比较者都是全体 <code>Feasible</code> 布局。补充定理还证明所有贪心序列的半径逐项相等。</td>
+</tr>
+<tr>
+<td>用零半径补足数量</td>
+<td><code>positive_result</code> 证明所选半径逐枚严格为正。竞争者允许零半径，所需上界更强。</td>
+</tr>
+<tr>
+<td>把索引顺序弄反</td>
+<td><code>indexed_equivalence</code> 显式处理倒序列表、按时间编号的前缀、集合成员和面积和。</td>
+</tr>
+<tr>
+<td>把归一化不等式直接当作欧氏面积</td>
+<td><code>exact_area</code> 乘回 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="normal">&#x003C0;</mi><msup><mi>R</mi><mn>2</mn></msup></mrow></math>，<code>comparison</code> 在原三角形比较 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mo>&#x02211;</mo><mi>i</mi></msub><mi mathvariant="normal">&#x003C0;</mi><msubsup><mi>r</mi><mi>i</mi><mn>2</mn></msubsup></mrow></math>。</td>
+</tr>
+<tr>
+<td>只覆盖特定角度或非对称形状</td>
+<td>输入只有 <code>AffineIndependent ℝ ![A,B,C]</code> 这一形状条件。参数可排序，等角边界也在覆盖内。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sec2">2. 上游与源文件</h2>
+<p>上游为 <a href="https://github.com/bence-hervay/malfatti/tree/30eb1dcb9c8e720dace16f857a967b0f4d967ed0">Bence Hervay 的 malfatti 固定提交</a>。<a href="logs/upstream-integrity.log">文件核验</a> 共 139 项。其 <a href="logs/upstream-audit.log">原生审查</a> 覆盖 133 个库源文件。另有 <a href="logs/replay-upstream.log">全部 133 个模块的重放清单</a> 和 <a href="logs/upstream-replay-status.log">结果</a>。</p>
+<p>本项目主定理直接或间接导入 188 个 <code>Six</code> 模块和 8 个 <code>Bridge</code> 模块，恰好等于主证明目录内全部 196 个模块。独立题面、等价性和补充结论另有 3 个模块。静态检查排查占位符、自设公理、绕过内核的求值命令和异常编译选项。主证明与独立模块的导入闭包不包括审查程序、图表生成脚本、Clarabel、网页或测试。</p>
+<ul>
+<li><a href="logs/verify.log">主验证完整输出</a> 记录了 <code>PASS verify.sh</code>。主证明第二次从空目录编译用时 320.14 秒，逐模块重放 342.77 秒。该次主验证使用已经编译并核对过的四圆上游。</li>
+<li><a href="logs/local-replay.log">196 个项目模块重放</a> 按实际模块名与源文件逐个比对。<a href="logs/indexed-replay.log">三个独立模块重放</a> 单独核查 <code>Statement</code>、<code>Review</code> 和 <code>Positive</code>。</li>
+<li><a href="logs/fresh-root.log">主定理空环境重放</a> 的 <code>leanchecker --fresh -v Six.Result</code> 返回 0，用时 1,527 秒。这次针对首次编译的根模块。当时部分自动生成文件禁用了样式检查，最终源文件去掉了该设置。最终源码另外在全新目录编译并逐模块重放。</li>
+<li>对 <a href="logs/fresh-indexed/indexed-fresh.log">Independent.Review</a> 的空环境内核重放已通过。该次运行中更新了正在执行的 shell 脚本，使外层脚本在重放成功后的收尾部分出现语法错误。<a href="logs/long.log">原始日志</a> 保留了这个问题。随后使用固定脚本重新编译独立题面和两个证明模块，并从空环境重放更强的 <code>Independent.Positive</code> 和全部导入。上海时间 19:19:05 开始，19:44:14 成功结束。脚本退出码为 0，前后 <a href="logs/final-checked/script.sha256">SHA-256</a> 一致。见 <a href="logs/final-checked/run.log">最终完整日志</a> 和 <a href="logs/final-checked/indexed-fresh.log">空环境重放记录</a>。</li>
+<li><a href="logs/isolated.log">只借用 Mathlib 的隔离重建</a> 过滤了所有已有的四圆与六圆模块搜索路径。从随附源码重编译 332 个模块用时 464.46 秒，连同 <a href="logs/isolated-upstream-audit.log">上游审查</a>、对照测试、<a href="logs/isolated-axioms.log">公理核查</a> 和 <a href="logs/isolated-inspect.log">依赖核对</a> 共用时 582.75 秒。两次得到的公理日志与编译声明核查日志分别逐字节一致。</li>
+</ul>
+<p>Lean 的 <code>leanchecker</code> 会重新检查编译产物里的声明。普通模式把每个模块的定义加回其导入环境，<code>--fresh</code> 从空内核环境开始重放指定模块的整个依赖闭包。二者都采用同一 Lean 版本。编译使用 Mathlib 缓存，没有声称从底层自行构建 Lean 或 Mathlib。</p>
+<h2 id="sec3">3. 公理及编译声明</h2>
+<p><a href="Audit.lean">Audit.lean</a> 查询主目录的 914 条公开引理和定理，以及选取的 3 条上游结论。<a href="logs/axioms.log">结果</a> 的数量和名称均匹配。917 条中 526 条使用全部三项标准公理，356 条只用 <code>propext</code>，30 条使用 <code>propext</code> 和 <code>Quot.sound</code>，1 条只用 <code>Quot.sound</code>，4 条不依赖公理。这里的数量仅指被列入查询的声明，不等同于 Lean 生成的所有内部声明。</p>
+<p>独立的 <a href="tests/inspect.lean">tests/inspect.lean</a> 在证明完成之后运行，审查六个命名空间里加载的 23,488 个声明。覆盖 <code>Six</code> 20,880 个、<code>Bridge</code> 146 个、<code>Independent</code> 34 个和上游的 2,428 个。上游独立载入整个库时会多一个 <code>Modules</code> 声明，完整上游的检查另见上节。</p>
+<ol>
+<li>没有自定义公理、项目自设的不透明常量、外部实现或不安全声明。19 个名称以 <code>_unsafe_rec</code> 结尾的编译器辅助函数被列出，它们是编译器生成的部分函数。审查读取定理正文，从主结论、精确面积与正半径结论追踪了工程里的 22,234 个声明，未发现这类函数进入依赖。</li>
+<li><code>IndexedPacking.checked</code> 的<strong>题面</strong>只在标准库之外引用 <code>TheoremThroughSix</code>、<code>Point</code>、<code>Claim</code>、<code>Rule</code>、<code>Feasible</code> 五个声明。该限制针对陈述，证明本身当然使用几何引理。</li>
+<li><code>melissen_through_six</code>、<code>exact_area</code>、<code>checked</code> 和 <code>positive_result</code> 的公理依赖均为 <code>propext</code>、<code>Classical.choice</code> 和 <code>Quot.sound</code>。证明不依赖 <code>sorryAx</code> 或求解器正确性公理。见 <a href="logs/inspect.log">编译后检查完整日志</a>。</li>
+</ol>
+<h2 id="sec4">4. 尝试推翻结论</h2>
+<ul>
+<li><strong>纯角链假设。</strong> 等边三角形的第五圆给出了直接检验。最大侧缝比下一枚角链圆大，面积公式已纳入两次侧缝机会。</li>
+<li><strong>第五圆并列陷阱。</strong> 允许第五圆圆心完全不同于给定候选。两枚备用圆的间距和严格内部相交的判据足以保证至少一处可用。</li>
+<li><strong>几何漏图。</strong> 接触图完备性来自扫描和刚性。外部程序独立用无序边集复现 109,958 个扫描状态，再逐个核对 16,564 个带编号终点到图目录的映射。未把枚举中每一项都视作可实现的几何图。</li>
+<li><strong>连续区域的边界。</strong> 主证明检查有理矩形的二分覆盖、域外判据、圆对、三面墙、面积插值和排序还原。空叶需要确实被排除。辅助圆数据只提供可验证的上界证据。</li>
+<li><strong>主动破坏输入。</strong> <a href="tests/Negative.lean">Negative.lean</a> 对五圆和六圆各取一个真实区域和终点。共 4 项正确输入须返回真，14 项错误输入须返回假，包括篡改半径、篡改横坐标、错误圆数、越界编号、错误排除和改动终点位图。<a href="logs/review.log">结果</a> 全部符合预期。</li>
+</ul>
+<h2 id="sec5">5. 前缀等价定理与精确程序</h2>
+<p>主证明以外的 <a href="Witness/Prefix.lean">Witness.Prefix</a> 单独在隔离重建的基础上编译。它不被 332 个核心和上游模块中的任何一个导入。其主结论将“满足逐步放入最大圆的规则”等价地改写为“可行且每个前缀都能达到给定的面积公式”。<a href="logs/prefix.log">该模块的内核重放</a> 与 <a href="logs/prefix-axioms.log">7 条公理查询</a> 均通过。</p>
+<p><a href="exact/solve.py">精确程序</a> 用有理数和实平方根保存数据，逐项复算上面的条件。对 613 组布局的 3,408 个前缀，包含接近退化和接近并列的例子，检查均通过。还测试了极小的根式差、相似缩放、数据篡改和顺序错误。把固定等边六圆的放入顺序全排列，720 种顺序中 12 种通过。另取关于对称轴反射后的布局，复核器也接受，未依赖构造器选择某一个指定圆心。见 <a href="logs/exact-tests.log">测试记录</a> 与 <a href="logs/exact-example.log">等边样例</a>。这些程序测试和实数准则的 Lean 证明具有不同的核查范围。</p>
+<h2 id="sec6">6. 附加检查与局限</h2>
+<p><a href="logs/crosscheck.log">独立整数与分数复算</a> 覆盖两类圆数的 1,815 个符号方案、1,114 棵证书树、12,820 个有效叶和 4,571 个排除叶。复算用卷积直接展开墙的多项式，用分数计算支撑平面。它逐一检查 51,280 项端点面积比较和 931,488 个斜墙系数。程序不导入任何枚举和优化生成器。</p>
+<p><a href="logs/regenerate.log">重新生成图表</a> 与当前 Lean 代码逐字节相同。<a href="logs/search-match.log">再次搜索</a> 的解压后数据也与原来一致。重新搜索只说明该环境的计算可复现。所有从整数测试到实数结论的逻辑由 Lean 检查。</p>
+<p><a href="logs/layout.log">演示测试</a> 检查了 30,029 个数值布局、无效边长、切换圆数和表格行数。<a href="logs/browser.log">离线浏览器测试</a> 在 1280 像素与 390 像素两个页面宽度上，检查了所有预设、无效输入、六种圆数、SVG 与 CSV 导出。浮点程序会舍入，极端尺度会拒绝演示。Lean 的定理对实数成立，并未形式化 JavaScript 执行、数值输出或浏览器绘图。</p>
+<p><strong>仍未解决的范围。</strong> 本次没有证明七圆及以上的全局最优性，没有证明所有最优布局都必须源自贪心，也没有声称圆心在并列时唯一。通用扫描、反向上界和有限编码都是证明部件，不能从它们单独推导出任意圆数的结论。</p><footer><a href="#top">回到顶部 ↑</a><a href="REVIEW.md">Markdown 源文</a></footer></article></main>
+</body></html>

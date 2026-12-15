@@ -1,0 +1,28 @@
+Mon, 14 Dec 2026 18:52:22 +0800
+Indexed statement and equivalence compiled
+Controls passed (4 true, 14 false)
+inspection passed
+'IndexedPacking.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.indexed_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.melissen_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.exact_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Independent.Statement
+replaying Independent.Review
+Starting fresh replay of the indexed theorem with dependencies
+replaying Independent.Review with --fresh
+Fresh kernel replay passed
+tools/review.sh: line 33: unexpected EOF while looking for matching `"'
+Mon, 14 Dec 2026 18:52:22 +0800
+Indexed statement and equivalence compiled
+Controls passed (4 true, 14 false)
+inspection passed
+'IndexedPacking.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.indexed_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.melissen_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.exact_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Independent.Statement
+replaying Independent.Review
+Starting fresh replay of the indexed theorem with dependencies
+replaying Independent.Review with --fresh
+Fresh kernel replay passed
+tools/review.sh: line 33: unexpected EOF while looking for matching `"'

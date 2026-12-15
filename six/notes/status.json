@@ -1,0 +1,80 @@
+{
+  "title": "三角形里的六圆贪心问题",
+  "domain": "mathematics",
+  "question": "在每一步都挑选剩余空间里最大的圆，能否同时让一至六圆的每个前缀都取得面积和的全局最大值？",
+  "knownBoundary": "对任意非退化三角形，每次选剩余空间中能放下的最大圆，放入 1 至 6 枚圆时，每一步的总面积都达到同数量布局的全局最大值。并列时可任意选。",
+  "blocker": "结论止于六圆。七圆及以上的最优性仍需证明。",
+  "status": "completed",
+  "proposedContribution": "五圆和六圆的无条件最优性，含任意并列选择与最优面积公式。",
+  "confidence": "主项目及上游共 332 个模块从源码重建。独立题面、正半径与面积定理已从空环境重放。补充的前缀等价定理单独重放通过。尚无第三方同行评议。",
+  "steps": [
+    [
+      "Lean 已通过",
+      "先找出每一步的最大圆",
+      "在三条角链之外，计入角链与三角形边之间的两个侧缝。",
+      "Six/Greedy.lean"
+    ],
+    [
+      "Lean 已通过",
+      "相切数恰好为 3n",
+      "对任意 n，正半径最优布局的全部接触都出现在扫描记录中。",
+      "Six/ExactTrace.lean"
+    ],
+    [
+      "Lean 已通过",
+      "用相交辅助圆给出上界",
+      "令最优布局沿背离辅助圆的方向小幅移动，利用最优性控制平方半径和。",
+      "Six/Reverse.lean"
+    ],
+    [
+      "Lean 已通过",
+      "接触图分类完备",
+      "五圆的 399 张图和六圆的 2,530 张图覆盖所有需要考虑的接触记录。",
+      "Six/Tab6/Exhaustive.lean"
+    ],
+    [
+      "Lean 已通过",
+      "用角链和侧缝构造上界",
+      "通过缩放和相交关系，符号构造处理了五圆 279 张图、六圆 1,536 张图。",
+      "Six/Symbolic.lean"
+    ],
+    [
+      "Lean 已通过",
+      "覆盖连续变化的三角形",
+      "对其余 1,114 张图，证明每次划分都完整，叶内每个形状都满足不等式。",
+      "Six/ProofTree.lean"
+    ],
+    [
+      "Lean 已通过",
+      "并列时可以任意选",
+      "摆下任意一个并列最大的第五圆后，始终还能摆下合适的第六圆。",
+      "Six/AllChoices.lean"
+    ],
+    [
+      "Lean 已通过",
+      "回到原三角形",
+      "每一步都能继续到六圆，任意前缀的面积和都能在同数量布局中取到最大值。",
+      "Six/Result.lean"
+    ],
+    [
+      "Lean 已通过",
+      "半径严格为正",
+      "任意两条同长贪心序列的半径逐项相等。该结论允许圆心不同。",
+      "Independent/Positive.lean"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "url": "https://armj.math.stonybrook.edu/html-articles/Files-2015-2024/16-47/",
+      "checkedAt": "2026-12-14",
+      "claim": "Ninjbat 关于三角形内圆盘面积和与贪心猜想的论文"
+    },
+    {
+      "kind": "repo",
+      "url": "https://github.com/bence-hervay/malfatti/tree/30eb1dcb9c8e720dace16f857a967b0f4d967ed0",
+      "checkedAt": "2026-12-14",
+      "claim": "Bence Hervay 的一至四圆全局上界与欧氏模型"
+    }
+  ]
+}

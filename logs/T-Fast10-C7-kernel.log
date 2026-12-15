@@ -1,0 +1,129 @@
+Begin T.Fast10.C7 Tue, 15 Dec 2026 05:55:27 +0800
+batch kernel replay T.Fast10.C7 96 modules 29 batches
+2026-12-15 05:57:52 4 3 117 144.6
+2026-12-15 05:57:58 2 4 251 150.3
+2026-12-15 05:58:00 0 3 141 151.9
+2026-12-15 05:58:24 1 3 57 176.7
+2026-12-15 05:58:48 3 5 457 200.8
+2026-12-15 05:59:46 5 3 90 113.4
+2026-12-15 06:00:13 6 4 227 134.8
+2026-12-15 06:00:17 7 3 144 112.4
+2026-12-15 06:00:45 8 4 543 116.5
+2026-12-15 06:01:20 9 4 947 94.3
+2026-12-15 06:01:48 11 4 236 91.7
+2026-12-15 06:02:05 10 4 155 112.7
+2026-12-15 06:02:31 13 3 375 71.4
+2026-12-15 06:02:38 12 4 311 112.5
+2026-12-15 06:03:08 14 4 440 79.1
+2026-12-15 06:03:21 15 3 204 75.4
+2026-12-15 06:03:52 17 4 293 74.8
+2026-12-15 06:03:53 16 3 78 81.9
+2026-12-15 06:04:25 19 3 87 64.3
+2026-12-15 06:04:28 18 4 242 80.2
+2026-12-15 06:05:16 21 4 467 82.9
+2026-12-15 06:05:17 20 4 407 84.5
+2026-12-15 06:05:38 23 3 620 70.5
+2026-12-15 06:05:39 22 3 192 73.5
+2026-12-15 06:06:19 24 2 118 62.5
+2026-12-15 06:06:21 26 2 223 42.2
+2026-12-15 06:06:26 25 2 112 48.1
+2026-12-15 06:06:54 28 1 17 33.5
+2026-12-15 06:06:56 27 3 137 36.9
+replaying T.Fast10.C7.Root7
+replaying T.Fast10.C7.Unit7_45654
+replaying T.Fast10.C7.Unit7_45734
+replaying T.Fast10.C7.Unit7_45767
+replaying T.Fast10.C7.Unit7_45797
+replaying T.Fast10.C7.Unit7_45820
+replaying T.Fast10.C7.Unit7_45830
+replaying T.Fast10.C7.Unit7_45840
+replaying T.Fast10.C7.Unit7_45846
+replaying T.Fast10.C7.Unit7_45849
+replaying T.Fast10.C7.Unit7_45875
+replaying T.Fast10.C7.Unit7_45913
+replaying T.Fast10.C7.Unit7_45947
+replaying T.Fast10.C7.Unit7_45970
+replaying T.Fast10.C7.Unit7_45999
+replaying T.Fast10.C7.Unit7_46020
+replaying T.Fast10.C7.Unit7_46042
+replaying T.Fast10.C7.Unit7_46071
+replaying T.Fast10.C7.Unit7_46078
+replaying T.Fast10.C7.Unit7_46081
+replaying T.Fast10.C7.Unit7_46084
+replaying T.Fast10.C7.Unit7_46102
+replaying T.Fast10.C7.Unit7_46131
+replaying T.Fast10.C7.Unit7_46152
+replaying T.Fast10.C7.Unit7_46164
+replaying T.Fast10.C7.Unit7_46178
+replaying T.Fast10.C7.Unit7_46181
+replaying T.Fast10.C7.Unit7_46191
+replaying T.Fast10.C7.Unit7_46195
+replaying T.Fast10.C7.Unit7_46201
+replaying T.Fast10.C7.Unit7_46208
+replaying T.Fast10.C7.Unit7_46214
+replaying T.Fast10.C7.Unit7_46240
+replaying T.Fast10.C7.Unit7_46261
+replaying T.Fast10.C7.Unit7_46286
+replaying T.Fast10.C7.Unit7_46313
+replaying T.Fast10.C7.Unit7_46324
+replaying T.Fast10.C7.Unit7_46339
+replaying T.Fast10.C7.Unit7_46360
+replaying T.Fast10.C7.Unit7_46370
+replaying T.Fast10.C7.Unit7_46390
+replaying T.Fast10.C7.Unit7_46399
+replaying T.Fast10.C7.Unit7_46501
+replaying T.Fast10.C7.Unit7_46547
+replaying T.Fast10.C7.Unit7_46578
+replaying T.Fast10.C7.Unit7_46591
+replaying T.Fast10.C7.Unit7_46645
+replaying T.Fast10.C7.Unit7_46692
+replaying T.Fast10.C7.Unit7_46719
+replaying T.Fast10.C7.Unit7_46764
+replaying T.Fast10.C7.Unit7_46778
+replaying T.Fast10.C7.Unit7_46793
+replaying T.Fast10.C7.Unit7_46800
+replaying T.Fast10.C7.Unit7_46840
+replaying T.Fast10.C7.Unit7_46851
+replaying T.Fast10.C7.Unit7_46858
+replaying T.Fast10.C7.Unit7_46877
+replaying T.Fast10.C7.Unit7_46928
+replaying T.Fast10.C7.Unit7_46942
+replaying T.Fast10.C7.Unit7_46971
+replaying T.Fast10.C7.Unit7_46983
+replaying T.Fast10.C7.Unit7_47021
+replaying T.Fast10.C7.Unit7_47032
+replaying T.Fast10.C7.Unit7_47058
+replaying T.Fast10.C7.Unit7_47098
+replaying T.Fast10.C7.Unit7_47146
+replaying T.Fast10.C7.Unit7_47207
+replaying T.Fast10.C7.Unit7_47283
+replaying T.Fast10.C7.Unit7_47323
+replaying T.Fast10.C7.Unit7_47475
+replaying T.Fast10.C7.Unit7_47547
+replaying T.Fast10.C7.Unit7_47583
+replaying T.Fast10.C7.Unit7_47620
+replaying T.Fast10.C7.Unit7_47645
+replaying T.Fast10.C7.Unit7_47757
+replaying T.Fast10.C7.Unit7_47823
+replaying T.Fast10.C7.Unit7_47856
+replaying T.Fast10.C7.Unit7_47880
+replaying T.Fast10.C7.Unit7_47914
+replaying T.Fast10.C7.Unit7_47949
+replaying T.Fast10.C7.Unit7_47972
+replaying T.Fast10.C7.Unit7_47999
+replaying T.Fast10.C7.Unit7_48024
+replaying T.Fast10.C7.Unit7_48038
+replaying T.Fast10.C7.Unit7_48043
+replaying T.Fast10.C7.Unit7_48064
+replaying T.Fast10.C7.Unit7_48075
+replaying T.Fast10.C7.Unit7_48092
+replaying T.Fast10.C7.Unit7_48105
+replaying T.Fast10.C7.Unit7_48120
+replaying T.Fast10.C7.Unit7_48125
+replaying T.Fast10.C7.Unit7_48133
+replaying T.Fast10.C7.Unit7_j0
+replaying T.Fast10.C7.Unit7_j1
+replaying T.Fast10.C7.Unit7_j2
+replaying T.Fast10.C7.Unit7_j5
+kernel batches OK T.Fast10.C7 96
+End T.Fast10.C7 Tue, 15 Dec 2026 06:06:56 +0800 exit=0 seconds=689

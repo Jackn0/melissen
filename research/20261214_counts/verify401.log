@@ -1,0 +1,7 @@
+side-gap addresses 104
+sorted triples 13467 max numerator 16765312 at (124, 130, 145) < 16777216
+PASS every triangle has at least 401 disks at this threshold
+side 32: 2412/4096 < z < 2413/4096, count 140
+side 33: 2341/4096 < z < 2342/4096, count 130
+side 33: 2341/4096 < z < 2342/4096, count 130
+PASS sides 32,33,33 have exactly 401 disks including the incircle

@@ -1,0 +1,10 @@
+0fdb1775d6fe133a207c161ced0d51ed107b464b6d935dafc2d94c734c46fa67 dg_5337_48_4.dat
+11960f18bcbb5d3e37c1ad9f362728e085f48d8bfbb3febecdbcf4a6aabcb99e dg_verify.py
+b8bf8a2543981e8ec2b64ab8e480fb0834821fea518bc14c3eaf381368208ecd dyadic.hpp
+c2d50b4c1e8b3aa5a6db651c7cd94378d35d09303d5d0becabe7fc94cf16dd4d dg_verify.cpp
+8cf7f03dc1e602af371df6e78deac8b801069cb3312a62065e412e94c6ce6a26 dg_tables.hpp
+fractions leaves 212 floor(1e14*I)= 187458641721403 floor(1e14*bI)= 100054612452528
+spline and shear 48 212
+integral floor_1e9 1874586417 times b floor_1e9 1000546124
+bits=42, split 33/64, table 8192, UBSan
+ok 48 8571393 4285697 41

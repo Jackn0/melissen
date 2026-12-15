@@ -1,0 +1,15 @@
+49d03c0fa2bbaea8faeee2dee1720c832a52e48ed308393537ce2ab2c9cb4880 prove.cpp
+b8bf8a2543981e8ec2b64ab8e480fb0834821fea518bc14c3eaf381368208ecd dyadic.hpp
+6bcb01b8ff22cf5b3e8fdb6535d09372a7e0d37addc50ea3e26b5f456cbfafdf univariate.py
+b6ed3060c24948ebe3432151af68de7e50a0efbffcc3027e3ef87248a4dde79d fit_5385_32_20.dat
+run python3 -B ./shear/univariate.py ./shear/fit_5385_32_20.dat
+spline and shear 32 184
+integral floor_1e9 1873645930 times b floor_1e9 1008886270
+bits 36
+run clang++ -O3 -std=c++17 -Wall -Wextra -ftrapv -fsanitize=undefined,implicit-integer-truncation -fno-sanitize-recover=all ./review/<temporary>/probe.cpp -o ./review/<temporary>/verify
+run ./review/<temporary>/verify 32 ./shear/fit_5385_32_20.dat
+ok 32 625859 312930 31
+bits 40
+run clang++ -O3 -std=c++17 -Wall -Wextra -ftrapv -fsanitize=undefined,implicit-integer-truncation -fno-sanitize-recover=all ./review/<temporary>/probe.cpp -o ./review/<temporary>/verify
+run ./review/<temporary>/verify 32 ./shear/fit_5385_32_20.dat
+ok 32 634183 317092 32

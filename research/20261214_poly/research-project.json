@@ -1,0 +1,40 @@
+{
+  "title": "Melissen 猜想与精确构造的复杂度",
+  "domain": "mathematics",
+  "question": "对有理坐标非退化三角形和任意正整数 N，能否在输入位长和 N 的多项式时间内输出全局最大面积的布局？",
+  "sources": [
+    {
+      "kind": "paper",
+      "url": "https://armj.math.stonybrook.edu/html-articles/Files-2015-2024/16-47/",
+      "checkedAt": "2026-12-14",
+      "claim": "Conjecture 1 说贪心解决最大面积问题。Conjecture 2 是另一个命题。"
+    },
+    {
+      "kind": "repo",
+      "url": "../20261213T062805Z/FINITE.md",
+      "checkedAt": "2026-12-14",
+      "claim": "上轮本地工作稿的接触与分解论证。"
+    },
+    {
+      "kind": "repo",
+      "url": "../20261213T062805Z/four/SECTORS.md",
+      "checkedAt": "2026-12-14",
+      "claim": "条带反演和角度方程。"
+    }
+  ],
+  "knownBoundary": "此前的有限验证和局部最优性不解决任意 N。",
+  "proposedContribution": "允许每个不可继续沿分离三角形拆分的块有多枚圆。用相同两障碍之间的可交换变换控制几何状态数。",
+  "scores": {
+    "significance": 5,
+    "tractability": 3,
+    "formalizability": 3,
+    "noveltyEvidence": 2
+  },
+  "status": "delivered",
+  "blocker": "尚不能证明全局最优解中超过常数大小的块总共有 O(log N) 枚圆。饱和与满接触不足以排除大块。",
+  "generalGoal": "unresolved",
+  "confidence": "手证工作稿。局部算术已验证，一般目标无结论。",
+  "result": "有理坐标，固定 B，预算 K 下的精确算法。理论位复杂度 2^{O_B(K)} (N+L)^{O_B(1)}。",
+  "report": "REPORT.md",
+  "verification": "REVIEW.md"
+}

@@ -1,0 +1,2 @@
+P_circle {'split': 126, 'max_depth': 10, 'exterior': 71, 'proved': 56} gap >= 622039855 / 10^12
+P_line {'split': 230, 'max_depth': 12, 'exterior': 132, 'proved': 99} gap >= 463696405 / 10^12

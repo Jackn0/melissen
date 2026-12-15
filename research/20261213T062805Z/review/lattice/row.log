@@ -1,0 +1,8 @@
+left 0 integer upper x1e6 289911
+left 1 integer upper x1e6 250212
+left 2 integer upper x1e6 293850
+PASS right
+PASS balance 0
+PASS balance 1
+PASS balance 2
+PASS weak: leaves 5 depth 3

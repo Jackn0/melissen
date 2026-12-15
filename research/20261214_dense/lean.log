@@ -1,0 +1,51 @@
+Lean (version 4.8.0, aarch64-apple-darwin, commit df668f00e6c0, Release)
+lean Margins.lean
+'phase0' does not depend on any axioms
+'phase1' does not depend on any axioms
+'phase2' does not depend on any axioms
+'phase3' does not depend on any axioms
+'phase4' does not depend on any axioms
+'phase5' does not depend on any axioms
+'phase6' does not depend on any axioms
+'phase7' does not depend on any axioms
+'phase8' does not depend on any axioms
+'phase9' does not depend on any axioms
+'phase10' does not depend on any axioms
+'phase11' does not depend on any axioms
+'phase12' does not depend on any axioms
+'phase13' does not depend on any axioms
+'phase14' does not depend on any axioms
+'phase15' does not depend on any axioms
+'phase16' does not depend on any axioms
+'phase17' does not depend on any axioms
+'phase18' does not depend on any axioms
+'phase19' does not depend on any axioms
+'phase20' does not depend on any axioms
+'phase21' does not depend on any axioms
+'phase22' does not depend on any axioms
+'phase23' does not depend on any axioms
+'phase24' does not depend on any axioms
+'phase25' does not depend on any axioms
+'phase26' does not depend on any axioms
+'phase27' does not depend on any axioms
+'phase28' does not depend on any axioms
+'phase29' does not depend on any axioms
+'phase30' does not depend on any axioms
+'phase31' does not depend on any axioms
+'phase32' does not depend on any axioms
+'phase33' does not depend on any axioms
+'phase34' does not depend on any axioms
+'phase35' does not depend on any axioms
+'phase36' does not depend on any axioms
+'phase37' does not depend on any axioms
+'phase38' does not depend on any axioms
+'phase39' does not depend on any axioms
+'phase40' does not depend on any axioms
+exit code 0
+lean Tail.lean
+'first_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pair_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'factors' does not depend on any axioms
+'secant_slack' does not depend on any axioms
+'small_angle_exponents' does not depend on any axioms
+exit code 0

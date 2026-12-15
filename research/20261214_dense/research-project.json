@@ -1,0 +1,25 @@
+{
+  "title": "双小底角圆填充与顶角处的面积变化",
+  "domain": "mathematics",
+  "date": "2026-12-14",
+  "question": "能否排除两枚大圆错位后由上方多层小圆抵消损失？",
+  "status": "delivered",
+  "generalGoal": "unresolved",
+  "sources": [
+    {"kind":"paper","url":"https://armj.math.stonybrook.edu/html-articles/Files-2015-2024/16-47/","checkedAt":"2026-12-14","claim":"Melissen 猜想的面积版本"},
+    {"kind":"repo","url":"../20261213T062805Z/search/L128.md","claim":"前期三切域比较"},
+    {"kind":"repo","url":"../20261214_structure/STRIP.md","claim":"前期平行条带严格收益差"}
+  ],
+  "scores":{"significance":5,"tractability":4,"formalizability":3,"noveltyEvidence":2},
+  "knownBoundary":"上轮仅给出 g_N ≥ R/128 的块大小统一界。一般三角形的既有贪心阈值是 R/8。",
+  "proposedContribution":"双小底角时的阈值贪心最优性，连续位置一阶比较，以及多层接触结构的小阈值估计。",
+  "confidence":"计算机辅助研究稿，算术部分复算通过，几何和上游论证未外审。",
+  "blocker":"角度界未显式化。极小阈值下仍缺接触结构、条带严格损失及三切空隙最优性。",
+  "report":"REPORT.md",
+  "verification":"REVIEW.md",
+  "results":[
+    {"file":"REPORT.md","scope":"双小角、g_N ≥ R/128","status":"研究稿"},
+    {"file":"ALL_PHASES.md","scope":"任意位置、所有 0<t<1 的一阶比较","status":"研究稿"},
+    {"file":"EXTENSION.md","scope":"特定接触序列、核心半径不低于阈值、位置不太偏斜、贪心后代","status":"研究稿"}
+  ]
+}

@@ -1,0 +1,4 @@
+OK 3 {'trunks': 1, 'split': 660, 'size': 23, 'total': 549, 'outside': 88, 'prefix': 1}
+OK 4 {'trunks': 7, 'split': 6984, 'outside': 452, 'prefix': 31, 'size': 415, 'total': 6069, 'add': 24}
+OK 5 {'trunks': 37, 'split': 54885, 'outside': 2392, 'prefix': 87, 'size': 3537, 'total': 48827, 'add': 79}
+OK 6 {'trunks': 186, 'split': 419068, 'outside': 10392, 'prefix': 384, 'size': 13493, 'total': 394762, 'add': 223}

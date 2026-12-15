@@ -1,0 +1,51 @@
+n 3 1
+first deep-link (60, 60, 60) -10 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+stats (60, 60, 60) {'deep-link': 1} smallest 0.01645085628217058
+first larger-all (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+first larger-one (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+first largest-facing (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+first largest-ratio (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+first largest-ratio-2 (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+first largest-ratio-3 (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+first larger-all-min (45, 45, 90) -0.029495375200035756 ((0, 1, 3), (0, 3, 4), (0, 4, 2), (2, 4, 5), (2, 5, 1), (1, 5, 3), (3, 5, 4))
+stats (45, 45, 90) {'deep-link': 1, 'larger-all': 1, 'larger-one': 1, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.14039630877785858
+stats (30, 60, 90) {'deep-link': 1, 'larger-all': 1, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.1744492881817432
+stats (10, 30, 140) {'deep-link': 1, 'larger-all': 1, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.4667368964972036
+stats (5, 15, 160) {'deep-link': 1, 'larger-all': 1, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.6465900165091509
+n 4 3
+stats (60, 60, 60) {'deep-link': 1} smallest 0.017834259105894645
+stats (45, 45, 90) {'deep-link': 3, 'larger-all': 2, 'larger-one': 2, 'largest-facing': 2, 'largest-ratio': 2, 'largest-ratio-2': 2, 'largest-ratio-3': 2, 'larger-all-min': 2} smallest 0.08805261218420002
+stats (30, 60, 90) {'deep-link': 3, 'larger-all': 1, 'larger-one': 1, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.07817703896109451
+stats (10, 30, 140) {'deep-link': 3, 'larger-all': 2, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.27028821844408624
+stats (5, 15, 160) {'deep-link': 3, 'larger-all': 2, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1, 'larger-all-min': 1} smallest 0.46725196123823576
+n 5 12
+stats (60, 60, 60) {'larger-all': 1, 'larger-one': 1, 'deep-link': 2, 'larger-all-min': 2, 'largest-facing': 1, 'largest-ratio': 1, 'largest-ratio-2': 1, 'largest-ratio-3': 1} smallest 0.01576628785144818
+stats (45, 45, 90) {'larger-all': 7, 'larger-one': 5, 'deep-link': 9, 'largest-facing': 6, 'largest-ratio': 4, 'largest-ratio-2': 6, 'largest-ratio-3': 4, 'larger-all-min': 6} smallest 0.028997534677042802
+first corner-link (30, 60, 90) -0.020743575789736957 ((0, 1, 3), (0, 3, 4), (0, 4, 5), (0, 5, 2), (2, 5, 6), (2, 6, 1), (1, 6, 3), (3, 6, 7), (3, 7, 4), (4, 7, 5), (5, 7, 6))
+stats (30, 60, 90) {'larger-all': 6, 'larger-one': 4, 'deep-link': 9, 'corner-link': 1, 'largest-ratio': 5, 'largest-ratio-2': 6, 'largest-ratio-3': 6, 'larger-all-min': 5, 'largest-facing': 3} smallest 0.04831737482962839
+stats (10, 30, 140) {'larger-all': 6, 'larger-one': 3, 'deep-link': 9, 'corner-link': 1, 'largest-ratio': 4, 'largest-ratio-2': 4, 'largest-ratio-3': 4, 'larger-all-min': 4, 'largest-facing': 3} smallest 0.15988556254301867
+stats (5, 15, 160) {'larger-all': 6, 'larger-one': 3, 'deep-link': 9, 'larger-all-min': 5, 'corner-link': 1, 'largest-ratio': 4, 'largest-ratio-2': 4, 'largest-ratio-3': 4, 'largest-facing': 3} smallest 0.19246297242465027
+n 6 52
+stats (60, 60, 60) {'corner-link': 1, 'larger-all': 5, 'larger-one': 4, 'largest-facing': 4, 'largest-ratio': 3, 'largest-ratio-2': 3, 'largest-ratio-3': 3, 'larger-all-min': 6, 'deep-link': 6} smallest 0.014861455388152756
+stats (45, 45, 90) {'corner-link': 4, 'larger-all': 27, 'larger-one': 15, 'largest-ratio-2': 22, 'largest-facing': 23, 'largest-ratio': 20, 'largest-ratio-3': 20, 'larger-all-min': 24, 'deep-link': 25} smallest 0.015997366519152845
+stats (30, 60, 90) {'corner-link': 5, 'larger-all': 26, 'larger-one': 15, 'deep-link': 26, 'larger-all-min': 23, 'largest-ratio': 20, 'largest-ratio-2': 21, 'largest-ratio-3': 21, 'largest-facing': 13} smallest 0.034996291504636456
+stats (10, 30, 140) {'corner-link': 5, 'larger-all': 29, 'larger-one': 11, 'deep-link': 25, 'larger-all-min': 21, 'largest-ratio': 22, 'largest-facing': 13, 'largest-ratio-2': 20, 'largest-ratio-3': 21} smallest 0.09323626673214758
+stats (5, 15, 160) {'corner-link': 5, 'larger-all': 26, 'larger-one': 9, 'deep-link': 23, 'largest-facing': 13, 'largest-ratio': 19, 'largest-ratio-2': 18, 'largest-ratio-3': 19, 'larger-all-min': 19} smallest 0.10487567635103856
+n 7 241
+stats (60, 60, 60) {'corner-link': 4, 'larger-all': 19, 'larger-one': 16, 'largest-facing': 19, 'largest-ratio': 15, 'largest-ratio-2': 16, 'largest-ratio-3': 16, 'larger-all-min': 23, 'deep-link': 15} smallest 0.014386811297415703
+stats (45, 45, 90) {'corner-link': 15, 'larger-all': 113, 'larger-one': 70, 'largest-ratio-2': 86, 'largest-ratio': 79, 'largest-ratio-3': 84, 'largest-facing': 89, 'larger-all-min': 99, 'deep-link': 81} smallest 0.011525792603331642
+stats (30, 60, 90) {'corner-link': 25, 'larger-all': 116, 'larger-one': 66, 'largest-ratio': 93, 'largest-ratio-2': 93, 'largest-ratio-3': 95, 'deep-link': 84, 'larger-all-min': 92, 'largest-facing': 56} smallest 0.027044732507486513
+stats (10, 30, 140) {'corner-link': 25, 'larger-all': 129, 'larger-one': 52, 'largest-ratio-2': 87, 'largest-ratio-3': 89, 'deep-link': 78, 'larger-all-min': 88, 'largest-ratio': 96, 'largest-facing': 55} smallest 0.050987202167520396
+stats (5, 15, 160) {'corner-link': 24, 'larger-all': 119, 'larger-one': 48, 'largest-ratio-2': 78, 'largest-ratio-3': 79, 'largest-facing': 54, 'largest-ratio': 82, 'deep-link': 72, 'larger-all-min': 79} smallest 0.05560340033779032
+n 8 1173
+stats (60, 60, 60) {'corner-link': 17, 'larger-all': 85, 'larger-one': 72, 'largest-facing': 82, 'largest-ratio': 61, 'largest-ratio-2': 69, 'largest-ratio-3': 63, 'larger-all-min': 97, 'deep-link': 46} smallest 0.01070010066963678
+stats (45, 45, 90) {'corner-link': 80, 'larger-all': 529, 'larger-one': 324, 'largest-ratio-2': 405, 'largest-ratio': 369, 'largest-ratio-3': 375, 'largest-facing': 390, 'larger-all-min': 454, 'deep-link': 285} smallest 0.009511808795848564
+stats (30, 60, 90) {'corner-link': 125, 'larger-all': 562, 'larger-one': 337, 'largest-ratio': 441, 'largest-ratio-2': 441, 'largest-ratio-3': 443, 'largest-facing': 283, 'deep-link': 290, 'larger-all-min': 464} smallest 0.020320360000668503
+stats (10, 30, 140) {'corner-link': 124, 'larger-all': 611, 'larger-one': 253, 'largest-ratio': 435, 'largest-ratio-2': 433, 'largest-ratio-3': 437, 'largest-facing': 258, 'deep-link': 264, 'larger-all-min': 427} smallest 0.043736908851590206
+stats (5, 15, 160) {'corner-link': 115, 'larger-all': 575, 'larger-one': 224, 'largest-ratio-2': 365, 'largest-ratio-3': 379, 'largest-facing': 243, 'largest-ratio': 365, 'deep-link': 243, 'larger-all-min': 382} smallest 0.04644633270862508
+n 9 5929
+stats (60, 60, 60) {'corner-link': 82, 'larger-all': 403, 'larger-one': 317, 'largest-facing': 390, 'largest-ratio': 299, 'largest-ratio-2': 319, 'largest-ratio-3': 309, 'larger-all-min': 446, 'deep-link': 158} smallest 0.007968716890284444
+stats (45, 45, 90) {'corner-link': 436, 'larger-all': 2651, 'larger-one': 1568, 'largest-ratio-2': 1946, 'largest-ratio': 1759, 'largest-ratio-3': 1867, 'largest-facing': 1863, 'larger-all-min': 2156, 'deep-link': 1034} smallest 0.006279227991182745
+stats (30, 60, 90) {'corner-link': 661, 'larger-all': 2826, 'larger-one': 1657, 'largest-ratio': 2171, 'largest-ratio-2': 2155, 'largest-ratio-3': 2200, 'largest-facing': 1399, 'deep-link': 1060, 'larger-all-min': 2248} smallest 0.01344553993240627
+stats (10, 30, 140) {'corner-link': 654, 'larger-all': 3078, 'larger-one': 1267, 'largest-ratio-2': 2126, 'largest-ratio-3': 2184, 'largest-ratio': 2187, 'largest-facing': 1281, 'deep-link': 943, 'larger-all-min': 2112} smallest 0.027247301078322517
+stats (5, 15, 160) {'corner-link': 602, 'larger-all': 2879, 'larger-one': 1116, 'largest-ratio-2': 1834, 'largest-ratio-3': 1873, 'largest-facing': 1180, 'largest-ratio': 1819, 'larger-all-min': 1859, 'deep-link': 838} smallest 0.03345069250190158

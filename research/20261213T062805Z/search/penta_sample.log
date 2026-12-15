@@ -1,0 +1,8 @@
+run 6 7 256 1
+passed 7/256 boxes 40 done 23 skip 3 iterations 2910162432 depth 2 sec 61.22
+run 25 26 256 0
+passed 26/256 boxes 12 done 10 skip 2 iterations 2286038176 depth 0 sec 47.71
+run 148 149 256 3
+passed 149/256 boxes 30 done 18 skip 3 iterations 437696608 depth 1 sec 9.08
+run 255 256 256 3
+passed 256/256 boxes 16 done 1 skip 13 iterations 35672608 depth 2 sec 0.72

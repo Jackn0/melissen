@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三角形内一至六圆的贪心最优性</title><style>
+:root{--ink:#173733;--text:#243e3b;--link:#006454;--tint:#eef4f1;--edge:#dce6df;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:auto;background:var(--paper);color:var(--text);font:17px/1.88 system-ui,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,b,strong{color:var(--ink)}h1{font-size:clamp(27px,3.3vw,40px);line-height:1.4;margin:0 0 .25em;letter-spacing:-.02em}
+h2{border-top:1px solid var(--edge);padding-top:1.3em;font-size:25px;line-height:1.46;margin:2.2em 0 .9em}
+h3{font-size:20px;line-height:1.48;margin:1.55em 0 .6em}
+nav{max-width:1190px;margin:0 auto 40px;padding:21px 32px;font-size:14px;display:flex;align-items:center;flex-wrap:wrap;gap:16px;border-bottom:1px solid var(--edge)}
+nav a:first-child{margin-right:auto;color:var(--ink);font-weight:650}nav a{text-decoration:none}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#9d461e;text-decoration:underline}
+main{display:grid;grid-template-columns:230px minmax(0,825px);gap:60px;max-width:1190px;margin:0 auto 90px;padding:0 32px;align-items:start}
+aside{position:sticky;top:30px;font-size:14px;max-height:90vh;overflow:auto}
+aside p{font-weight:600;color:#64756c;margin:4px 0 11px}
+aside a{display:block;color:#34534e;text-decoration:none;border-left:2px solid var(--edge);padding:6px 13px;line-height:1.55}
+aside a:hover{border-color:#be693a}
+h1+p{color:#63746d;font-size:14px}
+p,ul,ol{margin:1.05em 0}li{margin:.55em 0}li::marker{color:#006454;font-weight:600}
+ul,ol{padding-left:1.55em}
+code,pre{font: .88em/1.6 "SFMono-Regular",Consolas,monospace}
+code{background:var(--tint);padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}pre{background:var(--tint);padding:12px 16px;overflow:auto}pre code{padding:0;font-size:1em}
+.wide{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;font-variant-numeric:tabular-nums}tr{border-bottom:1px solid var(--edge)}th,td{padding:10px 13px;text-align:left}th{background:var(--tint);white-space:nowrap}
+math{font-family:math,"STIX Two Math","Cambria Math","STIXGeneral","DejaVu Serif",serif;font-size:1.10em;color:#173733}mi[mathvariant=normal]{text-transform:none}math[display=block]{font-size:1.18em;margin:.35em auto;min-width:max-content}
+.equation{overflow-x:auto;overflow-y:hidden;max-width:100%;margin:1em 0;padding:8px;background:#f5f8f5;border-radius:6px}
+.entry{border-left:4px solid #146555;background:#f2f7f2;padding:15px 20px}
+footer{margin-top:45px;padding-top:14px;border-top:1px solid var(--edge);font-size:14px}
+footer a{margin-right:20px}
+@media(max-width:880px){main{display:block;padding:0 20px;margin-bottom:50px}nav{padding:18px 20px;margin-bottom:25px}aside{position:static;margin-bottom:28px}aside p{display:none}aside a{display:inline-block;padding:3px 8px;margin:3px;border:1px solid var(--edge);border-radius:5px;font-size:13px}body{font-size:16px}h2{font-size:21px}td{padding:8px}}
+@media print{aside,nav,footer{display:none}main{display:block;padding:0}body{font-size:11pt}h2,h3{break-after:avoid}table,.equation{break-inside:avoid}.equation{background:white}.wide,pre,.equation{overflow:visible}pre{white-space:pre-wrap}a{text-decoration:none;color:inherit}}
+</style></head>
+<body id="top"><nav><a href="index.html">← 六圆研究</a><a href="REPORT.html">数学报告</a><a href="REVIEW.html">证明核查</a><a href="README.html">复现</a><a href="layout.html">构造演示 ↗</a></nav>
+<main><aside><p>本文目录</p><a href="#sec1">怎样查看结果</a>
+<a href="#sec2">用有理数边长计算精确布局</a>
+<a href="#sec3">复现主验证</a>
+<a href="#sec4">只借用已有 Mathlib 环境</a>
+<a href="#sec5">复查额外的前缀等价定理</a>
+<a href="#sec6">无须 Lean 的附加检查</a>
+<a href="#sec7">可选的数值搜索重现</a>
+<a href="#sec8">文件校验</a></aside><article><h1>三角形内一至六圆的贪心最优性</h1>
+<p><a href="index.html">研究总览</a> · <a href="output/pdf/Melissen-six.pdf">六页中文报告</a> · <a href="layout.html">交互构造</a> · <a href="REPORT.html">数学说明</a> · <a href="REVIEW.html">证明核查</a> · <a href="notes/log.md">逐轮记录</a></p>
+<p><strong>先看题面。</strong> <a href="Independent/Statement.lean">Independent/Statement.lean</a> 只导入 Mathlib。<code>Feasible</code> 规定闭圆盘位于三角形内、内部两两不交。<code>Rule</code> 在每一步与所有可再放的圆比较。<code>TheoremThroughSix</code> 要求每个非退化三角形、每个 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>1</mn><mo>&#x02264;</mo><mi>n</mi><mo>&#x02264;</mo><mn>6</mn></mrow></math> 都有这样的序列，且任意一条都能击败或追平全部合法布局。</p>
+<div class="wide"><table>
+<thead>
+<tr>
+<th>目的</th>
+<th>文件与定理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按放入时间正向编号的结果</td>
+<td><a href="Independent/Review.lean">Independent/Review.lean</a> 中的 <code>IndexedPacking.checked</code></td>
+</tr>
+<tr>
+<td>严格正半径与并列选择的半径序列相同</td>
+<td><a href="Independent/Positive.lean">Independent/Positive.lean</a> 中的 <code>IndexedPacking.positive_result</code></td>
+</tr>
+<tr>
+<td>每个贪心前缀都可继续</td>
+<td><a href="Six/Result.lean">Six/Result.lean</a> 中的 <code>MelissenBridge.PlaneProblem.melissen_through_six</code></td>
+</tr>
+<tr>
+<td>只引五圆或六圆</td>
+<td>同文件的 <code>melissen_five</code> 与 <code>melissen_six</code></td>
+</tr>
+<tr>
+<td>最大总面积及同数量任意竞争者的比较</td>
+<td>同文件的 <code>exact_area</code> 与 <code>comparison</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>可直接阅读 <a href="logs/statements.log">Lean 实际打印的定义、定理和公理</a>。对应命令保存在 <a href="tests/Statements.lean">tests/Statements.lean</a>。</p>
+<h3 id="sec1">怎样查看结果</h3>
+<p>解压后直接打开 <code>index.html</code> 或 <code>layout.html</code>。网页不需要联网。输入三个边长后选择圆数，可以查看一组圆心与半径并保存 SVG、CSV。网页是双精度演示，数学定理是 Lean 中的实数命题。</p>
+<h3 id="sec2">用有理数边长计算精确布局</h3>
+<p>只需 Python 3.9 或更新版本，无须安装数值库。命令的四个位置参数分别是 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>&#x0003D;</mo><mi>B</mi><mi>C</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x0003D;</mo><mi>C</mi><mi>A</mi><mo>&#x0002C;</mo><mi>c</mi><mo>&#x0003D;</mo><mi>A</mi><mi>B</mi></mrow></math> 和圆数 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi></mrow></math>。支持正整数、分数与有限小数。取 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi></mrow></math> 为原点，<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>B</mi></mrow></math> 在横轴正方向，<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi></mrow></math> 在上半平面。</p>
+<pre><code class="language-bash">python3 -B exact/solve.py 6 6 6 6
+python3 -B exact/solve.py 3 4 5 6 --output right-six.json
+python3 -B exact/solve.py --check right-six.json
+python3 -B exact/solve.py 11/2 16/3 7/4 5
+python3 -B exact/solve.py --check exact/equilateral.json
+python3 -B exact/test.py
+</code></pre>
+<p>输出给出每一枚圆的顺序、精确坐标和半径，最后一行面积表达式保留因子 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="normal">&#x003C0;</mi></mrow></math>。<code>--output</code> 仅创建新文件，避免覆盖已有数据。<code>--check</code> 重新计算三角形数域，逐一检验边距离、圆间距离、半径正性和各前缀面积，不调用构造过程。不能将双精度网页导出的 CSV 直接当作精确证书。</p>
+<p><a href="exact/equilateral.json">样例 JSON</a> 中，<code>radicands</code> 给出独立正平方根的被开方数。每个数的坐标是有理数字符串数组，下标从 0 开始。下标的二进制位指定需乘入哪些平方根，最低位对应第一个平方根。例如基底为 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">[</mo><mn>2</mn><mo>&#x0002C;</mo><mn>3</mn><mo stretchy="false">]</mo></mrow></math> 时，<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false">[</mo><mi>a</mi><mo>&#x0002C;</mo><mi>b</mi><mo>&#x0002C;</mo><mi>c</mi><mo>&#x0002C;</mo><mi>d</mi><mo stretchy="false">]</mo></mrow></math> 表示 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>&#x0002B;</mo><mi>b</mi><msqrt><mn>2</mn></msqrt><mo>&#x0002B;</mo><mi>c</mi><msqrt><mn>3</mn></msqrt><mo>&#x0002B;</mo><mi>d</mi><msqrt><mn>6</mn></msqrt></mrow></math>。<code>area_over_pi</code> 是总面积除以 <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="normal">&#x003C0;</mi></mrow></math>。输出量很大时，Python 的整数位数保护和机器资源可能限制可处理的输入长度。</p>
+<p><a href="Witness/Prefix.lean">核验准则</a> 和 <a href="exact/solve.py">Python 实现</a> 分开交付。Lean 单独证明了实数上的等价命题，未验证 Python 解释器和该程序的每一次执行。<a href="logs/exact-tests.log">精确测试记录</a> 给出测试规模。</p>
+<h3 id="sec3">复现主验证</h3>
+<p>建议保留原始 <code>logs/</code>，在解压副本中验证，重跑会更新同名记录。主验证使用 Bash、Python 3.9 或更新版本的标准库、Lean 4.34.1 及配套 Lake。通过 elan 运行时可用随附 <code>lean-toolchain</code> 选择工具链。首次获取 Mathlib 及依赖缓存通常需要网络和较大磁盘空间。无需安装优化求解器。</p>
+<p>在解压后的项目根目录运行</p>
+<pre><code class="language-bash">UPSTREAM=&quot;$PWD/vendor/malfatti&quot; bash verify.sh
+</code></pre>
+<p>仓库的版本见 <a href="https://github.com/bence-hervay/malfatti/tree/30eb1dcb9c8e720dace16f857a967b0f4d967ed0">固定提交</a> 和 <a href="licenses/NOTICE.md">许可证说明</a>。随附的 <code>vendor/malfatti</code> 只有证明和核查所需的源文件，不含已编译的 <code>.olean</code>。不指定 <code>UPSTREAM</code> 时，脚本沿用 <code>$HOME/.cache/melissen-lean-20261214/malfatti</code>，若不存在则下载固定的源码归档，并核对 SHA-256。</p>
+<p>已编译相同上游版本时，可以指向其含 <code>lean/</code> 的根目录，运行</p>
+<pre><code class="language-bash">UPSTREAM=/path/to/malfatti BUILD_JOBS=6 REPLAY_THREADS=4 bash verify.sh --local
+</code></pre>
+<p>本次 DSW 通过了此路径。<code>--local</code> 仅跳过上游构建，仍会校验上游源码哈希和编译声明。在新目录编译全部主证明模块，重放内核、核对公理，再单独编译并重放独立题面与补充定理，运行正反例控制测试。成功末行是 <code>PASS verify.sh</code>。减少 <code>BUILD_JOBS</code> 和 <code>REPLAY_THREADS</code> 可降低峰值内存。</p>
+<ul>
+<li>若要在空内核环境重放包含所有补充结论的导入闭包，给 <code>verify.sh</code> 增加 <code>--fresh</code>。这会重查 Lean 和 Mathlib 的大量声明，明显慢于逐模块重放。</li>
+<li>若要另外重放上游即便没有被主定理导入的模块，运行 <code>UPSTREAM=/path/to/malfatti bash tools/replay-upstream.sh</code>。</li>
+<li>已编译好的上游应使用正确的依赖版本。下方另给一种完全跳过预编译几何工程的复现方式。</li>
+</ul>
+<h3 id="sec4">只借用已有 Mathlib 环境</h3>
+<p>若已有 Mathlib 4.34.1 及本项目所需的依赖缓存，使用其 Lake 环境。从搜索路径剔除所有现成的四圆与六圆模块，直接从随附源码编译两个项目并审查声明。无需获取 malfatti 仓库。</p>
+<pre><code class="language-bash">export LEAN_PATH=&quot;$(cd /path/to/compiled-mathlib &amp;&amp; lake env printenv LEAN_PATH)&quot;
+BUILD_JOBS=6 python3 -uB tools/from_mathlib.py
+</code></pre>
+<p>如果上述路径使用的是已编译四圆工程的 <code>lean/</code> 目录也可以。脚本会移除含 <code>Definitions</code>、<code>Modules</code>、<code>Results</code>、<code>Six</code>、<code>Bridge</code> 及 <code>Independent</code> 的原有编译目录。最后可加 <code>--fresh</code> 来额外重放 <code>Independent.Positive</code>。这一脚本不调用 Python 分类生成器，编译依赖关系从 Lean 的 <code>import</code> 获取。</p>
+<h3 id="sec5">复查额外的前缀等价定理</h3>
+<p>完成上述任一重建后，在同一项目根目录运行下列一条命令。若使用了隔离重建，保留当时的 <code>LEAN_PATH</code> 即可。</p>
+<pre><code class="language-bash">bash tools/prefix.sh
+</code></pre>
+<p>如果沿用 <code>verify.sh</code> 的编译目录并使用附带的上游，可执行 <code>UPSTREAM="$PWD/vendor/malfatti" bash tools/prefix.sh</code>。若使用其他已编译上游，替换成相应路径。脚本将单独编译并重放 <code>Witness.Prefix</code>，比对 <a href="logs/prefix-axioms.log">7 条公理查询</a>。它是主证明之外的补充模块。</p>
+<h3 id="sec6">无须 Lean 的附加检查</h3>
+<pre><code class="language-bash">python3 -B tools/crosscheck.py
+bash tools/regenerate.sh
+node tests/layout.cjs
+</code></pre>
+<p>第一条命令独立枚举无序边集，验证每层状态、每个终点的重编号、符号方案，以及所有区域的整数和有理数不等式。第二条命令在新目录重建图表和分区 Lean 代码，比较文本。第三条命令可选，需要 Node.js，测试离线演示的数值与交互逻辑。这些检查不能替代 Lean 中对实数、所有放置方式和全域覆盖的证明。</p>
+<p>另在禁用网络请求的 Chromium 141 中，使用 <code>tests/browser.cjs</code> 验证了 1280 像素与 390 像素两种宽度的网页和文件导出。<a href="logs/browser.log">测试日志</a> 列出各页结果。若要重跑，需要 Playwright Core 1.56.1 和可执行的 Chromium，使用 <code>CHROMIUM=/path/to/chromium node tests/browser.cjs</code>。无需运行这些测试就可以离线使用交付网页。</p>
+<p>随附 HTML 均为成品。如需从 Markdown 重排版，<code>python3 -B tools/render.py</code> 使用 Python Markdown 3.8.2 和 latex2mathml 3.78.1 输出原生 MathML。研究总览由 <code>python3 -B tools/panel.py</code> 从本地状态生成。PDF 从同一份网页打印生成。可选脚本 <code>tools/print.cjs</code> 需要 Playwright Core，在 <code>CHROMIUM</code> 指定浏览器可执行路径，在 <code>MATH_FONT</code> 指定 Latin Modern Math 的 OTF 文件。中文版使用文泉驿微米黑字体。</p>
+<h3 id="sec7">可选的数值搜索重现</h3>
+<p>本次 DSW 的搜索使用 Python 3.12.13、NumPy 2.0.2、SciPy 1.13.1、Clarabel 0.11.1。在有相同依赖的环境中运行</p>
+<pre><code class="language-bash">mkdir -p .build/discovery/certs
+cp certs/catalog?.json .build/discovery/certs/
+(cd .build/discovery &amp;&amp; python3 -B ../../tools/generate.py)
+python3 -B tools/compare_search.py
+</code></pre>
+<p>不同浮点环境可能找出不同数据。<code>compare_search.py</code> 只核对解压后的数据是否逐字节相同，证明实际检查的是 <code>Six/Tab5</code> 和 <code>Six/Tab6</code> 内的整数项。若重新搜索，不要用未经核查的数据替换已验证的证明源码。</p>
+<h3 id="sec8">文件校验</h3>
+<p><code>sources.sha256</code> 固定 196 个主证明模块、<code>Audit.lean</code>、<code>lean-toolchain</code> 与上游清单。<code>upstream.sha256</code> 固定 139 个上游文件。交付时另生成 <code>DELIVERY.sha256</code>，覆盖独立题面、证明、文档、工具、历史日志和证书等。首次运行任何会重写日志的命令前，可在项目根目录运行 <code>shasum -a 256 -c DELIVERY.sha256</code> 或 <code>sha256sum -c DELIVERY.sha256</code>。校验用于发现文件差异，数学核验依靠重编译与内核重放。</p><footer><a href="#top">回到顶部 ↑</a><a href="README.md">Markdown 源文</a></footer></article></main>
+</body></html>

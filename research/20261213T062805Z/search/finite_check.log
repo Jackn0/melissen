@@ -1,0 +1,34 @@
+pi enclosure [3373259240,3373259616] / 1073741824
+0 ok=19 trials=25 events=3951 depth=3 margin-unit=225072
+1 ok=71 trials=94 events=15019 depth=3 margin-unit=65958
+2 ok=135 trials=179 events=28816 depth=3 margin-unit=65958
+3 ok=199 trials=264 events=42750 depth=3 margin-unit=65958
+4 ok=263 trials=349 events=56986 depth=3 margin-unit=65958
+5 ok=327 trials=434 events=71569 depth=3 margin-unit=65958
+6 ok=391 trials=519 events=86397 depth=3 margin-unit=65958
+7 ok=455 trials=604 events=101501 depth=3 margin-unit=65958
+8 ok=519 trials=689 events=116671 depth=3 margin-unit=65958
+9 ok=583 trials=774 events=132009 depth=3 margin-unit=65958
+10 ok=680 trials=903 events=155429 depth=4 margin-unit=37054
+11 ok=882 trials=1172 events=204828 depth=4 margin-unit=10747
+12 ok=1138 trials=1513 events=268797 depth=4 margin-unit=10747
+13 ok=1394 trials=1854 events=333681 depth=4 margin-unit=10747
+14 ok=1650 trials=2195 events=399047 depth=4 margin-unit=10747
+15 ok=1906 trials=2536 events=465175 depth=4 margin-unit=10747
+16 ok=2162 trials=2877 events=531961 depth=4 margin-unit=8786
+17 ok=2493 trials=3318 events=618531 depth=5 margin-unit=5731
+18 ok=2914 trials=3879 events=729483 depth=5 margin-unit=5226
+19 ok=3857 trials=5136 events=983315 depth=5 margin-unit=1772
+20 ok=4881 trials=6501 events=1261480 depth=5 margin-unit=1772
+21 ok=5905 trials=7866 events=1541818 depth=5 margin-unit=1772
+22 ok=6929 trials=9231 events=1824862 depth=5 margin-unit=1772
+23 ok=7953 trials=10596 events=2109000 depth=5 margin-unit=1772
+24 ok=8977 trials=11961 events=2394512 depth=5 margin-unit=1772
+25 ok=10061 trials=13406 events=2699208 depth=6 margin-unit=152
+26 ok=11898 trials=15855 events=3220545 depth=6 margin-unit=24
+27 ok=14179 trials=18896 events=3871806 depth=6 margin-unit=24
+28 ok=16658 trials=22201 events=4583063 depth=6 margin-unit=24
+29 ok=19287 trials=25706 events=5338976 depth=6 margin-unit=24
+30 ok=22114 trials=29475 events=6153761 depth=6 margin-unit=24
+31 ok=25181 trials=33564 events=7040660 depth=7 margin-unit=24
+PASSED every compact octahedral shape for t*d >= 1/48.

@@ -1,0 +1,7 @@
+compact t>=1/4 independent Bernstein grid Counter({'excluded': 7, 'max': 5, 'direct': 4})
+thin h<=1/80 all four Bernstein bounds
+rational endpoints PASS
+strip integral bends 271 affine upper leaves 45
+narrow Counter({'atoms': 33979847160, 'sweeps': 682325, 'boxes': 57600, 'pass': 242})
+broad Counter({'atoms': 44972709096, 'sweeps': 860095, 'boxes': 62693, 'pass': 1724, 'skip': 346})
+PASS

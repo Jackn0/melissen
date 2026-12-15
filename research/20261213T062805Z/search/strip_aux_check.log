@@ -1,0 +1,6 @@
+Strip integral, bins 24448 bends 271 max upper 0.6381189559264872
+Bernstein denominator -160*(x**2 + 1600)*(y**2 + 1600)*(x*y - 1600)*(x*y - 40*x - 40*y - 1600)**2
+Bernstein denominator 160*(x**2 + 1600)*(y + 40)**2*(y**2 + 1600)*(x*y - 1600)**2
+Bernstein denominator 160*(x + 40)**2*(x**2 + 1600)*(y**2 + 1600)*(x*y - 1600)**2
+Bernstein denominator 160*(x**2 + 1600)*(y**2 + 1600)*(x*y - 1600)**2
+thin factor lower 21.955976691613355

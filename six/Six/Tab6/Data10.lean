@@ -1,0 +1,9 @@
+import Six.Frontier
+
+set_option maxRecDepth 4096
+set_option maxHeartbeats 4000000
+namespace MelissenBridge.Coding.Tab6
+def b10_0 : Tree := (.join 202915592185688621056 (.join 184469129595545714688 (.leaf ⟨1,[],1970333426909184⟩) (.join 184469411061932490752 (.leaf ⟨2,[3,4],184469129595545714688⟩) (.leaf ⟨2,[3,4],184469411061932490752⟩))) (.join 221362617742964817920 (.leaf ⟨2,[3,4],202915592185688621056⟩) (.join 221362899209351593984 (.leaf ⟨2,[4,3],221362617742964817920⟩) (.leaf ⟨2,[4,3],221362899209351593984⟩))))
+def tab10 : Tree := b10_0
+
+end MelissenBridge.Coding.Tab6

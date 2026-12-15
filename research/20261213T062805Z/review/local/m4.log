@@ -1,0 +1,7 @@
+LARGE 4 0 ok=7973 attempts=10620 events=2250968 depth=5 margin-unit=208
+SMALL 4 0 low=10 high=36 n=1 lam=663610769 ok=158 attempts=168 boxes=8461 sweeps=99798 atoms=1896345656 depth=1 depth2=4 sec=35.3651
+LARGE 4 1 ok=8060 attempts=10736 events=2196209 depth=5 margin-unit=242
+SMALL 4 1 low=10 high=36 n=1 lam=253477132 ok=380 attempts=464 boxes=22873 sweeps=270604 atoms=4408278152 depth=2 depth2=4 sec=78.9521
+LARGE 4 2 ok=7319 attempts=9748 events=2064103 depth=5 margin-unit=237
+SMALL 4 2 low=10 high=36 n=1 lam=663610769 ok=158 attempts=168 boxes=8472 sweeps=99966 atoms=1902357200 depth=1 depth2=4 sec=31.194
+PASSED 4 0 3

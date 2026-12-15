@@ -1,0 +1,10 @@
+small h<=1/8, gains 64325403880737/171278991769600 > 178719343/536870912
+W symbolic and thin checks passed
+W prefix 1/17 1/10 M 8 numerator degree 196
+W prefix 1/10 1/6 M 4 numerator degree 116
+W prefix 1/6 1/4 M 2 numerator degree 82
+wide W, D 0 numerator degree 42
+wide W, D 1 numerator degree 28
+L chain identities passed
+W coverage leaves 130 13807 168336 16619859024
+PASS

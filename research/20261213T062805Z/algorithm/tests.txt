@@ -1,0 +1,114 @@
+Python 3.9.6
+test_345_and_all_gap_kinds (test_greedy.PackingTest) ... ok
+test_cached_bend_powers (test_greedy.PackingTest) ... ok
+test_chain_criterion (test_greedy.PackingTest) ... ok
+test_cli_input_and_replay (test_greedy.PackingTest) ... ok
+test_coverage_bounds (test_greedy.PackingTest) ... ok
+test_dependent_radicals (test_greedy.PackingTest) ... ok
+test_eighth_criterion (test_greedy.PackingTest) ... ok
+test_equilateral (test_greedy.PackingTest) ... ok
+test_exact_proof_scope (test_greedy.PackingTest) ... ok
+test_extreme_inputs (test_greedy.PackingTest) ... ok
+test_fifth_criterion (test_greedy.PackingTest) ... ok
+test_large_n (test_greedy.PackingTest) ... ok
+test_near_tie_requires_exact_decision (test_greedy.PackingTest) ... ok
+test_one_two_three (test_greedy.PackingTest) ... ok
+test_pi (test_greedy.PackingTest) ... ok
+test_prefix_certificate_edge (test_greedy.PackingTest) ... ok
+test_prefix_exact_equality (test_greedy.PackingTest) ... ok
+test_profile_power_floor (test_greedy.PackingTest) ... ok
+test_quarter_criterion (test_greedy.PackingTest) ... ok
+test_random_vertices (test_greedy.PackingTest) ... ok
+test_reject_bad_shapes_and_counts (test_greedy.PackingTest) ... ok
+test_reject_forgery (test_greedy.PackingTest) ... ok
+test_rigid_motions_and_permutations (test_greedy.PackingTest) ... ok
+test_sixth_criterion (test_greedy.PackingTest) ... ok
+test_symbolic_coordinate_verifier (test_greedy.PackingTest) ... ok
+test_wall_radical_bounds (test_greedy.PackingTest) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.620s
+
+OK
+Python 3.15.0
+test_345_and_all_gap_kinds (test_greedy.PackingTest.test_345_and_all_gap_kinds) ... ok
+test_cached_bend_powers (test_greedy.PackingTest.test_cached_bend_powers) ... ok
+test_chain_criterion (test_greedy.PackingTest.test_chain_criterion) ... ok
+test_cli_input_and_replay (test_greedy.PackingTest.test_cli_input_and_replay) ... ok
+test_coverage_bounds (test_greedy.PackingTest.test_coverage_bounds) ... ok
+test_dependent_radicals (test_greedy.PackingTest.test_dependent_radicals) ... ok
+test_eighth_criterion (test_greedy.PackingTest.test_eighth_criterion) ... ok
+test_equilateral (test_greedy.PackingTest.test_equilateral) ... ok
+test_exact_proof_scope (test_greedy.PackingTest.test_exact_proof_scope) ... ok
+test_extreme_inputs (test_greedy.PackingTest.test_extreme_inputs) ... ok
+test_fifth_criterion (test_greedy.PackingTest.test_fifth_criterion) ... ok
+test_large_n (test_greedy.PackingTest.test_large_n) ... ok
+test_near_tie_requires_exact_decision (test_greedy.PackingTest.test_near_tie_requires_exact_decision) ... ok
+test_one_two_three (test_greedy.PackingTest.test_one_two_three) ... ok
+test_pi (test_greedy.PackingTest.test_pi) ... ok
+test_prefix_certificate_edge (test_greedy.PackingTest.test_prefix_certificate_edge) ... ok
+test_prefix_exact_equality (test_greedy.PackingTest.test_prefix_exact_equality) ... ok
+test_profile_power_floor (test_greedy.PackingTest.test_profile_power_floor) ... ok
+test_quarter_criterion (test_greedy.PackingTest.test_quarter_criterion) ... ok
+test_random_vertices (test_greedy.PackingTest.test_random_vertices) ... ok
+test_reject_bad_shapes_and_counts (test_greedy.PackingTest.test_reject_bad_shapes_and_counts) ... ok
+test_reject_forgery (test_greedy.PackingTest.test_reject_forgery) ... ok
+test_rigid_motions_and_permutations (test_greedy.PackingTest.test_rigid_motions_and_permutations) ... ok
+test_sixth_criterion (test_greedy.PackingTest.test_sixth_criterion) ... ok
+test_symbolic_coordinate_verifier (test_greedy.PackingTest.test_symbolic_coordinate_verifier) ... ok
+test_wall_radical_bounds (test_greedy.PackingTest.test_wall_radical_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.983s
+
+OK
+Greedy candidate   N=6   area=4.869988455126923633402820261946838665160   coverage=0.8116647425211539389004700436578064441933
+Construction and numeric formatting took 0.002022 s
+Ideal greedy prefixes 1..6 covered by atlas/THIRTEEN.md
+Optimal coverage lies in ['0.8116647425211539389004700436578064441933216', '0.8116647425211539389004700436578064441933217']
+Ideal greedy coverage gap is at most 0
+algorithm/demo-345/layout.json   algorithm/demo-345/layout.svg
+Verification took 0.001107 s   algorithm/demo-345/certificate.json
+Greedy area bounds: ['4.869988455126923633402820261946838665159930', '4.869988455126923633402820261946838665159931']
+Rational witness coverage gap is at most 1.623189691630339566999361003729282722700637E-37
+algorithm/demo-345 independently replayed by /usr/bin/python3
+Greedy candidate   N=12   area=0.3837245583534020363962992489688266076144   coverage=0.8861739082400277020690019843269637001606
+Construction and numeric formatting took 0.002020 s
+Ideal greedy prefixes 1..12 covered by atlas/THIRTEEN.md
+Optimal coverage lies in ['0.8861739082400277020690019843269637001605814', '0.8861739082400277020690019843269637001605815']
+Ideal greedy coverage gap is at most 0
+algorithm/demo-12/layout.json   algorithm/demo-12/layout.svg
+Verification took 0.001674 s   algorithm/demo-12/certificate.json
+Greedy area bounds: ['0.3837245583534020363962992489688266076144162', '0.3837245583534020363962992489688266076144163']
+Rational witness coverage gap is at most 1.772427110746147320313123347406124456762374E-37
+algorithm/demo-12 independently replayed by /usr/bin/python3
+Greedy candidate   N=13   area=0.3869566495607989430202320096512129274541   coverage=0.8936381031545718084500475738645857402111
+Construction and numeric formatting took 0.002092 s
+Ideal greedy prefixes 1..13 covered by atlas/THIRTEEN.md
+Optimal coverage lies in ['0.8936381031545718084500475738645857402111332', '0.8936381031545718084500475738645857402111333']
+Ideal greedy coverage gap is at most 0
+algorithm/demo-13/layout.json   algorithm/demo-13/layout.svg
+Verification took 0.001703 s   algorithm/demo-13/certificate.json
+Greedy area bounds: ['0.3869566495607989430202320096512129274541252', '0.3869566495607989430202320096512129274541253']
+Rational witness coverage gap is at most 1.787355953396417841501568202644128791593924E-37
+algorithm/demo-13 independently replayed by /usr/bin/python3
+Greedy candidate   N=100   area=5.756360917836450726847866327784372026106   coverage=0.9593934863060751211413110546307286710177
+Construction and numeric formatting took 0.004395 s
+Ideal greedy prefixes 1..13 covered by atlas/THIRTEEN.md
+Optimal coverage lies in ['0.9593934863060751211413110546307286710177410', '0.9832696779272907181312904685541806453288185']
+Ideal greedy coverage gap is at most 0.02387619162121559698997941392345197431107741
+algorithm/demo-100/layout.json   algorithm/demo-100/layout.svg
+Verification took 0.012710 s   algorithm/demo-100/certificate.json
+Greedy area bounds: ['5.756360917836450726847866327784372026106446', '5.756360917836450726847866327784372026106447']
+Rational witness coverage gap is at most 0.02387619162121559698997941392345197450291855
+algorithm/demo-100 independently replayed by /usr/bin/python3
+Greedy candidate   N=348   area=42.33961423648258972890029330743575736539   coverage=0.8468028698316819917773522211543128864414
+Construction and numeric formatting took 0.008523 s
+Ideal greedy prefixes 1..348 covered by apex/EIGHTH.md
+Optimal coverage lies in ['0.8468028698316819917773522211543128864414499', '0.8468028698316819917773522211543128864414500']
+Ideal greedy coverage gap is at most 0
+algorithm/demo-prefix/layout.json   algorithm/demo-prefix/layout.svg
+Verification took 0.055071 s   algorithm/demo-prefix/certificate.json
+Greedy area bounds: ['42.33961423648258972890029330743575736538874', '42.33961423648258972890029330743575736538875']
+Rational witness coverage gap is at most 1.693452651284187705633236403728771554357476E-37
+algorithm/demo-prefix independently replayed by /usr/bin/python3

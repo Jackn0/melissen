@@ -1,0 +1,15 @@
+PASS wall 0 {'split': 1317, 'outside': 170, 'equality': 282, 'center': 866} depth 17
+PASS wall 1 {'split': 441, 'center': 238, 'equality': 120, 'outside': 84} depth 15
+PASS wall 2 {'split': 389, 'center': 389, 'corner': 1} depth 14
+PASS s=0..13% max=1 second=77/100 slack=22/10000 {'split': 182, 'center-2': 76, 'outside': 16, 'center-1': 27, 'center-0': 64} depth 14
+PASS s=0..13% max=1 second=77/100 slack=22/10000 {'split': 182, 'center-2': 76, 'outside': 16, 'center-1': 27, 'center-0': 64} depth 14
+PASS s=13..20% max=1 second=87/113 slack=20/10000 {'split': 158, 'center-2': 70, 'outside': 14, 'center-1': 23, 'center-0': 52} depth 12
+PASS s=13..20% max=87/113 second=87/113 slack=50/10000 {'split': 77, 'center-2': 21, 'outside': 10, 'center-0': 47} depth 9
+PASS s=20..30% max=1 second=2/3 slack=30/10000 {'split': 143, 'center-2': 51, 'outside': 16, 'center-1': 29, 'center-0': 48} depth 11
+PASS s=20..30% max=2/3 second=2/3 slack=80/10000 {'split': 58, 'center-2': 10, 'center-0': 41, 'outside': 8} depth 8
+PASS s=30..40% max=1 second=7/13 slack=40/10000 {'split': 112, 'center-1': 36, 'center-2': 21, 'outside': 19, 'center-0': 37} depth 11
+PASS s=30..40% max=7/13 second=7/13 slack=110/10000 {'split': 32, 'center-0': 27, 'outside': 6} depth 6
+PASS s=40..50% max=1 second=3/7 slack=70/10000 {'split': 70, 'center-1': 35, 'outside': 19, 'center-0': 17} depth 10
+PASS s=40..50% max=3/7 second=3/7 slack=150/10000 {'split': 17, 'center-0': 15, 'outside': 3} depth 5
+PASS s=50..60% max=1 second=1/3 slack=100/10000 {'split': 43, 'center-1': 24, 'outside': 14, 'center-0': 6} depth 9
+PASS s=50..60% max=1/3 second=1/3 slack=150/10000 {'split': 11, 'center-0': 11, 'outside': 1} depth 4

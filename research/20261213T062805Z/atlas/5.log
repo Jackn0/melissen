@@ -1,0 +1,37 @@
+5 3 0 {'split': 8926, 'depth': 21, 'outside': 280, 'prefix': 9, 'size': 115, 'total': 8444, 'add': 79}
+5 4 0 {'split': 24025, 'depth': 21, 'outside': 390, 'prefix': 13, 'size': 283, 'total': 23340}
+5 4 1 {'split': 2225, 'depth': 17, 'size': 65, 'prefix': 2, 'total': 1991, 'outside': 168}
+5 4 2 {'split': 3826, 'depth': 17, 'outside': 181, 'prefix': 7, 'size': 71, 'total': 3568}
+5 4 3 {'split': 44, 'depth': 11, 'outside': 16, 'size': 15, 'total': 11, 'prefix': 3}
+5 4 4 {'split': 1148, 'depth': 15, 'size': 41, 'prefix': 2, 'total': 1008, 'outside': 98}
+5 4 5 {'split': 364, 'depth': 15, 'size': 34, 'total': 270, 'outside': 61}
+5 5 0 {'split': 25, 'depth': 7, 'size': 18, 'outside': 8}
+5 5 1 {'split': 127, 'depth': 12, 'size': 111, 'outside': 17}
+5 5 2 {'split': 1539, 'depth': 17, 'outside': 62, 'prefix': 4, 'size': 514, 'total': 960}
+5 5 3 {'split': 25, 'depth': 7, 'size': 18, 'outside': 8}
+5 5 4 {'split': 1539, 'depth': 17, 'outside': 62, 'prefix': 4, 'size': 514, 'total': 960}
+5 5 5 {'split': 3140, 'depth': 19, 'outside': 57, 'prefix': 13, 'size': 1210, 'total': 1861}
+5 5 6 {'split': 17, 'depth': 8, 'outside': 6, 'size': 9, 'prefix': 3}
+5 5 7 {'split': 288, 'depth': 14, 'size': 63, 'outside': 49, 'total': 177}
+5 5 8 {'split': 606, 'depth': 15, 'size': 42, 'outside': 71, 'total': 494}
+5 5 9 {'split': 378, 'depth': 14, 'size': 74, 'outside': 59, 'total': 246}
+5 5 10 {'split': 1524, 'depth': 16, 'outside': 124, 'prefix': 4, 'size': 36, 'total': 1361}
+5 5 11 {'split': 1961, 'depth': 16, 'outside': 153, 'prefix': 4, 'size': 34, 'total': 1771}
+5 5 12 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+5 5 13 {'split': 1180, 'depth': 16, 'outside': 122, 'prefix': 3, 'size': 53, 'total': 1003}
+5 5 14 {'split': 21, 'depth': 8, 'outside': 9, 'size': 10, 'prefix': 3}
+5 5 15 {'split': 21, 'depth': 8, 'outside': 9, 'size': 8, 'prefix': 3, 'total': 2}
+5 5 16 {'split': 158, 'depth': 13, 'size': 32, 'outside': 34, 'total': 93}
+5 5 17 {'split': 364, 'depth': 15, 'size': 25, 'outside': 57, 'total': 283}
+5 5 18 {'split': 197, 'depth': 14, 'size': 18, 'outside': 40, 'total': 140}
+5 5 19 {'split': 16, 'depth': 6, 'size': 12, 'outside': 5}
+5 5 20 {'split': 279, 'depth': 14, 'total': 212, 'size': 10, 'outside': 58}
+5 5 21 {'split': 678, 'depth': 15, 'outside': 99, 'prefix': 1, 'size': 25, 'total': 554}
+5 5 22 {'split': 28, 'depth': 8, 'size': 10, 'total': 7, 'outside': 12}
+5 5 23 {'split': 17, 'depth': 8, 'outside': 6, 'size': 9, 'prefix': 3}
+5 5 24 {'split': 21, 'depth': 8, 'outside': 9, 'size': 10, 'prefix': 3}
+5 5 25 {'split': 21, 'depth': 8, 'outside': 9, 'size': 8, 'prefix': 3, 'total': 2}
+5 5 26 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+5 5 27 {'split': 94, 'depth': 12, 'size': 6, 'total': 61, 'outside': 28}
+5 5 28 {'split': 28, 'depth': 8, 'size': 10, 'total': 7, 'outside': 12}
+5 5 29 {'split': 29, 'depth': 8, 'size': 18, 'outside': 11, 'total': 1}

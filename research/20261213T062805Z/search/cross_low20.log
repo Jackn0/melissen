@@ -1,0 +1,4 @@
+task=2 row=0 n=12 count=10000 depth=18 broad=0 fine=4997 s=3.64759
+task=2 row=0 n=12 count=20000 depth=21 broad=0 fine=9996 s=7.05135
+task=2 row=0 n=12 count=23297 depth=21 broad=0 fine=11649 s=8.11361
+PASS

@@ -1,0 +1,235 @@
+{
+  "schema": "triangle-greedy-proof-v1",
+  "input": {
+    "sides": [
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  "n": 12,
+  "layout_sha256_canonical_json": "7c5d3234a243c9caa557b702620d50040c390ec3e4a3ba22f3a9e6a9ca271610",
+  "exact_priority_replayed": true,
+  "all_walls_and_pairs_checked": true,
+  "witness": "Use the layout.json decimal centers as rationals. Multiply every printed radius by the exact factor below.",
+  "rational_radius_factor": "9999999999999999999999999999999999999/10000000000000000000000000000000000000",
+  "witness_area": [
+    "0.3837245583534020363962992489688266075376679",
+    "0.3837245583534020363962992489688266075376680"
+  ],
+  "greedy_sum_r2": [
+    "0.1221433204953967441827788868602325408084327",
+    "0.1221433204953967441827788868602325408084328"
+  ],
+  "greedy_area": [
+    "0.3837245583534020363962992489688266076144162",
+    "0.3837245583534020363962992489688266076144163"
+  ],
+  "greedy_coverage": [
+    "0.8861739082400277020690019843269637001605814",
+    "0.8861739082400277020690019843269637001605815"
+  ],
+  "coverage_bounds": {
+    "optimal_coverage": [
+      "0.8861739082400277020690019843269637001605814",
+      "0.8861739082400277020690019843269637001605815"
+    ],
+    "ideal_greedy_coverage": [
+      "0.8861739082400277020690019843269637001605814",
+      "0.8861739082400277020690019843269637001605815"
+    ],
+    "ideal_greedy_gap_upper": "0",
+    "odd_upper": "0.9559600814897248756579354887650303574309964",
+    "power_upper": "0.9791947110570325859955501476793384672470458",
+    "wall_upper": "0.9506633967548252446960596283257534248888731",
+    "proofs": [
+      "theory/ODD.md",
+      "profile/PHYSICAL.md",
+      "radial/WALL.md"
+    ],
+    "units": "Fractions of triangle area. Gaps are additive upper bounds.",
+    "rational_witness_coverage": [
+      "0.8861739082400277020690019843269636999833387",
+      "0.8861739082400277020690019843269636999833388"
+    ],
+    "rational_witness_gap_upper": "1.772427110746147320313123347406124456762374E-37"
+  },
+  "prefix_certificate": {
+    "criterion": "g_k/R >= 1/8",
+    "criterion_holds": false,
+    "through_n": 10,
+    "comparison": "exact_real_algebraic",
+    "proof": "apex/EIGHTH.md",
+    "sixth": {
+      "criterion": "g_k/R >= 1/6",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "apex/SIXTH.md"
+    },
+    "fifth": {
+      "criterion": "g_k/R >= 1/5",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "search/TFIFTH.md"
+    },
+    "quarter": {
+      "criterion": "g_k/R >= 1/4",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "endcap/QUARTER.md"
+    },
+    "chain": {
+      "criterion": "g_k/R >= 12/25",
+      "criterion_holds": false,
+      "through_n": 1,
+      "proof": "chain/CHAINS.md"
+    },
+    "width": {
+      "criterion": "g_k/R >= H/(H+sqrt(3)*R), H = minimum altitude",
+      "criterion_holds": false,
+      "through_n": 1,
+      "proof": "theory/PREFIX.md"
+    },
+    "scope": "Ideal greedy prefix only. Failure is inconclusive. Rounded coordinates and shrunken witnesses are not asserted optimal."
+  },
+  "optimality_proof": {
+    "through_n": 12,
+    "covers_requested_n": true,
+    "proof": "atlas/THIRTEEN.md",
+    "atlas_through": 13,
+    "atlas_proof": "atlas/THIRTEEN.md",
+    "scope": "Ideal greedy disks only. Coverage outside these sufficient conditions is undetermined."
+  },
+  "ideal_greedy_optimal_within_proved_scope": true,
+  "ideal_greedy_optimal_by_prefix_theorem": false,
+  "rational_witness_claimed_optimal": false,
+  "symbolic_layout": {
+    "origin": "vertex A",
+    "vertex_ids": "0=A, 1=B, 2=C",
+    "side_ids": "0=BC, 1=CA, 2=AB",
+    "coefficient_order": [
+      "A",
+      "B",
+      "C",
+      "M",
+      "N",
+      "H"
+    ],
+    "expression_reference": "ALGORITHM.md",
+    "max_abs_error_per_xy_or_r_in_units_of_printed_radius": "1/10000000000000000000000000000000000000",
+    "formulas": [
+      {
+        "kind": "incircle"
+      },
+      {
+        "kind": "corner",
+        "vertex": 2,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 1,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 1
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 2,
+        "k": 2
+      },
+      {
+        "kind": "corner",
+        "vertex": 1,
+        "k": 2
+      }
+    ]
+  }
+}

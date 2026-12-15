@@ -1,0 +1,5 @@
+OK 1 12/25 21 {'split': 1414, 'depth': 24, 'M': 238, 'direct': 637, 'smallB': 306, 'min': 221, 'corner': 5, 'H': 8}
+OK 2 12/25 21 {'split': 3454, 'depth': 29, 'M': 497, 'corner': 25, 'min': 867, 'direct': 2011, 'B': 23, 'smallB': 26, 'H': 6}
+OK 3 12/25 21 {'split': 3998, 'depth': 33, 'corner': 758, 'min': 1034, 'M': 41, 'direct': 2107, 'B': 46, 'smallB': 10, 'H': 3}
+OK 4 12/25 21 {'split': 698, 'depth': 21, 'corner': 129, 'min': 251, 'direct': 271, 'B': 40, 'smallB': 7, 'H': 1}
+OK 5 12/25 21 {'split': 297, 'depth': 20, 'corner': 48, 'min': 105, 'direct': 108, 'B': 33, 'smallB': 4}

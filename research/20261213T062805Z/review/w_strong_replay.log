@@ -1,0 +1,12 @@
+source wedge_quarter.py bc43e982096019840c7ee76cf564944e4710eaf4d691c32e6299653999f973a5
+exact replay wq.log 0f571e058e42dbec40f8093d63631bc66b2af8bac5d81083a412f18536221b7a passed W t>=1/4, boxes and depth 3632 18
+source wedge_thin.py 2c5143b85a7de0fc484d7d85af64865038fba421373b97e2d1d2e2e8cc56f9dc
+exact replay wt.log b5a05a92c649465a5ca6ea765b6d748687e58c81eedf79b721c9890d55ab3504 PASSED W thin endpoint inequalities
+source strip_aux.cpp d9fd9d135612c594ff9b358c5e4f8eff373874e5f0276e5d492b9cf39bb557dd
+exact replay aux1.log 5f29d8ce4554a5ff582e7584f49db0cf5c4deebf958da259bbc6ba98adaeb1d9 lo=10 hi=36 cnt=0.919869 par=35.9335 tail=19.8326 faces=840 p=1 l=1 r=1 maxd=4 boxes=67 atoms=43294640
+exact replay aux2.log 6260579ea9128ab64f9662ebe31b00838d9dd05c10a9715eeb5bedc12dc23a54 finite events=283 lower=0.000483121
+source wedge_finite.cpp 5d3be02dab77cb31828a0004531b4698b6347889f27fe691ab7e994eeae7073c
+exact replay wc_finite.log db46683aa16669a02e0776396455675bcbf32ab1337e96db3cc124d95003a232 PASSED W octahedron for h in [1/80,1], t in [1/192,1/4]
+source wedge_compact.cpp 9948fdb193babc897ab87ea1c6836ad34835ecccc1e5ef43b8e0819fc1ee22f8
+exact replay wc_all.log 42c3071a0e344c8e3c51d9b8e50a385f0adca72a0a6a757afbf7906ca9b2ca81 PASSED W h=[1/80,1] leaves=130 parents=8
+PASS

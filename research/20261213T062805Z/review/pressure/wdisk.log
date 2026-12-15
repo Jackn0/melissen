@@ -1,0 +1,2 @@
+PASS KMAX=128 n=4 calls=94 leaves=79 depth=2 eval=67574 margin=120759430
+PASS small calls=64 leaves=64 depth=0 high=94543688185/68719476736

@@ -1,0 +1,7 @@
+t<=1/10: positive bound 451340800/4928643753 negative bound 12661175/181037698
+t in [1/10,7/50]: lower bound -560 /1000
+t in [7/50,9/50]: lower bound -364 /1000
+t in [9/50,6/25]: lower bound -389 /1000
+t in [6/25,8/25]: lower bound -406 /1000
+t in [8/25,1/2]: lower bound -445 /1000
+PASS

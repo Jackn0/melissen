@@ -1,0 +1,15 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>圆填充 · 不可分结构</title>
+<style>body{max-width:54rem;margin:5vh auto;padding:1rem;font:17px/1.75 system-ui;color:#183344}small{color:#536e76}b{color:#a34619}h1{font-size:1.65rem}h2{font-size:1.19rem}a{color:#006766}section{border-top:1px solid #bfd3d6;margin-top:1.4rem;padding-top:.35rem}img{max-width:90%;max-height:19rem;display:block;margin:1.5rem auto}code{font-size:1rem}</style>
+<small>2026 年 12 月 14 日 · 三角形中自由半径圆填充</small>
+<h1>不可分块在什么范围内有统一大小界？</h1>
+<b>研究稿给出部分证明，一般命题未解</b>
+<p>若第 N 个贪心圆半径 ≥ 内切半径的 1/128，满接触的全局最优布局中每个不可分块大小至多为一个绝对常数。理论估计为 10<sup>600</sup>。这个界不适合直接枚举。几何部分尚未经外审。</p>
+<a href="REPORT.md">中文主稿</a> · <a href="STRIP.md">条带比较</a> · <a href="NECESSARY.md">一般情形的反驳准则</a> · <a href="REVIEW.md">复查与限制</a>
+<section><h2>证据和未解部分</h2>
+<p>四条算术引理已通过 Lean。严格区间式复算一致。若第 N 个贪心圆半径相对于内切半径趋于零，现有界不能给出统一控制。一般性结论仍待研究。</p>
+<a href="Structure.lean">Lean 源码</a> · <a href="lean.log">公理检查</a> · <a href="cert/">区间程序</a> · <a href="replay.log">复算记录</a> · <a href="RESEARCH-LOG.md">研究记录</a> · <a href="research-project.json">项目状态</a></section>
+<section><h2>十四圆样例中的小上限失效</h2>
+<p>以下为较好的贪心候选，覆盖率约 89.23%。独立枚举 8,871 种受限组合后仍比它差。未认定此例的全局解。</p>
+<img alt="十四圆贪心候选布局" src="greedy14/layout.svg">
+<a href="corner_dp.py">递推原型</a> · <a href="README.md">运行方法</a> · <a href="four.json">四盘全枚举</a> · <a href="fourteen.json">十四盘受限结果</a> · <a href="greedy14/certificate.json">贪心证书</a> · <a href="audit.py">独立核对脚本</a> · <a href="audit.log">核对结果</a></section></html>

@@ -1,0 +1,9 @@
+large source afb638573b712271415d7f4651cce49951d88575e7f9e0d6a5651a93c67d47d6
+exact matching tlarge.log 23 54927a9fe08d8958a1b27f331434bc39a5fa62820672395619427333c9ec0c0e
+tcore source 968d95427444da07b57ee452a17e4750b2c6dfcbe3556e85567a003f1f4bc32d
+PASS 4 {'splits': 56244, 'events': 2420409, 'outside': 1515, 'gap0': 45346, 'depth': 23, 'small': 37, 'size': 273, 'gap2': 7211, 'gap8': 1865, 'maps': 3} exact log counts True
+PASS 5 {'splits': 115922, 'events': 4368560, 'outside': 3785, 'small': 155, 'depth': 20, 'size': 1405, 'gap0': 99500, 'gap8': 1035, 'gap2': 10054, 'maps': 12} exact log counts True
+PASS 6 {'splits': 273170, 'events': 10909624, 'small': 760, 'depth': 20, 'size': 7009, 'outside': 9639, 'maps': 52, 'gap0': 235421, 'gap2': 18506, 'gap8': 1887} exact log counts True
+PASS 7 {'splits': 646854, 'small': 3128, 'depth': 20, 'events': 25902923, 'size': 33793, 'outside': 23887, 'maps': 241, 'gap0': 549329, 'gap8': 3786, 'gap2': 33172} exact log counts True
+PASS 8 {'splits': 1604777, 'small': 12206, 'depth': 20, 'outside': 65242, 'maps': 1173, 'events': 66782211, 'size': 119754, 'gap0': 1337012, 'gap2': 63468, 'gap8': 8268} exact log counts True
+PASS

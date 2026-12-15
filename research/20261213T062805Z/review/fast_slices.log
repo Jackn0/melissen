@@ -1,0 +1,35 @@
+independent inventory [0, 1, 0, 1, 3, 12, 52, 241, 1173, 5929, 30880, 164796, 897380]
+input 5 4c53501d9b8c265085afc5e7bbc86dcf16f77613f3a8220d457d43343c9f7591
+PASS census 5 12 unique BFS keys
+input 6 97fbddf4ec793a8ee8692249e15d9d985163d45a6b5f2958a4b4f2e2bebf939b
+PASS census 6 52 unique BFS keys
+input 7 ec9479bbb2475c5369ac4148463c14a5b51baec322e77b90eeb30dee907fb255
+PASS census 7 241 unique BFS keys
+input 8 05b94f4fbf8f0cbe90c1c35940607d56c3504c49270df2629b682850860cb79a
+PASS census 8 1173 unique BFS keys
+input 9 07230a85fd22fab3db1b816727c43e88b7832af9f6ab4ccab38803025949b574
+PASS census 9 5929 unique BFS keys
+input 10 4e1d18f38e558ec52c482971ac9008729952b3c8fec7bdb9abd4e75c49fe7cd1
+PASS census 10 30880 unique BFS keys
+input 11 99dd5b2dbe426b5ecba920c31b0f29243b4f3efa860f57d82a870414e18d5032
+PASS census 11 164796 unique BFS keys
+input 12 b2f41b8a5050a73f3466fefd55c5bd504f3341106b120ff5f10cd0d918f10058
+PASS census 12 897380 unique BFS keys
+UBSan slice done 5 11 12 0 12 12 0 281531 4012 4447 86 1585 271413 94617 21 1.17108
+UBSan slice done 6 11 12 0 42 42 0 573575 11951 7271 451 7854 546090 91321 20 2.85003
+UBSan slice done 7 11 12 0 48 48 0 463122 10877 5057 513 9488 437235 87725 19 2.47671
+UBSan slice done 8 11 12 0 48 48 0 267659 7276 2284 609 8402 249136 80609 19 1.64357
+UBSan slice done 9 11 12 0 48 48 0 12835 1512 14 648 1906 8803 3677 15 0.0899129
+UBSan slice done 10 11 12 0 48 48 0 3722 740 7 532 625 1866 1609 14 0.0330734
+UBSan slice done 11 11 12 0 48 48 0 1706 502 8 494 313 437 649 13 0.0150035
+UBSan slice done 12 12 12 0 48 48 0 4423 811 21 385 1172 2082 1337 15 0.0421848
+Python original exact 76/52 bit 5 {'split': 371146, 'depth': 21, 'outside': 4759, 'y': 1147, 'size': 5163, 'area': 360074, 'graphs': 12, 'width': 15}
+Python original exact 76/52 bit 6 {'split': 650412, 'depth': 20, 'y': 2369, 'outside': 13018, 'size': 13737, 'area': 621297, 'graphs': 42, 'width': 33}
+Python original exact 76/52 bit 7 {'split': 502343, 'depth': 19, 'y': 2076, 'outside': 11610, 'size': 13376, 'area': 475316, 'graphs': 48, 'width': 13}
+Python original exact 76/52 bit 8 {'split': 283852, 'depth': 19, 'y': 1473, 'size': 9901, 'outside': 7803, 'graphs': 48, 'area': 264708, 'width': 15}
+Python original exact 76/52 bit 9 {'split': 12835, 'depth': 15, 'y': 662, 'outside': 1512, 'size': 1907, 'graphs': 48, 'area': 8802}
+Python original exact 76/52 bit 10 {'split': 3722, 'depth': 14, 'y': 539, 'outside': 740, 'graphs': 48, 'size': 625, 'area': 1866}
+Python original exact 76/52 bit 11 {'split': 1706, 'depth': 13, 'y': 502, 'graphs': 48, 'outside': 502, 'size': 313, 'area': 437}
+Python original exact 76/52 bit 12 {'split': 4423, 'depth': 15, 'y': 406, 'graphs': 48, 'outside': 811, 'size': 1172, 'area': 2082}
+angle 11 to 12 {'split': 2617, 'passed': 2665, 'core': 48} depth 8
+PASS

@@ -1,0 +1,107 @@
+source 56004a3a655c1ac19c306ccf6ede8d02fff3deba6e04ed3cc4578cd5c8f0c445
+input 6 1ea6d2ae85ce9de00e0c39f3f52c4c738183664c401488c6a3ee2f1af641ff42
+LARGE 6 0 ok=3353 attempts=4460 events=940184 depth=5 margin-unit=2973
+SMALL 6 0 low=10 high=36 n=1 lam=602965279 ok=137 attempts=140 boxes=5006 sweeps=60600 atoms=1099997432 depth=1 depth2=4
+LARGE 6 1 ok=3779 attempts=5028 events=1053830 depth=5 margin-unit=361
+SMALL 6 1 low=10 high=36 n=1 lam=516680776 ok=146 attempts=152 boxes=5961 sweeps=71432 atoms=1281027680 depth=1 depth2=4
+LARGE 6 2 ok=3134 attempts=4168 events=896454 depth=5 margin-unit=635
+SMALL 6 2 low=10 high=36 n=1 lam=724919043 ok=143 attempts=148 boxes=5058 sweeps=61352 atoms=1118671088 depth=1 depth2=4
+LARGE 6 3 ok=2726 attempts=3624 events=778661 depth=5 margin-unit=1014
+SMALL 6 3 low=10 high=36 n=1 lam=602965275 ok=140 attempts=144 boxes=4860 sweeps=59414 atoms=1048838736 depth=1 depth2=4
+LARGE 6 4 ok=3059 attempts=4068 events=878517 depth=5 margin-unit=192
+SMALL 6 4 low=10 high=36 n=1 lam=724919219 ok=140 attempts=144 boxes=4933 sweeps=60015 atoms=1090302672 depth=1 depth2=4
+LARGE 6 5 ok=4412 attempts=5872 events=1278563 depth=5 margin-unit=138
+SMALL 6 5 low=10 high=36 n=1 lam=861077375 ok=158 attempts=168 boxes=7060 sweeps=83859 atoms=1555243776 depth=1 depth2=4
+LARGE 6 6 ok=3569 attempts=4748 events=989641 depth=5 margin-unit=1973
+SMALL 6 6 low=10 high=36 n=1 lam=376092515 ok=182 attempts=200 boxes=7764 sweeps=93381 atoms=1535745176 depth=1 depth2=4
+LARGE 6 7 ok=3125 attempts=4156 events=858062 depth=5 margin-unit=1542
+SMALL 6 7 low=10 high=36 n=1 lam=301483063 ok=170 attempts=184 boxes=7094 sweeps=85224 atoms=1424208288 depth=1 depth2=4
+LARGE 6 8 ok=2333 attempts=3100 events=658914 depth=4 margin-unit=1602
+SMALL 6 8 low=10 high=36 n=1 lam=602965073 ok=140 attempts=144 boxes=4779 sweeps=58565 atoms=1040471752 depth=1 depth2=4
+LARGE 6 9 ok=1751 attempts=2324 events=496430 depth=4 margin-unit=5929
+SMALL 6 9 low=10 high=36 n=1 lam=444760417 ok=137 attempts=140 boxes=4469 sweeps=55001 atoms=946822816 depth=1 depth2=4
+LARGE 6 10 ok=1697 attempts=2252 events=483128 depth=4 margin-unit=6566
+SMALL 6 10 low=10 high=36 n=1 lam=444760406 ok=140 attempts=144 boxes=4545 sweeps=55972 atoms=953220720 depth=1 depth2=4
+LARGE 6 11 ok=2390 attempts=3176 events=654722 depth=4 margin-unit=981
+SMALL 6 11 low=10 high=36 n=1 lam=301483045 ok=146 attempts=152 boxes=5434 sweeps=66003 atoms=1136082824 depth=1 depth2=4
+LARGE 6 12 ok=1982 attempts=2632 events=560384 depth=4 margin-unit=1203
+SMALL 6 12 low=10 high=36 n=1 lam=602965025 ok=140 attempts=144 boxes=4486 sweeps=55240 atoms=970368192 depth=1 depth2=4
+LARGE 6 13 ok=2564 attempts=3408 events=739725 depth=4 margin-unit=49
+SMALL 6 13 low=10 high=36 n=1 lam=724918928 ok=140 attempts=144 boxes=4682 sweeps=57284 atoms=1031039456 depth=1 depth2=4
+LARGE 6 14 ok=2459 attempts=3268 events=683524 depth=4 margin-unit=222
+SMALL 6 14 low=10 high=36 n=1 lam=376092465 ok=146 attempts=152 boxes=4891 sweeps=60059 atoms=1014667968 depth=1 depth2=4
+LARGE 6 15 ok=2765 attempts=3676 events=753414 depth=4 margin-unit=21
+SMALL 6 15 low=10 high=36 n=1 lam=208239277 ok=188 attempts=208 boxes=7924 sweeps=95426 atoms=1532120576 depth=1 depth2=4
+LARGE 6 16 ok=2654 attempts=3528 events=735365 depth=5 margin-unit=35
+SMALL 6 16 low=10 high=36 n=1 lam=301483017 ok=176 attempts=192 boxes=7029 sweeps=84865 atoms=1392337152 depth=1 depth2=4
+LARGE 6 17 ok=2801 attempts=3724 events=760165 depth=5 margin-unit=307
+SMALL 6 17 low=10 high=36 n=1 lam=208239277 ok=185 attempts=204 boxes=7820 sweeps=94079 atoms=1514173904 depth=1 depth2=4
+LARGE 6 18 ok=2669 attempts=3548 events=753798 depth=4 margin-unit=1518
+SMALL 6 18 low=10 high=36 n=1 lam=516680505 ok=146 attempts=152 boxes=4985 sweeps=60971 atoms=1050816256 depth=1 depth2=4
+LARGE 6 19 ok=1820 attempts=2416 events=500776 depth=4 margin-unit=408
+SMALL 6 19 low=10 high=36 n=1 lam=301482971 ok=146 attempts=152 boxes=4750 sweeps=58437 atoms=967542904 depth=1 depth2=4
+LARGE 6 20 ok=2093 attempts=2780 events=575166 depth=4 margin-unit=499
+SMALL 6 20 low=10 high=36 n=1 lam=208239248 ok=167 attempts=180 boxes=6174 sweeps=74990 atoms=1189962848 depth=1 depth2=4
+LARGE 6 21 ok=3740 attempts=4976 events=993503 depth=5 margin-unit=1042
+SMALL 6 21 low=10 high=36 n=1 lam=118023000 ok=269 attempts=316 boxes=14026 sweeps=167013 atoms=2630056672 depth=2 depth2=4
+LARGE 6 22 ok=3266 attempts=4344 events=919725 depth=4 margin-unit=41
+SMALL 6 22 low=10 high=36 n=1 lam=602965279 ok=137 attempts=140 boxes=4957 sweeps=59948 atoms=1090175608 depth=1 depth2=4
+LARGE 6 23 ok=3698 attempts=4920 events=1027497 depth=5 margin-unit=1613
+SMALL 6 23 low=10 high=36 n=1 lam=516680776 ok=146 attempts=152 boxes=6012 sweeps=71903 atoms=1301043456 depth=1 depth2=4
+LARGE 6 24 ok=1460 attempts=1936 events=431474 depth=4 margin-unit=7431
+SMALL 6 24 low=10 high=36 n=1 lam=981633185 ok=128 attempts=128 boxes=3616 sweeps=45827 atoms=830349960 depth=0 depth2=4
+LARGE 6 25 ok=1604 attempts=2128 events=471899 depth=4 margin-unit=462
+SMALL 6 25 low=10 high=36 n=1 lam=759253209 ok=128 attempts=128 boxes=3738 sweeps=46884 atoms=849078632 depth=0 depth2=4
+LARGE 6 26 ok=2180 attempts=2896 events=619773 depth=4 margin-unit=3541
+SMALL 6 26 low=10 high=36 n=1 lam=838355704 ok=128 attempts=128 boxes=4072 sweeps=50246 atoms=927299200 depth=0 depth2=4
+LARGE 6 27 ok=2210 attempts=2936 events=627191 depth=4 margin-unit=1084
+SMALL 6 27 low=10 high=36 n=1 lam=838355704 ok=128 attempts=128 boxes=4070 sweeps=50342 atoms=935058592 depth=0 depth2=4
+LARGE 6 28 ok=1892 attempts=2512 events=599437 depth=4 margin-unit=1068
+SMALL 6 28 low=10 high=36 n=2 lam=83931110 ok=167 attempts=180 boxes=4828 sweeps=60398 atoms=1234304728 depth=1 depth2=4
+LARGE 6 29 ok=1616 attempts=2144 events=511340 depth=4 margin-unit=368
+SMALL 6 29 low=10 high=36 n=2 lam=183791872 ok=167 attempts=180 boxes=4761 sweeps=59859 atoms=1237924248 depth=1 depth2=4
+LARGE 6 30 ok=1832 attempts=2432 events=574796 depth=4 margin-unit=4341
+SMALL 6 30 low=10 high=36 n=2 lam=83931176 ok=167 attempts=180 boxes=4798 sweeps=60130 atoms=1232471248 depth=1 depth2=4
+LARGE 6 31 ok=2408 attempts=3200 events=683377 depth=4 margin-unit=1116
+SMALL 6 31 low=10 high=36 n=1 lam=602965073 ok=140 attempts=144 boxes=4744 sweeps=58184 atoms=1034237136 depth=1 depth2=4
+LARGE 6 32 ok=2348 attempts=3120 events=644925 depth=4 margin-unit=1173
+SMALL 6 32 low=10 high=36 n=1 lam=301483045 ok=146 attempts=152 boxes=5539 sweeps=67076 atoms=1157677552 depth=1 depth2=4
+LARGE 6 33 ok=1715 attempts=2276 events=492858 depth=4 margin-unit=4039
+SMALL 6 33 low=10 high=36 n=1 lam=444760417 ok=137 attempts=140 boxes=4467 sweeps=54959 atoms=945408216 depth=1 depth2=4
+LARGE 6 34 ok=1544 attempts=2048 events=442843 depth=4 margin-unit=4046
+SMALL 6 34 low=10 high=36 n=1 lam=444760406 ok=140 attempts=144 boxes=4545 sweeps=55964 atoms=951239768 depth=1 depth2=4
+LARGE 6 35 ok=1592 attempts=2112 events=465623 depth=4 margin-unit=1002
+SMALL 6 35 low=10 high=36 n=1 lam=838355389 ok=128 attempts=128 boxes=3851 sweeps=48467 atoms=885515400 depth=0 depth2=4
+LARGE 6 36 ok=1175 attempts=1556 events=342114 depth=4 margin-unit=6257
+SMALL 6 36 low=10 high=36 n=1 lam=759252939 ok=128 attempts=128 boxes=3549 sweeps=45122 atoms=818079184 depth=0 depth2=4
+LARGE 6 37 ok=1469 attempts=1948 events=434134 depth=4 margin-unit=8737
+SMALL 6 37 low=10 high=36 n=1 lam=838355389 ok=128 attempts=128 boxes=3819 sweeps=48147 atoms=881371896 depth=0 depth2=4
+LARGE 6 38 ok=1682 attempts=2232 events=479716 depth=4 margin-unit=7006
+SMALL 6 38 low=10 high=36 n=1 lam=470781116 ok=128 attempts=128 boxes=4009 sweeps=49690 atoms=873508808 depth=0 depth2=4
+LARGE 6 39 ok=2357 attempts=3132 events=669854 depth=4 margin-unit=673
+SMALL 6 39 low=10 high=36 n=1 lam=516680505 ok=146 attempts=152 boxes=4900 sweeps=60049 atoms=1033596048 depth=1 depth2=4
+LARGE 6 40 ok=1748 attempts=2320 events=486549 depth=4 margin-unit=1996
+SMALL 6 40 low=10 high=36 n=1 lam=301482971 ok=146 attempts=152 boxes=4742 sweeps=58322 atoms=967411032 depth=1 depth2=4
+LARGE 6 41 ok=2102 attempts=2792 events=582205 depth=4 margin-unit=499
+SMALL 6 41 low=10 high=36 n=1 lam=208239248 ok=167 attempts=180 boxes=6157 sweeps=74836 atoms=1183809336 depth=1 depth2=4
+LARGE 6 42 ok=2990 attempts=3976 events=858941 depth=4 margin-unit=1552
+SMALL 6 42 low=10 high=36 n=1 lam=724919043 ok=143 attempts=148 boxes=5054 sweeps=61410 atoms=1118979864 depth=1 depth2=4
+LARGE 6 43 ok=2537 attempts=3372 events=724093 depth=4 margin-unit=156
+SMALL 6 43 low=10 high=36 n=1 lam=602965275 ok=140 attempts=144 boxes=4788 sweeps=58564 atoms=1034201752 depth=1 depth2=4
+LARGE 6 44 ok=2924 attempts=3888 events=839653 depth=4 margin-unit=192
+SMALL 6 44 low=10 high=36 n=1 lam=724919219 ok=140 attempts=144 boxes=4918 sweeps=59981 atoms=1090653312 depth=1 depth2=4
+LARGE 6 45 ok=1808 attempts=2400 events=564509 depth=4 margin-unit=1525
+SMALL 6 45 low=10 high=36 n=2 lam=83931176 ok=167 attempts=180 boxes=4806 sweeps=60184 atoms=1231564664 depth=1 depth2=4
+LARGE 6 46 ok=1694 attempts=2248 events=534854 depth=4 margin-unit=425
+SMALL 6 46 low=10 high=36 n=2 lam=183791872 ok=167 attempts=180 boxes=4761 sweeps=59857 atoms=1243936544 depth=1 depth2=4
+LARGE 6 47 ok=1871 attempts=2484 events=592720 depth=4 margin-unit=1534
+SMALL 6 47 low=10 high=36 n=2 lam=83931110 ok=167 attempts=180 boxes=4820 sweeps=60332 atoms=1239450592 depth=1 depth2=4
+LARGE 6 48 ok=2411 attempts=3204 events=703308 depth=4 margin-unit=49
+SMALL 6 48 low=10 high=36 n=1 lam=724918928 ok=140 attempts=144 boxes=4663 sweeps=57176 atoms=1031747824 depth=1 depth2=4
+LARGE 6 49 ok=1820 attempts=2416 events=519709 depth=4 margin-unit=1459
+SMALL 6 49 low=10 high=36 n=1 lam=602965025 ok=140 attempts=144 boxes=4480 sweeps=55186 atoms=975415144 depth=1 depth2=4
+LARGE 6 50 ok=2069 attempts=2748 events=575302 depth=4 margin-unit=47
+SMALL 6 50 low=10 high=36 n=1 lam=376092465 ok=146 attempts=152 boxes=4841 sweeps=59460 atoms=999236096 depth=1 depth2=4
+LARGE 6 51 ok=3803 attempts=5060 events=1098444 depth=5 margin-unit=334
+SMALL 6 51 low=10 high=36 n=1 lam=861077375 ok=158 attempts=168 boxes=6927 sweeps=82493 atoms=1528609344 depth=1 depth2=4
+checked all 52 maps, m= 6

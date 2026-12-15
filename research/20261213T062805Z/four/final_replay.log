@@ -1,0 +1,47 @@
+MATCH verify_boundary.txt dede1cd674be13dd
+MATCH verify_bounds.txt 38a0c1dab9a7cee1
+MATCH verify_five.txt 2dd4bc14619c54a5
+MATCH verify_full_derivatives.txt 04c9b7807dc8dd69
+MATCH verify_graphs.txt 4e11abd708267ff2
+MATCH verify_lens.txt 69d62c0aa37d6fe4
+MATCH verify_p_wedge.txt fe536ff7fd1ab86d
+MATCH flowdefect.log e587d3c5bb7eaa6c
+MATCH profile_gap.log 87b516f316af2f77
+MATCH convex_gap.log 961633d9e8eb2129
+MATCH cut_scale.log 990b0d596b63f8b9
+MATCH ring_check.log 1bd099ce856ea9d5
+MATCH wedge_edge.log c4a1611e40bf331e
+MATCH flat_edge.log 390404ae770d4ace
+MATCH wedge_quarter.log e898d2639d6401f9
+MATCH projection.log 287ab3c1d9aaaadf
+MATCH slope_projection.log 526697ae62b47964
+MATCH triangle_projection.log a2f3235974aa40e3
+MATCH decorations8.txt 7893a8e93cf42724
+MATCH decorations12.txt 9f1704e34072340b
+MATCH decorations20.txt 309c057d5b2d1531
+GZIP OK angle3-12.gz bytes 63202 newlines 1685 raw SHA256 cf1b4786dec38985c0878a0f8b80f9a806b4ed82ca89521f843acc354c08f803
+GZIP OK angle4-12.gz bytes 151182 newlines 3047 raw SHA256 04bbed728eb067e07405ffdb9e0563710155e9b0ae3e8fba1f6ca54eb84a89da
+GZIP OK angle5-12.gz bytes 528942 newlines 8562 raw SHA256 4685c8f712e2b281cee07f5eefc5912d42be72e3bf21772e2f81c13d0231587b
+GZIP OK angle6-12.gz bytes 2069207 newlines 27984 raw SHA256 eebf190d0e9030c8b48a4481a8cadc22e0546dcdedce89e9beecc77822e4e091
+GZIP OK angle7-12.gz bytes 8287566 newlines 96273 raw SHA256 8665e765a98df2a36dc034f81058f2bb196c542a2e20165e04115c9572cbcc8d
+GZIP OK angle8-12.gz bytes 35253099 newlines 358747 raw SHA256 a3b6f457025eb3cff3d34080a09d81b32ce3694f4ee5752a28a1a7b0fa1372fe
+GZIP OK axis10.gz bytes 22227906 newlines 92640 raw SHA256 42502e87ac05929cd4780564edffd9a0126348bb6afa616deb2b008fcf3e73ec
+GZIP OK axis3.gz bytes 216 newlines 3 raw SHA256 528d6d502382fc7fc3e50453a8e09e5f952b38302bb2b598b645e4f217811add
+GZIP OK axis4.gz bytes 864 newlines 9 raw SHA256 dffb6a7d3e7284ec630c7c2e338d440b460af911c9994036a6a50a2b58266767
+GZIP OK axis5.gz bytes 4320 newlines 36 raw SHA256 2fa656861efb42013c1d9abb392b3ca8531a2e6aecbfd3ca53e55f3a5dce8fab
+GZIP OK axis6.gz bytes 22464 newlines 156 raw SHA256 aeab792d13bf39777f54d447a93046e5d14288e553795ea207537315ae959185
+GZIP OK axis7.gz bytes 121464 newlines 723 raw SHA256 4b725467296ab95ca03bac93f8dcbd52e76d4c4a8e9f00bc036df5150928ee75
+GZIP OK axis8.gz bytes 675648 newlines 3519 raw SHA256 52d87af0a119af6ca97d6366a77d7f8aa158ef11eb2b5600d1d12657180e0fb9
+GZIP OK axis9.gz bytes 3841956 newlines 17787 raw SHA256 7107e745a99a1984e8002785280777a212657625cd9a6e880576ade66606f482
+GZIP OK core10.jsonl.gz bytes 5681924 newlines 30880 raw SHA256 99073426d74d42843779cb0c06dacf6508c421051051b622ed2f9201de37c343
+GZIP OK core11.jsonl.gz bytes 33782365 newlines 164796 raw SHA256 a8e1d317da6d5abfd023683933814996889dfa8b2e72fbf58642c0189b2c7d48
+GZIP OK core12.jsonl.gz bytes 202906311 newlines 897380 raw SHA256 b6dd9375d9f3de4e1337d0ccb2265f14aa3f2ccbc7c77e9b96cd98b3f84e5955
+GZIP OK core13.jsonl.gz bytes 1229267447 newlines 4970296 raw SHA256 ceedde81514d4a903f534b75b9ba16a6dedaf8ddaccc41b4fa476cafe8dbcf7c
+GZIP OK core3.jsonl.gz bytes 58 newlines 1 raw SHA256 39fdbe1c84c21ca64bb9c43d1540166b9de175797e1b8fdbb96a56c3b82c130d
+GZIP OK core4.jsonl.gz bytes 222 newlines 3 raw SHA256 087c929ab31f0b20c2a34e03b13924adb8532060a18efa70b5b5a6eba71bbc1f
+GZIP OK core5.jsonl.gz bytes 1080 newlines 12 raw SHA256 4c1e3110f6baa73fff37c5d822db90df7d0db9218d0892891afb44dd2db9f94d
+GZIP OK core6.jsonl.gz bytes 5512 newlines 52 raw SHA256 1cad056e914fb87452cda5f94ceb1a286309a048ae118baf68bb08b74adf557d
+GZIP OK core7.jsonl.gz bytes 29402 newlines 241 raw SHA256 42cf9a41d24bee8662c88557bbdff9c7ce4cabe54a80f9398523a024c6f0ff06
+GZIP OK core8.jsonl.gz bytes 167152 newlines 1173 raw SHA256 c6492b53a075fc895c3cbaf6b8443a05e20101a5722dfdf13e7327d46ecf3f55
+GZIP OK core9.jsonl.gz bytes 967340 newlines 5929 raw SHA256 a1e91ef83943df45ae2dbb8a2c2d2eafb7cf657337df54c2fa2bcbb094e4b7ec
+FINAL_REPLAY_OK

@@ -1,0 +1,59 @@
+{
+  "os": "Darwin",
+  "architecture": "arm64",
+  "python": "3.15.0",
+  "sides": [
+    3,
+    4,
+    5
+  ],
+  "digits_output": 40,
+  "times": "median seconds, no JSON or SVG I/O",
+  "runs": [
+    {
+      "n": 100,
+      "samples": 3,
+      "decimal_order": 0.003046874888241291,
+      "exact_order": 0.0026382924988865852,
+      "separate_certify": 0.012593000195920467
+    },
+    {
+      "n": 300,
+      "samples": 3,
+      "decimal_order": 0.0052273329347372055,
+      "exact_order": 0.010502458550035954,
+      "separate_certify": 0.05607229191809893
+    },
+    {
+      "n": 1000,
+      "samples": 3,
+      "decimal_order": 0.02247658371925354,
+      "exact_order": 0.03545812517404556,
+      "separate_certify": 0.35549070965498686
+    },
+    {
+      "n": 3000,
+      "samples": 3,
+      "decimal_order": 0.07320641726255417,
+      "exact_order": 0.1064843749627471
+    },
+    {
+      "n": 10000,
+      "samples": 3,
+      "decimal_order": 0.2704024165868759,
+      "exact_order": 0.3979716245085001
+    },
+    {
+      "n": 30000,
+      "samples": 1,
+      "decimal_order": 0.8328927494585514,
+      "exact_order": 1.2927567502483726
+    },
+    {
+      "n": 100000,
+      "samples": 1,
+      "decimal_order": 3.0250870417803526,
+      "exact_order": 4.660482708364725
+    }
+  ]
+}

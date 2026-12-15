@@ -1,0 +1,6 @@
+Static source audit ['T.Ten'] modules 11892 public named proofs 13334
+tests/InspectTTen.lean:12728:14: error(lean.unknownIdentifier): Unknown constant `MelissenBridge.Spare.funded`
+tests/InspectTTen.lean:12729:14: error(lean.unknownIdentifier): Unknown constant `MelissenBridge.Spare.line_sound`
+tests/InspectTTen.lean:12730:14: error(lean.unknownIdentifier): Unknown constant `MelissenBridge.Spare.coins_price`
+tests/InspectTTen.lean:12731:14: error(lean.unknownIdentifier): Unknown constant `MelissenBridge.Spare.boost_valid`
+tests/InspectTTen.lean:12732:14: error(lean.unknownIdentifier): Unknown constant `MelissenBridge.Spare.full_sound`

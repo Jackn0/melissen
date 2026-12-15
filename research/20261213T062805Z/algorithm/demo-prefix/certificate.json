@@ -1,0 +1,3103 @@
+{
+  "schema": "triangle-greedy-proof-v1",
+  "input": {
+    "sides": [
+      "1",
+      "100",
+      "100"
+    ]
+  },
+  "n": 348,
+  "layout_sha256_canonical_json": "479b470ebf55bd836c11780366865123ccc21ea11960f7c0f0ea95220c6a3c66",
+  "exact_priority_replayed": true,
+  "all_walls_and_pairs_checked": true,
+  "witness": "Use the layout.json decimal centers as rationals. Multiply every printed radius by the exact factor below.",
+  "rational_radius_factor": "9999999999999999999999999999999999999/10000000000000000000000000000000000000",
+  "witness_area": [
+    "42.33961423648258972890029330743575735692158",
+    "42.33961423648258972890029330743575735692159"
+  ],
+  "greedy_sum_r2": [
+    "13.47711778868037631076418074544058187113157",
+    "13.47711778868037631076418074544058187113158"
+  ],
+  "greedy_area": [
+    "42.33961423648258972890029330743575736538874",
+    "42.33961423648258972890029330743575736538875"
+  ],
+  "greedy_coverage": [
+    "0.8468028698316819917773522211543128864414499",
+    "0.8468028698316819917773522211543128864414500"
+  ],
+  "coverage_bounds": {
+    "optimal_coverage": [
+      "0.8468028698316819917773522211543128864414499",
+      "0.8468028698316819917773522211543128864414500"
+    ],
+    "ideal_greedy_coverage": [
+      "0.8468028698316819917773522211543128864414499",
+      "0.8468028698316819917773522211543128864414500"
+    ],
+    "ideal_greedy_gap_upper": "0",
+    "odd_upper": "0.9840177669422566126354054183846200871290329",
+    "power_upper": "0.9966460696711298430628421807724525612618282",
+    "wall_upper": "0.9420195520475979483767829833674633389424825",
+    "proofs": [
+      "theory/ODD.md",
+      "profile/PHYSICAL.md",
+      "radial/WALL.md"
+    ],
+    "units": "Fractions of triangle area. Gaps are additive upper bounds.",
+    "rational_witness_coverage": [
+      "0.8468028698316819917773522211543128862721046",
+      "0.8468028698316819917773522211543128862721047"
+    ],
+    "rational_witness_gap_upper": "1.693452651284187705633236403728771554357476E-37"
+  },
+  "prefix_certificate": {
+    "criterion": "g_k/R >= 1/8",
+    "criterion_holds": true,
+    "through_n": 348,
+    "comparison": "exact_real_algebraic",
+    "proof": "apex/EIGHTH.md",
+    "sixth": {
+      "criterion": "g_k/R >= 1/6",
+      "criterion_holds": false,
+      "through_n": 264,
+      "proof": "apex/SIXTH.md"
+    },
+    "fifth": {
+      "criterion": "g_k/R >= 1/5",
+      "criterion_holds": false,
+      "through_n": 205,
+      "proof": "search/TFIFTH.md"
+    },
+    "quarter": {
+      "criterion": "g_k/R >= 1/4",
+      "criterion_holds": false,
+      "through_n": 139,
+      "proof": "endcap/QUARTER.md"
+    },
+    "chain": {
+      "criterion": "g_k/R >= 12/25",
+      "criterion_holds": false,
+      "through_n": 74,
+      "proof": "chain/CHAINS.md"
+    },
+    "width": {
+      "criterion": "g_k/R >= H/(H+sqrt(3)*R), H = minimum altitude",
+      "criterion_holds": false,
+      "through_n": 63,
+      "proof": "theory/PREFIX.md"
+    },
+    "scope": "Ideal greedy prefix only. Failure is inconclusive. Rounded coordinates and shrunken witnesses are not asserted optimal."
+  },
+  "optimality_proof": {
+    "through_n": 348,
+    "covers_requested_n": true,
+    "proof": "apex/EIGHTH.md",
+    "atlas_through": 13,
+    "atlas_proof": "atlas/THIRTEEN.md",
+    "scope": "Ideal greedy disks only. Coverage outside these sufficient conditions is undetermined."
+  },
+  "ideal_greedy_optimal_within_proved_scope": true,
+  "ideal_greedy_optimal_by_prefix_theorem": true,
+  "rational_witness_claimed_optimal": false,
+  "symbolic_layout": {
+    "origin": "vertex A",
+    "vertex_ids": "0=A, 1=B, 2=C",
+    "side_ids": "0=BC, 1=CA, 2=AB",
+    "coefficient_order": [
+      "A",
+      "B",
+      "C",
+      "M",
+      "N",
+      "H"
+    ],
+    "expression_reference": "ALGORITHM.md",
+    "max_abs_error_per_xy_or_r_in_units_of_printed_radius": "1/10000000000000000000000000000000000000",
+    "formulas": [
+      {
+        "kind": "incircle"
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 2
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 3
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 4
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 5
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 6
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 7
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 8
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 9
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 10
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 11
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 12
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 13
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 14
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 15
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 16
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 17
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 18
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 19
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 20
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 21
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 22
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 23
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 24
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 25
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 26
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 27
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 28
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 29
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 30
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 31
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 32
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 33
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 34
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 35
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 36
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 37
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 38
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 39
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 40
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 41
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 42
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 43
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 44
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 45
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 46
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 47
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 48
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 49
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 50
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 51
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 52
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 53
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 54
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 55
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 56
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 57
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 58
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 59
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 60
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 61
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 62
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 63
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 64
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 65
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 66
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 67
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 68
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 69
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 70
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 71
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 72
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 73
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 74
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 75
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 76
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 77
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 78
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 79
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 80
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 81
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 82
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 83
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 84
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 85
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 86
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 87
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 88
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 89
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 90
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 91
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 92
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 93
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 94
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 95
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 96
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 97
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 98
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 99
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 100
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 101
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 102
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 103
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 104
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 105
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 106
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 107
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 108
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 109
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 110
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 111
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 112
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 113
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 114
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 115
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 116
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 117
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 118
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 119
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 120
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 121
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 122
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 123
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 124
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 125
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 126
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 127
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 128
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 129
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 130
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 131
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 132
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 133
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 134
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 135
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 136
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 137
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 138
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 139
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 140
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 1,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 141
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 2,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 2,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 142
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 3,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 3,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 143
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 4,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 4,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 144
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 5,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 5,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 145
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 6,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 6,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 146
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 7,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 7,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 147
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 8,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 8,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 148
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 9,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 9,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 149
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 10,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 10,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 150
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 11,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 11,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 151
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 12,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 12,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 152
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 13,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 13,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 153
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 14,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 14,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 154
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 15,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 15,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 155
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 16,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 16,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 156
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 17,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 17,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 157
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 18,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 18,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 158
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 19,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 19,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 159
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 20,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 20,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 160
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 21,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 21,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 161
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 22,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 22,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 162
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 23,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 23,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 163
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 24,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 24,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 164
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 25,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 25,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 165
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 26,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 26,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 166
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 27,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 27,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 167
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 28,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 28,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 168
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 29,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 29,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 169
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 30,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 30,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 170
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 31,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 31,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 171
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 32,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 32,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 172
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 33,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 33,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 173
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 34,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 34,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 174
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 35,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 35,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 175
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 36,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 36,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 2,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 1,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 176
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 37,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 37,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 177
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 38,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 38,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 178
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 39,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 39,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 179
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 40,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 40,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 180
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 41,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 41,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 181
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 42,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 42,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 182
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 43,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 43,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 183
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 44,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 44,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 184
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 45,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 45,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 185
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 46,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 46,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 186
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 47,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 47,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 187
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 48,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 48,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 188
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 49,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 49,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 189
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 50,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 50,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 190
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 51,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 51,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 191
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 52,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 52,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 192
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 53,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 53,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 193
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 54,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 54,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 194
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 55,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 55,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 195
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 56,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 56,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 196
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 57,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 57,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 197
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 58,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 58,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 198
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 59,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 59,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 199
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 60,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 60,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 200
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 61,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 61,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 201
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 62,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 62,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 202
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 63,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 63,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 203
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 64,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 64,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 204
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 65,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 65,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 205
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 66,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 66,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 206
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 67,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 67,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 207
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 68,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 68,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      }
+    ]
+  }
+}

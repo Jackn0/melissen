@@ -1,0 +1,12 @@
+# Byte-preserving checkout of the frozen proofs, manifests and replay logs.
+six/** -text
+T/** -text
+tests/** -text
+logs/** -text
+notes/recovery/** -text
+*.pdf binary
+
+research/** -text
+*.gif binary
+*.pyz binary
+*.gz binary

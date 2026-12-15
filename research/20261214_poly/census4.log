@@ -1,0 +1,4 @@
+edge subsets 18564 unlabelled interiors 68
+rejected 67 others via exact rational upper bounds
+max bound rounded up to 1e-8 1.44656082
+PASS

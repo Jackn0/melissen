@@ -1,0 +1,4 @@
+PASS phi0 interval 199833171559213611 199833171559214061 over 18446744073709551616
+PASS wall linear=True {'split': 31, 'right equality': 1, 'center': 27, 'left': 3, 'left equality': 1} depth 10
+PASS wall linear=False {'split': 38, 'right equality': 1, 'right': 1, 'center': 37} depth 7
+PASS triangles {'split': 304, 'center Q': 185, 'outside': 18, 'exact corner': 1, 'center 1': 101} depth 18

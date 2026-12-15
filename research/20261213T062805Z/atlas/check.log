@@ -1,0 +1,6 @@
+3 graphs 1 leaves 661 depth 18 {'split': 660, 'size': 23, 'total': 549, 'outside': 88, 'prefix': 1}
+4 graphs 7 leaves 6991 depth 19 {'split': 6984, 'outside': 452, 'prefix': 31, 'size': 415, 'total': 6069, 'add': 24}
+5 graphs 37 leaves 54922 depth 21 {'split': 54885, 'outside': 2392, 'prefix': 87, 'size': 3537, 'total': 48827, 'add': 79}
+6 graphs 186 leaves 419254 depth 25 {'split': 419068, 'outside': 10392, 'prefix': 384, 'size': 13493, 'total': 394762, 'add': 223}
+7 graphs 946 leaves 1030866 depth 25 {'split': 1029920, 'outside': 35999, 'prefix': 1193, 'size': 60471, 'total': 926760, 'add': 6443}
+8 graphs 4939 leaves 3006511 depth 25 {'split': 3001572, 'outside': 131035, 'size': 268681, 'prefix': 4141, 'total': 2588010, 'add': 14644}

@@ -1,0 +1,8 @@
+M N<=8 pass=14040 exterior=395 depth=20 first_fail_counts=3:174,4:572,5:1755,6:2996,7:3973,8:4964,
+P N<=8 pass=153518 exterior=273 depth=22 first_fail_counts=4:753,5:7071,6:25107,7:48516,8:72343,
+W N<=8 pass=545 exterior=0 depth=11 first_fail_counts=3:68,4:65,5:98,6:109,7:132,8:71,
+WC N<=8 pass=441 exterior=594 depth=16 first_fail_counts=4:162,5:112,6:225,7:215,8:320,
+WL N<=8 pass=833 exterior=1265 depth=17 first_fail_counts=4:305,5:260,6:441,7:545,8:546,
+L N<=8 pass=34019 exterior=596 depth=28 first_fail_counts=3:1421,4:2506,5:3053,6:6069,7:10961,8:10604,
+LA N<=8 pass=12136 exterior=343 depth=24 first_fail_counts=4:342,5:1028,6:1544,7:2894,8:6670,
+LB N<=8 pass=26198 exterior=0 depth=25 first_fail_counts=4:867,5:1382,6:3421,7:7618,8:12909,

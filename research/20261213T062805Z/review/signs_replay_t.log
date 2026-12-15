@@ -1,0 +1,6 @@
+search/tsign.cpp bits 39 8caa7e604adfa85206bdbe9269bd662fb4f82d106e0fe0f45e6b4f65f0ad0899
+row 31 cumulative 10068 margin 2296510
+PASS finite calls=10068 positive=5012 exterior=534 depth=5 events=12031295 margin_units=2296510 overflow_split=0
+search/tsmall.cpp bits 39 578d27f2d385fc84211f22ba175c5b5676058b1c1e5df370469e612b9223c190
+cost coefficient upper 181349759583/549755813888
+PASS small calls=1110 positive=582 exterior=485 depth=2 margin_units=441021871

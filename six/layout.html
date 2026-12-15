@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三角形里的六个圆 · 构造演示</title>
+<style>
+:root{--ink:#153832;--muted:#516661;--rim:#d3dfd8;--paper:#f4f5ef;--good:#126652;--rust:#97421d;--bg:#fff}
+*{box-sizing:border-box}body{margin:auto;padding:32px 22px 52px;max-width:1170px;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}h1,h2,p{margin:0}h1{font-size:clamp(28px,4.2vw,45px);letter-spacing:-.03em;line-height:1.27;margin-bottom:12px}h2{font-size:18px}a{color:var(--good);text-underline-offset:3px}nav,header,.flex,.legend,.ctrl,.step,#metrics{display:flex;flex-wrap:wrap;align-items:center;gap:9px}nav{justify-content:space-between;padding-bottom:22px;font-size:14px;color:var(--muted)}header{justify-content:space-between;padding-bottom:18px}header p,.muted,small{color:var(--muted)}main{display:grid;grid-template-columns:minmax(255px,310px) 1fr;gap:18px}.box{border-radius:16px;border:1px solid var(--rim);background:white;padding:21px;min-width:0}.controls{display:flex;flex-direction:column;gap:22px}.ctrl{margin-top:10px}.ctrl label{flex:1;min-width:56px;font-size:14px}input,button{font:inherit;color:inherit;border:1px solid #b8cac2;background:white;min-width:0;border-radius:9px;padding:7px 12px}input{width:100%;margin:5px 0 2px;padding:8px}button{cursor:pointer;font-size:14px}button:hover{background:#e5f4ec}button[aria-pressed=true],.em{border-color:var(--good);color:white;background:var(--good)}.em:hover{background:#0d493b}.step{gap:4px;margin-top:10px}.step button{flex:1;padding:9px 3px;font-weight:600;font-size:16px}.rule{border-top:1px solid var(--rim);padding-top:18px;font-size:14px}.visual{display:flex;flex-direction:column;justify-content:space-between}.legend{font-size:13px;color:var(--muted);gap:16px}.legend span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--swatch);margin-right:5px}#figure svg{display:block;width:100%;max-height:460px;margin:auto}#metrics{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;border-top:1px solid var(--rim);padding-top:16px}#metrics span{display:block;font-size:13px;color:var(--muted)}b{font-weight:650}#metrics b{font-size:clamp(16px,2.35vw,25px);line-height:1.45;overflow-wrap:anywhere}.err{color:var(--rust);font-weight:600}#why{padding-top:12px}.detail{margin:18px auto}.flex{justify-content:space-between}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;font-size:15px;white-space:nowrap;margin:14px 0}th{font-weight:500;color:var(--muted);font-size:14px}td,th{border-bottom:1px solid #e6ece8;padding:9px 12px}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left;padding-left:0}.gap{color:var(--rust)}footer{font-size:14px;color:var(--muted)}details{padding:15px 0}summary{cursor:pointer}details p{padding:7px 0}
+@media(max-width:755px){main{grid-template-columns:1fr}.controls{gap:12px}.rule{padding-top:10px}.box{padding:15px}body{padding:20px 12px}#metrics{gap:8px}#metrics b{font-size:16px}.legend{gap:10px}.visual{padding:12px}nav{padding-bottom:12px}td,th{padding:8px}.ctrl{margin-top:4px}}
+</style></head>
+<body>
+<nav><a href="index.html">← 研究记录</a><span>三角形圆填充　/　1 至 6 圆</span></nav>
+<header><div><h1>每一步都放入最大的圆</h1><p>改变三边或圆数，看看下一枚圆会落在哪个角，或哪条边的缝隙里。</p></div></header>
+<main><div class="box controls">
+<div><h2>三角形的边长</h2><div class="ctrl">
+<label>a · BC<input id="a" type="number" min="0" step="any" value="6"></label>
+<label>b · CA<input id="b" type="number" min="0" step="any" value="6"></label>
+<label>c · AB<input id="c" type="number" min="0" step="any" value="6"></label></div>
+<div class="ctrl" id="presets"><button data-sides="6 6 6">等边</button><button data-sides="3 4 5">直角</button><button data-sides="2 9 10">狭长</button><button data-sides="6 7 8">不等边</button></div></div>
+<div><h2>放入的圆数</h2><div class="step" id="steps" role="group" aria-label="放入的圆数"><button aria-pressed="false" data-step="1">1</button><button aria-pressed="false" data-step="2">2</button><button aria-pressed="false" data-step="3">3</button><button aria-pressed="false" data-step="4">4</button><button aria-pressed="false" data-step="5">5</button><button aria-pressed="true" data-step="6">6</button></div></div>
+<p id="error" role="alert" class="err" hidden></p>
+<div class="rule"><h2>这一布局的选择</h2><p id="why" aria-live="polite"></p></div>
+</div>
+<section id="drawing" class="box visual"><div class="flex">
+<div class="legend"><span style="--swatch:#167561">内切圆</span><span style="--swatch:#396699">角链圆</span><span style="--swatch:#b55724">侧缝圆</span></div><button id="svg">保存 SVG</button>
+</div><div id="figure"></div><div id="metrics"></div></section></main>
+<section id="data" class="box detail">
+<div class="flex"><h2>圆心与半径</h2><button id="csv" class="em">导出 CSV</button></div>
+<div class="table-wrap"><table><thead><tr><th>顺序</th><th>位置</th><th>圆心 x</th><th>圆心 y</th><th>半径</th><th>面积</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>以 A 为原点，B 在 x 轴正向，C 在上半平面。图中的编号与放入顺序一致。极小圆的编号只在表内显示。</small></section>
+<footer>数学结论覆盖任意非退化三角形的前六步，允许任意并列选择。网页用双精度近似计算，只展示一组取法。极细的三角形或接近并列时，舍入可能改变位置选择。<details><summary>查看面积公式与验证范围</summary><p>R 是三角形内切圆的半径。令 tᵢ = tan((π − αᵢ)/4)，角链上第 j 个新增圆的半径为 R tᵢ²ʲ。令 g 为三个 (tᵢ/(1+tᵢ))² 的最大值。圆心到内心的方向依据所选角和边决定。</p>
+<p>把总面积除以 πR²，记只使用角链和内切圆时能取得的最大值为 Cₙ。前四步的最优值为 Cₙ。第五步为 F₅ = max(C₅, C₄ + g²)，第六步为 F₆ = max(C₆, F₅ + g²)。</p>
+<p><a href="Independent/Statement.lean">形式化题面</a>　<a href="Six/Result.lean">面积定理</a>　<a href="Independent/Positive.lean">半径序列</a></p></details></footer>
+<script id="math">
+// All geometry is first computed in units of the longest side.
+function construct(sides,n){
+  if (!Number.isInteger(n)||n<1||n>6) throw Error("圆数需在 1 至 6 之间。");
+  if(sides.length!==3 || !sides.every(x=>Number.isFinite(x)&&x>0))throw Error("请输入三个正的有限边长。");
+  const unit=Math.max(...sides);
+  const [a,b,c]=sides.map(x=>x/unit),e=[a,b,c];
+  const [p,q,v]=[...e].sort((x,y)=>x-y);
+  if(!(p>v-q) || !([...sides].sort((x,y)=>x-y).slice(0,2).reduce((x,y)=>x+y)>unit))throw Error("最短的两条边之和必须大于最长边。");
+  const s=(a+b+c)/2;
+  // s - a_i, evaluated with the smaller addend last.
+  const d=e.map((x,i)=>{const u=e[(i+1)%3],w=e[(i+2)%3];return (Math.min(u,w)+(Math.max(u,w)-x))/2});
+  const delta=Math.sqrt(s*d[0]*d[1]*d[2]),R=delta/s;
+  if(!(R>1e-10) || !Number.isFinite(unit**2) || !(R*unit>1e-150))throw Error("此比例或量级超出浮点演示的可靠范围，请调整边长或单位。");
+  const V=[[0,0],[c,0],[c/2+((b-a)/c)*(b+a)/2,2*delta/c]], I=[d[0],R];
+  const t=e.map((_,i)=>{
+    const j=(i+1)%3,k=(i+2)%3,bc=e[j]*e[k];
+    return Math.sqrt(s*d[i]/bc)/(1+Math.sqrt(d[j]*d[k]/bc));
+  });
+  const peak=t.indexOf(Math.max(...t)),T=t[peak],g=(T/(1+T))**2;
+  const norm=e.map((x,i)=>{
+    const [px,py]=V[(i+1)%3],[qx,qy]=V[(i+2)%3];
+    return [(qy-py)/x,(px-qx)/x];
+  });
+  const discs=[{pos:I,r:R,kind:0,note:"内切圆"}], count=[0,0,0],abc="ABC";
+  let used=0;
+  while(discs.length<n){
+    const head=t.map((u,i)=>u**(2*(count[i]+1)));
+    const j=head.indexOf(Math.max(...head));
+    if(discs.length>=4&&used<2&&g>head[j]){
+      const wall=(peak+1+used)%3;
+      const pos=I.map((x,k)=>x+(T-g)*R*norm[wall][k]+(1-T)*(V[peak][k]-x));
+      discs.push({pos,r:g*R,kind:2,note:abc[peak]+" 角 · "+abc[(wall+1)%3]+abc[(wall+2)%3]+" 边侧缝"});
+      used++;
+    }else{
+      const pos=I.map((x,k)=>V[j][k]+head[j]*(x-V[j][k]));
+      discs.push({pos,r:head[j]*R,kind:1,note:abc[j]+" 角 · 第 "+(++count[j])+" 层"});
+    }
+  }
+  const totals=[0,1];
+  for(let i=2;i<=6;i++){
+    let best=0;
+    for(let x=0;x<i;x++)for(let y=0;x+y<i;y++){
+      let z=i-1-x-y,sum=1;
+      [x,y,z].forEach((m,j)=>{for(let k=1;k<=m;k++)sum+=t[j]**(4*k)});
+      best=Math.max(best,sum);
+    }
+    totals.push(best);
+  }
+  const F5=Math.max(totals[5],totals[4]+g*g);
+  const value=n===6?Math.max(totals[6],F5+g*g):n===5?F5:totals[n];
+  const A=Math.PI*discs.reduce((acc,o)=>acc+o.r*o.r,0);
+  if(!Number.isFinite(A)||Math.abs(A/(Math.PI*R*R)-value)>1e-9)throw Error("数值核对失败，请检查输入的尺度。");
+  return {discs,V,t,g,unit,R,delta,area:A,ratio:A/delta,value,chain:totals[n],used};
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=x=>+x.toPrecision(9)+'';
+const inputs=Array.from('abc').map($);
+let n=6,svg='',csv='';
+function draw(o){
+  const {V,discs,unit}=o;
+  const xs=V.map(x=>x[0]),lo=Math.min(...xs),hi=Math.max(...xs);
+  const H=V[2][1],scale=Math.min(704/(hi-lo),402/H);
+  const pos=([x,y])=>[390+(x-(lo+hi)/2)*scale,238+(H/2-y)*scale];
+  const vs=V.map(pos);
+  let body='<polygon points="'+vs.map(p=>p.join(',')).join(' ')+'" stroke="#24453e" stroke-width="2.5" fill="#fcfcf8" stroke-linejoin="round"/>';
+  const marks=['#167561','#396699','#b55724'],fills=['#d2eee4','#dce8f9','#fbe3ce'];
+  discs.forEach(({kind,r,pos:p,note},j)=>{
+    const [x,y]=pos(p),a=r*scale;
+    body+='<circle cx="'+x+'" cy="'+y+'" r="'+a+'" fill="'+fills[kind]+'" stroke="'+marks[kind]+'" stroke-width="'+Math.min(a/4,2)+'"><title>'+(j+1)+' · '+note+' · r ≈ '+fmt(r*unit)+'</title></circle>';
+    if(a>=8)body+='<text x="'+x+'" y="'+y+'" text-anchor="middle" dy=".35em" font-size="'+Math.min(23,a*1.13)+'" font-weight="650" fill="'+marks[kind]+'">'+(j+1)+'</text>';
+  });
+  vs.forEach(([x,y],i)=>{
+    const [dx,dy]=[[-14,22],[14,22],[0,-12]][i];
+    body+='<text fill="#24453e" x="'+(x+dx)+'" y="'+(y+dy)+'" text-anchor="middle" font-size="19">'+'ABC'[i]+'</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 476" role="img" aria-label="三角形内的 '+n+' 个圆" font-family="system-ui,sans-serif"><rect width="780" height="476" fill="white"/>'+body+'</svg>';
+}
+function refresh(){
+  for(const btn of $('steps').children)btn.setAttribute('aria-pressed',String(Number(btn.dataset.step)===n));
+  let o;
+  try{o=construct(inputs.map(i=>+i.value),n)}catch(exc){
+    $('error').textContent=exc.message;
+    $('error').hidden=false;$('drawing').hidden=true;$('drawing').style.display='none';$('data').hidden=true;$('why').textContent='请调整输入后再试。';
+    return;
+  }
+  $('drawing').hidden=false;$('drawing').style.display='';$('data').hidden=false;$('error').hidden=true;
+  svg=draw(o);$('figure').innerHTML=svg;
+  const delta=o.delta*o.unit**2,area=o.area*o.unit**2;
+  $('metrics').innerHTML=[['圆面积和',fmt(area)],['三角形面积',fmt(delta)],['覆盖率',(o.ratio*100).toFixed(4)+'%']].map(([a,b])=>'<div><span>'+a+'</span><b>'+b+'</b></div>').join('');
+  $('why').textContent= n===1 ? '第一步取内切圆，它与三条边都相切。' : (o.used
+    ? '选中了 '+o.used+' 枚侧缝圆。与只取内切圆及三条角链相比，面积和提高了 '+((o.value/o.chain-1)*100).toFixed(5)+'%。'
+    : '当前各步都能取内切圆或角链圆。角链沿角平分线延伸，每一枚新圆与该角的两边相切。') +
+    (n>=4?' 最大侧缝圆半径约为 '+fmt(o.g*o.R*o.unit)+'。':'');
+  csv='step,location,x,y,radius,area\n';
+  $('rows').innerHTML=o.discs.map(({kind,r,pos,note},i)=>{
+    const nums=[...pos.map(v=>v*o.unit),r*o.unit,Math.PI*(r*o.unit)**2];
+    csv+=[i+1,note,...nums].join(',')+'\n';
+    return '<tr class="'+(kind===2?'gap':'')+'"><td>'+(i+1)+'</td><td>'+note+'</td>'+nums.map(z=>'<td>'+fmt(z)+'</td>').join('')+'</tr>';
+  }).join('');
+}
+function download(ext,data,mime){
+  const a=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type:mime}));
+  a.href=url;a.download='triangle-'+n+'.'+ext;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('svg').onclick=()=>download('svg',svg,'image/svg+xml;charset=utf-8');
+$('csv').onclick=()=>download('csv','\ufeff'+csv,'text/csv;charset=utf-8');
+for(const a of inputs)a.addEventListener('input',refresh);
+for(const b of $('steps').children)b.onclick=()=>{n=Number(b.dataset.step);refresh()};
+for(const b of $('presets').children)b.onclick=()=>{const p=b.dataset.sides.split(' ');inputs.forEach((x,i)=>x.value=p[i]);refresh()};
+refresh();
+</script>
+</body></html>

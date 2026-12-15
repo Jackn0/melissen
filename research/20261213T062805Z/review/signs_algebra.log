@@ -1,0 +1,5 @@
+L shape, quartic chain recurrence and chained inequality passed.
+W external disk chain and leading loss passed.
+W opened wall geometry, both chains, paired weights passed.
+T tangency equations, angle coefficients and cancellation passed.
+Small-threshold constants passed.

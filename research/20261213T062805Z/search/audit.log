@@ -1,0 +1,26 @@
+Source checks 64 Python 36 C++ 70 Markdown 703 local links
+Numerical search only forces 8207 7671200
+Numerical search only octa 24566 43584800
+Numerical search only core_scan.fixed 1811 1931864064
+T/W log counts 6 38290 38291
+T/W log counts 8 38290 38291
+Logs consistent, L128 48 cases 7419223 leaves, strip 104 cases, pressure and crossing PASS
+Replayed verify_endpoints
+Replayed verify_wedge
+Replayed diff_verify
+Replayed dg_verify
+Replayed dg_verify dg_5337_48_4.dat
+Replayed dc_verify
+Replayed cd_verify
+Replayed cross_small
+Replayed root_audit
+Validated all three-axis input witnesses
+UBSan replay matched tsign
+UBSan replay matched tsmall
+UBSan replay matched cd_rings
+Weight hashes and tree counts weights 258 [153836, 0, 77047, 2160235, 14]
+Weight hashes and tree counts extended 100 [105216, 0, 52658, 1526814, 14]
+UBSan replay matched hp_verify
+UBSan replay matched hs_faster
+UBSan replay matched hs_ext
+Requested audit checks passed

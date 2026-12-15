@@ -1,0 +1,7 @@
+Begin T.Fast10.C0 Tue, 15 Dec 2026 02:07:40 +0800
+batch kernel replay T.Fast10.C0 2 modules 1 batches
+2026-12-15 02:07:48 0 2 12 8.1
+replaying T.Fast10.C0.Root0
+replaying T.Fast10.C0.Unit0_2
+kernel batches OK T.Fast10.C0 2
+End T.Fast10.C0 Tue, 15 Dec 2026 02:07:48 +0800 exit=0 seconds=8

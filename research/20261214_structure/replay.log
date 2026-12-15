@@ -1,0 +1,11 @@
+PASS base
+PASS ninth
+PASS mix
+PASS verify
+PASS quarter
+PASS exact constant comparisons
+PASS certificate counts and earlier reference logs
+PASS exhaustive 4-disk score agrees with earlier solver
+PASS 14-disk rational feasibility and restricted maximum, tested 8871 allocations and words
+g14/R = 4/49 greedy score minus restricted score = 5198278785099389221943/3641134618136387295
+greedy score / R^2 = 1.54227273307457 restricted score / R^2 = 1.4898336676603643

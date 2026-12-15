@@ -1,0 +1,2 @@
+'MelissenBridge.Graphs.C5.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Graphs.C6.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+PASS 258 continuous closed intervals, same SHA256 for both derivative verifiers
+FAR 1368 near 5360134 skipped 0 passed 2680196 max depth 19 trigonometric nodes 45584839

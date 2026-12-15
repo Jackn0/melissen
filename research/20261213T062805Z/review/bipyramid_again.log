@@ -1,0 +1,5 @@
+PASS moment margin 66775297/450000000
+PASS phi lower bound 0 base constant 6561/4802
+PASS phi lower bound 1/100 base constant 88573500000/64180888499
+PASS triangular endpoint phases and scaling
+PASS wedge endpoint and identity chi_B = 2 atan(h tan(delta/2))

@@ -1,0 +1,41 @@
+run c++ -std=c++17 -O3 -fno-sanitize-recover=all -fsanitize=undefined decorations.cpp -o decorations
+run c++ -std=c++17 -O3 -fno-sanitize-recover=all -fsanitize=undefined axis.cpp -o axis
+run decorations 10 M
+M N<=10 pass=28653 exterior=556 depth=20 first_fail_counts=3:174,4:572,5:1755,6:2996,7:3973,8:4964,9:6282,10:8492,
+run decorations 10 P
+P N<=10 pass=432902 exterior=480 depth=22 first_fail_counts=4:753,5:7071,6:25107,7:48516,8:72343,9:114441,10:165150,
+run python3 -B sector.py replay 3 4 5 6 7 8 9 10
+strip 3 1
+strip 4 3
+strip 5 12
+strip 6 52
+strip 7 241
+strip 8 1173
+strip 9 5929
+strip 10 30880
+run axis 10 axis3.in axis4.in axis5.in axis6.in axis7.in axis8.in axis9.in axis10.in
+Core 3, up to 10, graphs 1, leaves 50791, depth 22
+Core 4, up to 10, graphs 3, leaves 74979, depth 18
+Core 5, up to 10, graphs 12, leaves 132712, depth 16
+Core 6, up to 10, graphs 52, leaves 274704, depth 15
+Core 7, up to 10, graphs 241, leaves 572625, depth 14
+Core 8, up to 10, graphs 1173, leaves 1265345, depth 13
+Core 9, up to 10, graphs 5929, leaves 2756284, depth 12
+Core 10, up to 10, graphs 30880, leaves 5461944, depth 11
+run python3 -B angle.py replay 12 3 4 5 6
+angle 3 to 12 {'split': 842, 'passed': 843, 'core': 1} depth 12
+angle 4 to 12 {'split': 1522, 'passed': 1525, 'core': 3} depth 10
+angle 5 to 12 {'split': 4275, 'passed': 4287, 'core': 12} depth 10
+angle 6 to 12 {'split': 13966, 'passed': 14018, 'core': 52} depth 10
+run c++ -std=c++17 -O3 -shared -fPIC guess.cpp -o guess.so
+run python3 -B root.py guess.so 5 5 10 --start 0 --end 1
+start 5 5 10 12 0 1
+done 5 5 10 0 1 1.57 {'split': 9789, 'depth': 19, 'outside': 284, 'y': 37, 'width': 1, 'size': 355, 'area': 9113, 'graphs': 1}
+run python3 -B root.py guess.so 9 5 10 --start 1700 --end 1703
+start 9 5 10 5929 1700 1703
+done 9 5 10 1700 1703 1.13 {'split': 5198, 'depth': 17, 'outside': 274, 'y': 84, 'width': 3, 'size': 1470, 'area': 3370, 'graphs': 3}
+run python3 -B root.py guess.so 10 5 10 --start 22999 --end 23002
+start 10 5 10 30880 22999 23002
+progress 23000 0.28 {'split': 603, 'depth': 16, 'y': 14, 'outside': 70, 'area': 456, 'size': 64, 'graphs': 1}
+done 10 5 10 22999 23002 0.5 {'split': 2012, 'depth': 16, 'y': 38, 'outside': 220, 'area': 1538, 'size': 219, 'graphs': 3}
+PASS T example and small cores, W replay m=3..6, L complete rerun through 10

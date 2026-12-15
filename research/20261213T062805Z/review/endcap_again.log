@@ -1,0 +1,43 @@
+PASS shift {'split': 20, 'positive': 21} depth 5
+PASS wall 254 0 {'split': 984, 'outside': 148, 'equality': 211, 'center': 626} depth 16
+PASS wall 254 1 {'split': 355, 'center': 192, 'equality': 99, 'outside': 65} depth 14
+PASS wall 254 2 {'split': 659, 'center': 659, 'corner': 1} depth 13
+PASS height 2075 cap 805 cost 0 {'split': 150, 'center-2': 62, 'outside': 15, 'center-1': 21, 'center-0': 53} depth 12
+PASS height 2014 cap 1000 cost 19 {'split': 117, 'center-2': 59, 'outside': 11, 'center-0': 48} depth 14
+PASS height 2075 cap 1000 cost 28 {'split': 122, 'center-2': 55, 'outside': 11, 'center-0': 57} depth 14
+PASS shift {'positive': 1} depth 0
+PASS wall 255 0 {'split': 494, 'outside': 29, 'equality': 48, 'center': 418} depth 13
+PASS wall 255 1 {'split': 100, 'center': 43, 'equality': 33, 'outside': 25} depth 13
+PASS wall 255 2 {'split': 307, 'center': 307, 'corner': 1} depth 11
+PASS BC {'split': 43, 'corner': 1, 'center': 43} depth 7
+PASS height 2140 cap 835 cost 0 {'split': 188, 'center-2': 77, 'outside': 14, 'center-1': 27, 'center-0': 71} depth 14
+PASS height 2140 cap 1000 cost 30 {'split': 126, 'center-2': 52, 'outside': 12, 'center-0': 63} depth 14
+PASS d[400,800] side=-1 special=False {'split': 668, 'outside': 62, 'slope': 607} depth 12
+PASS d[400,800] side=-1 special=True {'split': 405, 'outside': 80, 'slope': 326} depth 15
+PASS d[400,800] side=1 special=False {'split': 638, 'outside': 62, 'slope': 577} depth 12
+PASS d[400,800] side=1 special=True {'split': 306, 'outside': 65, 'slope': 242} depth 15
+PASS d[800,1400] side=-1 special=False {'split': 689, 'outside': 86, 'slope': 604} depth 13
+PASS d[800,1400] side=-1 special=True {'split': 258, 'outside': 64, 'slope': 195} depth 13
+PASS d[800,1400] side=1 special=False {'split': 642, 'outside': 80, 'slope': 563} depth 12
+PASS d[800,1400] side=1 special=True {'split': 186, 'outside': 52, 'slope': 135} depth 12
+PASS d[1400,1750] side=-1 special=False {'split': 281, 'outside': 27, 'slope': 255} depth 11
+PASS d[1400,1750] side=-1 special=True {'split': 70, 'outside': 31, 'slope': 40} depth 10
+PASS d[1400,1750] side=1 special=False {'split': 254, 'outside': 29, 'slope': 226} depth 11
+PASS d[1400,1750] side=1 special=True {'split': 42, 'outside': 18, 'slope': 25} depth 8
+PASS d[1750,2340] side=-1 special=False {'split': 327, 'outside': 32, 'slope': 296} depth 12
+PASS d[1750,2340] side=-1 special=True {'split': 85, 'outside': 33, 'slope': 53} depth 10
+PASS d[1750,2340] side=1 special=False {'split': 268, 'outside': 28, 'slope': 241} depth 11
+PASS d[1750,2340] side=1 special=True {'split': 42, 'outside': 20, 'slope': 23} depth 8
+PASS d[2340,3540] side=-1 special=False {'split': 526, 'outside': 47, 'slope': 480} depth 13
+PASS d[2340,3540] side=-1 special=True {'split': 147, 'outside': 42, 'slope': 106} depth 10
+PASS d[2340,3540] side=1 special=False {'split': 368, 'outside': 43, 'slope': 326} depth 12
+PASS d[2340,3540] side=1 special=True {'split': 40, 'outside': 20, 'slope': 21} depth 9
+PASS d[3540,4600] side=-1 special=False {'split': 580, 'outside': 80, 'slope': 501} depth 17
+PASS d[3540,4600] side=-1 special=True {'split': 118, 'outside': 31, 'slope': 88} depth 9
+PASS d[3540,4600] side=1 special=False {'split': 256, 'outside': 23, 'slope': 234} depth 11
+PASS d[3540,4600] side=1 special=True {'split': 19, 'outside': 14, 'slope': 6} depth 7
+PASS d[4600,7500] side=0 special=False {'split': 764, 'outside': 101, 'slope': 664} depth 18
+PASS d[4600,7500] side=0 special=True {'split': 422, 'outside': 32, 'slope': 391} depth 12
+PASS d[7500,10000] side=0 special=False {'split': 167, 'outside': 33, 'slope': 135} depth 14
+PASS d[7500,10000] side=0 special=True {'split': 119, 'outside': 16, 'slope': 104} depth 11
+PASS original logs replay

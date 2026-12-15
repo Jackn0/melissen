@@ -1,0 +1,41 @@
+non-library declarations reached from public results 22234
+Six declarations 20880
+Bridge declarations 146
+Independent declarations 34
+Modules declarations 2331
+Results declarations 12
+Definitions declarations 85
+compiler auxiliary functions [MelissenBridge.Coding.Tree.all._unsafe_rec,
+ MelissenBridge.Cells.beta._unsafe_rec,
+ MelissenBridge.Graphs.Book.done._unsafe_rec,
+ MelissenBridge.Graphs.follows._unsafe_rec,
+ MelissenBridge.Coding.mask._unsafe_rec,
+ MelissenBridge.Coding.Tree.has._unsafe_rec,
+ MelissenBridge.Sweep.path._unsafe_rec,
+ MelissenBridge.Coding.fence._unsafe_rec,
+ MelissenBridge.Cells.sumSq._unsafe_rec,
+ MelissenBridge.Coding.additions._unsafe_rec,
+ MelissenBridge.Cells.check._unsafe_rec,
+ MelissenBridge.Coding.Tree.every._unsafe_rec,
+ MelissenBridge.Model.scale._unsafe_rec,
+ MelissenBridge.Graphs.renamed._unsafe_rec,
+ MelissenBridge.Coding.removals._unsafe_rec,
+ MelissenBridge.Graphs.Book.read._unsafe_rec,
+ Malfatti.Apex.run._unsafe_rec,
+ MelissenBridge.Cells.alpha._unsafe_rec,
+ MelissenBridge.Coding.base._unsafe_rec]
+indexed statement dependencies [IndexedPacking.TheoremThroughSix,
+ IndexedPacking.Point,
+ IndexedPacking.Claim,
+ IndexedPacking.Rule,
+ IndexedPacking.Feasible]
+indexed theorem axioms [propext, Classical.choice, Quot.sound]
+inspection passed
+'IndexedPacking.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.indexed_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.melissen_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.exact_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.strictly_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.unique_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.nonincreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.positive_result' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,90 @@
+progress 0 10000 {'radius': 10000, 'core': 10000} 1.38
+progress 0 20000 {'radius': 20000, 'core': 20000} 2.75
+progress 0 30000 {'radius': 30007, 'core': 30000, 'split': 7} 4.1
+progress 0 40000 {'radius': 40049, 'core': 40000, 'split': 49} 5.46
+progress 0 50000 {'radius': 50151, 'core': 50000, 'split': 151} 6.73
+progress 0 60000 {'radius': 60151, 'core': 60000, 'split': 151} 8.09
+progress 0 70000 {'radius': 70151, 'core': 70000, 'split': 151} 9.45
+progress 0 80000 {'radius': 80159, 'core': 80000, 'split': 159} 10.81
+progress 0 90000 {'radius': 90215, 'core': 90000, 'split': 215} 12.14
+progress 0 100000 {'radius': 100659, 'core': 100000, 'split': 659} 13.64
+progress 0 110000 {'radius': 111378, 'core': 110000, 'split': 1378} 15.09
+progress 0 120000 {'radius': 122019, 'core': 120000, 'split': 2019} 16.52
+progress 0 130000 {'radius': 132019, 'core': 130000, 'split': 2019} 17.89
+progress 0 140000 {'radius': 142036, 'core': 140000, 'split': 2036} 19.22
+progress 0 150000 {'radius': 152101, 'core': 150000, 'split': 2101} 20.55
+progress 0 160000 {'radius': 162516, 'core': 160000, 'split': 2516} 21.96
+progress 0 170000 {'radius': 174204, 'core': 170000, 'split': 4204} 23.71
+progress 0 180000 {'radius': 185667, 'core': 180000, 'split': 5667} 25.43
+progress 0 190000 {'radius': 195667, 'core': 190000, 'split': 5667} 26.86
+progress 0 200000 {'radius': 205739, 'core': 200000, 'split': 5739} 28.28
+progress 0 210000 {'radius': 216406, 'core': 210000, 'split': 6406} 29.75
+progress 0 220000 {'radius': 228845, 'core': 220000, 'split': 8845} 31.53
+progress 0 230000 {'radius': 238846, 'core': 230000, 'split': 8846} 32.88
+progress 0 240000 {'radius': 249022, 'core': 240000, 'split': 9022} 34.23
+progress 0 250000 {'radius': 260120, 'core': 250000, 'split': 10120} 35.79
+progress 0 260000 {'radius': 270352, 'core': 260000, 'split': 10352} 37.15
+progress 0 270000 {'radius': 280352, 'core': 270000, 'split': 10352} 38.5
+progress 0 280000 {'radius': 290390, 'core': 280000, 'split': 10390} 39.86
+progress 0 290000 {'radius': 300626, 'core': 290000, 'split': 10626} 41.24
+progress 0 300000 {'radius': 311278, 'core': 300000, 'split': 11278} 42.77
+progress 0 310000 {'radius': 323581, 'core': 310000, 'split': 13599, 'area': 18} 44.56
+progress 0 320000 {'radius': 336618, 'core': 320000, 'split': 16696, 'area': 78} 46.44
+progress 0 330000 {'radius': 348906, 'core': 330000, 'split': 19056, 'area': 150} 48.18
+progress 0 340000 {'radius': 358906, 'core': 340000, 'split': 19056, 'area': 150} 49.55
+progress 0 350000 {'radius': 369249, 'core': 350000, 'split': 19399, 'area': 150} 50.98
+progress 0 360000 {'radius': 380048, 'core': 360000, 'split': 20198, 'area': 150} 52.47
+progress 0 370000 {'radius': 393289, 'core': 370000, 'split': 23471, 'area': 182} 54.44
+progress 0 380000 {'radius': 407885, 'core': 380000, 'split': 28183, 'area': 298} 56.68
+progress 0 390000 {'radius': 424304, 'core': 390000, 'split': 34900, 'area': 596} 59.14
+progress 0 400000 {'radius': 435800, 'core': 400000, 'split': 36517, 'area': 717} 60.66
+progress 0 410000 {'radius': 445987, 'core': 410000, 'split': 36704, 'area': 717} 61.92
+progress 0 420000 {'radius': 457556, 'core': 420000, 'split': 38274, 'area': 718} 63.48
+progress 0 430000 {'radius': 471588, 'core': 430000, 'split': 42331, 'area': 743} 65.48
+progress 0 440000 {'radius': 488747, 'core': 440000, 'split': 49643, 'area': 896} 68.05
+progress 0 450000 {'radius': 503389, 'core': 450000, 'split': 54405, 'area': 1016} 70.08
+progress 0 460000 {'radius': 513742, 'core': 460000, 'split': 54758, 'area': 1016} 71.39
+progress 0 470000 {'radius': 526381, 'core': 470000, 'split': 57397, 'area': 1016} 73.1
+progress 0 480000 {'radius': 543739, 'core': 480000, 'split': 64785, 'area': 1046} 75.68
+progress 0 490000 {'radius': 553999, 'core': 490000, 'split': 65045, 'area': 1046} 76.95
+progress 0 500000 {'radius': 567319, 'core': 500000, 'split': 68365, 'area': 1046} 78.78
+progress 0 510000 {'radius': 578162, 'core': 510000, 'split': 69208, 'area': 1046} 80.17
+progress 0 520000 {'radius': 588166, 'core': 520000, 'split': 69212, 'area': 1046} 81.4
+progress 0 530000 {'radius': 598904, 'core': 530000, 'split': 69950, 'area': 1046} 82.78
+progress 0 540000 {'radius': 610676, 'core': 540000, 'split': 71729, 'area': 1053} 84.45
+progress 0 550000 {'radius': 624527, 'core': 550000, 'split': 75668, 'area': 1141} 86.5
+progress 0 560000 {'radius': 642348, 'core': 560000, 'split': 84143, 'area': 1795} 89.19
+progress 0 570000 {'radius': 660259, 'core': 570000, 'split': 93860, 'area': 3601} 91.99
+progress 0 580000 {'radius': 670317, 'core': 580000, 'split': 93918, 'area': 3601} 93.23
+progress 0 590000 {'radius': 682257, 'core': 590000, 'split': 95867, 'area': 3610} 94.84
+progress 0 600000 {'radius': 696032, 'core': 600000, 'split': 99690, 'area': 3658} 96.81
+progress 0 610000 {'radius': 714301, 'core': 610000, 'split': 108408, 'area': 4107} 99.56
+progress 0 620000 {'radius': 738457, 'core': 620000, 'split': 125922, 'area': 7465} 103.71
+progress 0 630000 {'radius': 748873, 'core': 630000, 'split': 126438, 'area': 7565} 105.04
+progress 0 640000 {'radius': 761501, 'core': 640000, 'split': 129068, 'area': 7567} 106.79
+progress 0 650000 {'radius': 779557, 'core': 650000, 'split': 137290, 'area': 7733} 109.49
+progress 0 660000 {'radius': 801541, 'core': 660000, 'split': 150936, 'area': 9395} 112.96
+progress 0 670000 {'radius': 813108, 'core': 670000, 'split': 152503, 'area': 9395} 114.5
+progress 0 680000 {'radius': 832753, 'core': 680000, 'split': 162348, 'area': 9595} 117.47
+progress 0 690000 {'radius': 846279, 'core': 690000, 'split': 165890, 'area': 9611} 119.27
+progress 0 700000 {'radius': 856931, 'core': 700000, 'split': 166542, 'area': 9611} 120.65
+progress 0 710000 {'radius': 867952, 'core': 710000, 'split': 167565, 'area': 9613} 122.19
+progress 0 720000 {'radius': 881096, 'core': 720000, 'split': 170759, 'area': 9663} 124.16
+progress 0 730000 {'radius': 900373, 'core': 730000, 'split': 181334, 'area': 10961} 127.4
+progress 0 740000 {'radius': 921329, 'core': 740000, 'split': 198105, 'area': 16776} 131.75
+progress 0 750000 {'radius': 931766, 'core': 750000, 'split': 198542, 'area': 16776} 133.1
+progress 0 760000 {'radius': 947326, 'core': 760000, 'split': 204252, 'area': 16926} 135.5
+progress 0 770000 {'radius': 971222, 'core': 770000, 'split': 221669, 'area': 20447} 139.93
+progress 0 780000 {'radius': 986761, 'core': 780000, 'split': 230918, 'area': 24157} 142.96
+progress 0 790000 {'radius': 1004326, 'core': 790000, 'split': 238758, 'area': 24432} 145.7
+progress 0 800000 {'radius': 1024002, 'core': 800000, 'split': 250388, 'area': 26386} 149.02
+progress 0 810000 {'radius': 1041745, 'core': 810000, 'split': 258277, 'area': 26532} 151.77
+progress 0 820000 {'radius': 1052381, 'core': 820000, 'split': 258914, 'area': 26533} 153.15
+progress 0 830000 {'radius': 1068730, 'core': 830000, 'split': 266050, 'area': 27320} 155.68
+progress 0 840000 {'radius': 1087376, 'core': 840000, 'split': 280724, 'area': 33348} 159.3
+progress 0 850000 {'radius': 1103056, 'core': 850000, 'split': 286894, 'area': 33838} 161.57
+progress 0 860000 {'radius': 1122201, 'core': 860000, 'split': 300473, 'area': 38272} 165.14
+progress 0 870000 {'radius': 1140337, 'core': 870000, 'split': 309348, 'area': 39011} 168.16
+progress 0 880000 {'radius': 1156224, 'core': 880000, 'split': 318020, 'area': 41796} 171.24
+progress 0 890000 {'radius': 1172426, 'core': 890000, 'split': 325513, 'area': 43087} 174.06
+done 0 897380 {'radius': 1182912, 'core': 897380, 'split': 329297, 'area': 43765} 175.76

@@ -1,0 +1,5 @@
+original 1.415106672 < S < 1.415106673
+flips 3 reduced size 4 post-redistribution S <= 1.403854893
+flips 6 reduced size 5 post-redistribution S <= 1.388506013
+greedy S >= 1.423079295
+PASS all 9 flips strictly worse even with subsequent recursive redistribution

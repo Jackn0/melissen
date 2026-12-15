@@ -1,0 +1,4 @@
+'MelissenBridge.Sweep.contact_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Sweep.exact_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Six.five_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Six.six_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

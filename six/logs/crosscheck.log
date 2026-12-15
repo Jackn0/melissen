@@ -1,0 +1,5 @@
+N=5 states=7607 terminal=1144 graphs=399
+area=4980 base=14096 excluded=446 leaves=1245 max_depth=8 pair=33044 symbolic=279 trees=120 wall_coeff=82680
+N=6 states=102351 terminal=15420 graphs=2530
+area=46300 base=146660 excluded=4125 leaves=11575 max_depth=11 pair=403804 symbolic=1536 trees=994 wall_coeff=848808
+PASS redundant finite checks

@@ -1,0 +1,15 @@
+49d03c0fa2bbaea8faeee2dee1720c832a52e48ed308393537ce2ab2c9cb4880 prove.cpp
+b8bf8a2543981e8ec2b64ab8e480fb0834821fea518bc14c3eaf381368208ecd dyadic.hpp
+c5cc4415505c6444733cfa651c516b937829f5c7aa2c8ee875622d780c638322 precision.py
+9d2cc8060dcda0a67cc42476a0e5fdf568c955e314831a1dd4ced827d8ad3a7b fit_5370_48_3.dat
+run python3 -B ./shear/precision.py ./shear/fit_5370_48_3.dat
+spline and shear 48 276
+integral floor_1e9 1863463208 times b floor_1e9 1000679743
+bits 36
+run clang++ -O3 -std=c++17 -Wall -Wextra -ftrapv -fsanitize=undefined,implicit-integer-truncation -fno-sanitize-recover=all ./review/<temporary>/probe.cpp -o ./review/<temporary>/verify
+run ./review/<temporary>/verify 48 ./shear/fit_5370_48_3.dat
+ok 48 2332377 1166189 40
+bits 40
+run clang++ -O3 -std=c++17 -Wall -Wextra -ftrapv -fsanitize=undefined,implicit-integer-truncation -fno-sanitize-recover=all ./review/<temporary>/probe.cpp -o ./review/<temporary>/verify
+run ./review/<temporary>/verify 48 ./shear/fit_5370_48_3.dat
+ok 48 2345843 1172922 40

@@ -1,0 +1,3 @@
+field tests {'rejections': 1, 'Pell_signs': 1024, 'field_identities': 1500}
+all 720 orders of one optimum have identical final area, accepted greedy orders 12
+PASS exact rational constructor and verifier {'rejections': 20, 'Pell_signs': 1024, 'field_identities': 1500, 'triangles': 613, 'prefixes': 3408, 'dimension_2': 49, 'dimension_4': 300, 'dimension_8': 264, 'scaled_roundtrips': 42}

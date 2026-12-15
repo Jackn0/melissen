@@ -1,0 +1,234 @@
+Begin T.Fast10.C5 Tue, 15 Dec 2026 04:32:24 +0800
+batch kernel replay T.Fast10.C5 187 modules 43 batches
+2026-12-15 04:35:41 3 5 391 196.3
+2026-12-15 04:36:00 2 5 325 215.5
+2026-12-15 04:36:02 4 5 588 216.7
+2026-12-15 04:37:45 0 4 89 320.0
+2026-12-15 04:39:25 1 7 290 420.3
+2026-12-15 04:39:40 5 5 607 238.6
+2026-12-15 04:40:09 6 6 1195 248.6
+2026-12-15 04:40:20 7 6 1124 258.2
+2026-12-15 04:42:25 8 6 1334 280.1
+2026-12-15 04:44:06 9 5 300 280.3
+2026-12-15 04:44:18 10 4 155 278.2
+2026-12-15 04:44:24 11 5 444 254.9
+2026-12-15 04:45:28 12 4 152 308.4
+2026-12-15 04:45:46 13 5 905 201.1
+2026-12-15 04:47:42 15 4 236 203.8
+2026-12-15 04:47:43 16 5 1001 198.9
+2026-12-15 04:49:15 14 6 387 309.2
+2026-12-15 04:50:16 18 5 565 269.6
+2026-12-15 04:51:05 17 7 1196 337.3
+2026-12-15 04:51:34 19 5 1096 232.2
+2026-12-15 04:53:07 20 5 184 323.9
+2026-12-15 04:53:51 21 6 1113 276.5
+2026-12-15 04:54:22 22 4 203 246.5
+2026-12-15 04:54:35 24 5 616 181.4
+2026-12-15 04:54:55 23 5 558 229.6
+2026-12-15 04:56:35 25 4 158 207.9
+2026-12-15 04:56:46 28 3 531 130.5
+2026-12-15 04:56:57 26 4 488 186.3
+2026-12-15 04:57:36 27 5 711 193.2
+2026-12-15 04:58:41 29 5 1021 225.7
+2026-12-15 04:59:53 32 4 787 175.2
+2026-12-15 05:00:27 31 5 864 221.6
+2026-12-15 05:00:49 30 5 202 254.5
+2026-12-15 05:01:20 34 3 215 158.9
+2026-12-15 05:01:37 33 5 583 241.1
+2026-12-15 05:01:52 35 3 305 119.2
+2026-12-15 05:02:09 36 2 70 101.5
+2026-12-15 05:02:36 37 2 172 106.6
+2026-12-15 05:02:56 40 2 36 64.4
+2026-12-15 05:02:57 39 2 361 80.2
+2026-12-15 05:03:00 38 2 319 99.9
+2026-12-15 05:03:05 41 1 107 56.2
+2026-12-15 05:03:14 42 1 307 38.2
+replaying T.Fast10.C5.Root5
+replaying T.Fast10.C5.Unit5_33714
+replaying T.Fast10.C5.Unit5_33767
+replaying T.Fast10.C5.Unit5_33783
+replaying T.Fast10.C5.Unit5_33799
+replaying T.Fast10.C5.Unit5_33809
+replaying T.Fast10.C5.Unit5_33819
+replaying T.Fast10.C5.Unit5_33828
+replaying T.Fast10.C5.Unit5_33844
+replaying T.Fast10.C5.Unit5_33859
+replaying T.Fast10.C5.Unit5_33883
+replaying T.Fast10.C5.Unit5_33907
+replaying T.Fast10.C5.Unit5_33935
+replaying T.Fast10.C5.Unit5_33938
+replaying T.Fast10.C5.Unit5_33946
+replaying T.Fast10.C5.Unit5_33949
+replaying T.Fast10.C5.Unit5_33951
+replaying T.Fast10.C5.Unit5_33965
+replaying T.Fast10.C5.Unit5_33973
+replaying T.Fast10.C5.Unit5_33991
+replaying T.Fast10.C5.Unit5_34008
+replaying T.Fast10.C5.Unit5_34015
+replaying T.Fast10.C5.Unit5_34022
+replaying T.Fast10.C5.Unit5_34029
+replaying T.Fast10.C5.Unit5_34036
+replaying T.Fast10.C5.Unit5_34043
+replaying T.Fast10.C5.Unit5_34049
+replaying T.Fast10.C5.Unit5_34070
+replaying T.Fast10.C5.Unit5_34091
+replaying T.Fast10.C5.Unit5_34111
+replaying T.Fast10.C5.Unit5_34114
+replaying T.Fast10.C5.Unit5_34134
+replaying T.Fast10.C5.Unit5_34144
+replaying T.Fast10.C5.Unit5_34153
+replaying T.Fast10.C5.Unit5_34162
+replaying T.Fast10.C5.Unit5_34251
+replaying T.Fast10.C5.Unit5_34275
+replaying T.Fast10.C5.Unit5_34345
+replaying T.Fast10.C5.Unit5_34376
+replaying T.Fast10.C5.Unit5_34395
+replaying T.Fast10.C5.Unit5_34435
+replaying T.Fast10.C5.Unit5_34462
+replaying T.Fast10.C5.Unit5_34477
+replaying T.Fast10.C5.Unit5_34488
+replaying T.Fast10.C5.Unit5_34535
+replaying T.Fast10.C5.Unit5_34556
+replaying T.Fast10.C5.Unit5_34560
+replaying T.Fast10.C5.Unit5_34563
+replaying T.Fast10.C5.Unit5_34590
+replaying T.Fast10.C5.Unit5_34603
+replaying T.Fast10.C5.Unit5_34611
+replaying T.Fast10.C5.Unit5_34618
+replaying T.Fast10.C5.Unit5_34639
+replaying T.Fast10.C5.Unit5_34642
+replaying T.Fast10.C5.Unit5_34686
+replaying T.Fast10.C5.Unit5_34708
+replaying T.Fast10.C5.Unit5_34727
+replaying T.Fast10.C5.Unit5_34740
+replaying T.Fast10.C5.Unit5_34747
+replaying T.Fast10.C5.Unit5_34781
+replaying T.Fast10.C5.Unit5_34789
+replaying T.Fast10.C5.Unit5_34809
+replaying T.Fast10.C5.Unit5_34875
+replaying T.Fast10.C5.Unit5_34909
+replaying T.Fast10.C5.Unit5_35020
+replaying T.Fast10.C5.Unit5_35074
+replaying T.Fast10.C5.Unit5_35107
+replaying T.Fast10.C5.Unit5_35190
+replaying T.Fast10.C5.Unit5_35266
+replaying T.Fast10.C5.Unit5_35297
+replaying T.Fast10.C5.Unit5_35322
+replaying T.Fast10.C5.Unit5_35336
+replaying T.Fast10.C5.Unit5_35381
+replaying T.Fast10.C5.Unit5_35394
+replaying T.Fast10.C5.Unit5_35403
+replaying T.Fast10.C5.Unit5_35425
+replaying T.Fast10.C5.Unit5_35435
+replaying T.Fast10.C5.Unit5_35445
+replaying T.Fast10.C5.Unit5_35461
+replaying T.Fast10.C5.Unit5_35557
+replaying T.Fast10.C5.Unit5_35591
+replaying T.Fast10.C5.Unit5_35616
+replaying T.Fast10.C5.Unit5_35636
+replaying T.Fast10.C5.Unit5_35691
+replaying T.Fast10.C5.Unit5_35835
+replaying T.Fast10.C5.Unit5_35928
+replaying T.Fast10.C5.Unit5_35965
+replaying T.Fast10.C5.Unit5_35993
+replaying T.Fast10.C5.Unit5_36011
+replaying T.Fast10.C5.Unit5_36043
+replaying T.Fast10.C5.Unit5_36143
+replaying T.Fast10.C5.Unit5_36183
+replaying T.Fast10.C5.Unit5_36209
+replaying T.Fast10.C5.Unit5_36229
+replaying T.Fast10.C5.Unit5_36273
+replaying T.Fast10.C5.Unit5_36333
+replaying T.Fast10.C5.Unit5_36398
+replaying T.Fast10.C5.Unit5_36461
+replaying T.Fast10.C5.Unit5_36511
+replaying T.Fast10.C5.Unit5_36658
+replaying T.Fast10.C5.Unit5_36763
+replaying T.Fast10.C5.Unit5_36823
+replaying T.Fast10.C5.Unit5_36856
+replaying T.Fast10.C5.Unit5_37124
+replaying T.Fast10.C5.Unit5_37249
+replaying T.Fast10.C5.Unit5_37272
+replaying T.Fast10.C5.Unit5_37302
+replaying T.Fast10.C5.Unit5_37318
+replaying T.Fast10.C5.Unit5_37358
+replaying T.Fast10.C5.Unit5_37361
+replaying T.Fast10.C5.Unit5_37381
+replaying T.Fast10.C5.Unit5_37394
+replaying T.Fast10.C5.Unit5_37412
+replaying T.Fast10.C5.Unit5_37501
+replaying T.Fast10.C5.Unit5_37542
+replaying T.Fast10.C5.Unit5_37568
+replaying T.Fast10.C5.Unit5_37588
+replaying T.Fast10.C5.Unit5_37643
+replaying T.Fast10.C5.Unit5_37788
+replaying T.Fast10.C5.Unit5_37874
+replaying T.Fast10.C5.Unit5_37894
+replaying T.Fast10.C5.Unit5_37912
+replaying T.Fast10.C5.Unit5_37952
+replaying T.Fast10.C5.Unit5_38236
+replaying T.Fast10.C5.Unit5_38282
+replaying T.Fast10.C5.Unit5_38301
+replaying T.Fast10.C5.Unit5_38396
+replaying T.Fast10.C5.Unit5_38477
+replaying T.Fast10.C5.Unit5_38579
+replaying T.Fast10.C5.Unit5_38602
+replaying T.Fast10.C5.Unit5_38616
+replaying T.Fast10.C5.Unit5_38752
+replaying T.Fast10.C5.Unit5_38799
+replaying T.Fast10.C5.Unit5_38951
+replaying T.Fast10.C5.Unit5_39018
+replaying T.Fast10.C5.Unit5_39082
+replaying T.Fast10.C5.Unit5_39143
+replaying T.Fast10.C5.Unit5_39170
+replaying T.Fast10.C5.Unit5_39258
+replaying T.Fast10.C5.Unit5_39361
+replaying T.Fast10.C5.Unit5_39581
+replaying T.Fast10.C5.Unit5_39667
+replaying T.Fast10.C5.Unit5_39720
+replaying T.Fast10.C5.Unit5_39736
+replaying T.Fast10.C5.Unit5_39771
+replaying T.Fast10.C5.Unit5_39790
+replaying T.Fast10.C5.Unit5_39823
+replaying T.Fast10.C5.Unit5_39828
+replaying T.Fast10.C5.Unit5_39847
+replaying T.Fast10.C5.Unit5_39861
+replaying T.Fast10.C5.Unit5_39878
+replaying T.Fast10.C5.Unit5_40006
+replaying T.Fast10.C5.Unit5_40035
+replaying T.Fast10.C5.Unit5_40056
+replaying T.Fast10.C5.Unit5_40098
+replaying T.Fast10.C5.Unit5_40163
+replaying T.Fast10.C5.Unit5_40257
+replaying T.Fast10.C5.Unit5_40345
+replaying T.Fast10.C5.Unit5_40378
+replaying T.Fast10.C5.Unit5_40606
+replaying T.Fast10.C5.Unit5_40711
+replaying T.Fast10.C5.Unit5_40743
+replaying T.Fast10.C5.Unit5_40765
+replaying T.Fast10.C5.Unit5_40774
+replaying T.Fast10.C5.Unit5_40861
+replaying T.Fast10.C5.Unit5_40868
+replaying T.Fast10.C5.Unit5_j0
+replaying T.Fast10.C5.Unit5_j13
+replaying T.Fast10.C5.Unit5_j15
+replaying T.Fast10.C5.Unit5_j17
+replaying T.Fast10.C5.Unit5_j20
+replaying T.Fast10.C5.Unit5_j23
+replaying T.Fast10.C5.Unit5_j24
+replaying T.Fast10.C5.Unit5_j27
+replaying T.Fast10.C5.Unit5_j29
+replaying T.Fast10.C5.Unit5_j3
+replaying T.Fast10.C5.Unit5_j38
+replaying T.Fast10.C5.Unit5_j39
+replaying T.Fast10.C5.Unit5_j4
+replaying T.Fast10.C5.Unit5_j48
+replaying T.Fast10.C5.Unit5_j51
+replaying T.Fast10.C5.Unit5_j55
+replaying T.Fast10.C5.Unit5_j70
+replaying T.Fast10.C5.Unit5_j75
+replaying T.Fast10.C5.Unit5_j82
+replaying T.Fast10.C5.Unit5_j85
+replaying T.Fast10.C5.Unit5_j9
+kernel batches OK T.Fast10.C5 187
+End T.Fast10.C5 Tue, 15 Dec 2026 05:03:14 +0800 exit=0 seconds=1850

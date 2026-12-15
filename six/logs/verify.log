@@ -1,0 +1,222 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Upstream hashes and declaration audit passed
+local modules 196 audit queries 917 static checks passed
+fresh output .build/clean-bj5ksa5u
+$ lean -o .build/clean-bj5ksa5u/Bridge/Reduction.olean Bridge/Reduction.lean exit 0 seconds 1.75
+$ lean -o .build/clean-bj5ksa5u/Bridge/Gap.olean Bridge/Gap.lean exit 0 seconds 2.26
+$ lean -o .build/clean-bj5ksa5u/Bridge/Chain.olean Bridge/Chain.lean exit 0 seconds 1.11
+$ lean -o .build/clean-bj5ksa5u/Bridge/Axial.olean Bridge/Axial.lean exit 0 seconds 1.95
+$ lean -o .build/clean-bj5ksa5u/Bridge/Extend.olean Bridge/Extend.lean exit 0 seconds 1.04
+$ lean -o .build/clean-bj5ksa5u/Bridge/Wedge.olean Bridge/Wedge.lean exit 0 seconds 2.04
+$ lean -o .build/clean-bj5ksa5u/Six/Gaps.olean Six/Gaps.lean exit 0 seconds 1.66
+$ lean -o .build/clean-bj5ksa5u/Six/Projection.olean Six/Projection.lean exit 0 seconds 1.85
+$ lean -o .build/clean-bj5ksa5u/Bridge/Isosceles.olean Bridge/Isosceles.lean exit 0 seconds 2.39
+$ lean -o .build/clean-bj5ksa5u/Six/Walk.olean Six/Walk.lean exit 0 seconds 1.32
+$ lean -o .build/clean-bj5ksa5u/Six/Sweep.olean Six/Sweep.lean exit 0 seconds 1.44
+$ lean -o .build/clean-bj5ksa5u/Bridge/Euclidean.olean Bridge/Euclidean.lean exit 0 seconds 1.87
+$ lean -o .build/clean-bj5ksa5u/Six/Greedy.olean Six/Greedy.lean exit 0 seconds 1.29
+$ lean -o .build/clean-bj5ksa5u/Six/IntervalScan.olean Six/IntervalScan.lean exit 0 seconds 3.97
+$ lean -o .build/clean-bj5ksa5u/Six/Path.olean Six/Path.lean exit 0 seconds 1.3
+$ lean -o .build/clean-bj5ksa5u/Six/Contacts.olean Six/Contacts.lean exit 0 seconds 1.61
+$ lean -o .build/clean-bj5ksa5u/Six/Visibility.olean Six/Visibility.lean exit 0 seconds 1.64
+$ lean -o .build/clean-bj5ksa5u/Six/ExactTrace.olean Six/ExactTrace.lean exit 0 seconds 1.55
+$ lean -o .build/clean-bj5ksa5u/Six/Reverse.olean Six/Reverse.lean exit 0 seconds 1.59
+$ lean -o .build/clean-bj5ksa5u/Six/Coding.olean Six/Coding.lean exit 0 seconds 1.7
+$ lean -o .build/clean-bj5ksa5u/Six/Order.olean Six/Order.lean exit 0 seconds 1.31
+$ lean -o .build/clean-bj5ksa5u/Six/Transitions.olean Six/Transitions.lean exit 0 seconds 1.57
+$ lean -o .build/clean-bj5ksa5u/Six/Reach.olean Six/Reach.lean exit 0 seconds 1.41
+$ lean -o .build/clean-bj5ksa5u/Six/Frontier.olean Six/Frontier.lean exit 0 seconds 1.3
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data5.olean Six/Tab6/Data5.lean exit 0 seconds 13.28
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data6.olean Six/Tab6/Data6.lean exit 0 seconds 6.22
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data1.olean Six/Tab5/Data1.lean exit 0 seconds 2.97
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data4.olean Six/Tab6/Data4.lean exit 0 seconds 23.67
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data2.olean Six/Tab5/Data2.lean exit 0 seconds 2.89
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data3.olean Six/Tab5/Data3.lean exit 0 seconds 2.92
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data0.olean Six/Tab5/Data0.lean exit 0 seconds 2.05
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data4.olean Six/Tab5/Data4.lean exit 0 seconds 2.23
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data7.olean Six/Tab6/Data7.lean exit 0 seconds 1.95
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data5.olean Six/Tab5/Data5.lean exit 0 seconds 1.8
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data3.olean Six/Tab6/Data3.lean exit 0 seconds 40.05
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data0.olean Six/Tab6/Data0.lean exit 0 seconds 41.05
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data8.olean Six/Tab6/Data8.lean exit 0 seconds 1.32
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data6.olean Six/Tab5/Data6.lean exit 0 seconds 1.31
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step1.olean Six/Tab5/Step1.lean exit 0 seconds 5.44
+$ lean -o .build/clean-bj5ksa5u/Six/Graph.olean Six/Graph.lean exit 0 seconds 1.65
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data2.olean Six/Tab6/Data2.lean exit 0 seconds 55.15
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step2.olean Six/Tab5/Step2.lean exit 0 seconds 7.63
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step6.olean Six/Tab6/Step6.lean exit 0 seconds 27.78
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data1.olean Six/Tab6/Data1.lean exit 0 seconds 60.71
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step4.olean Six/Tab5/Step4.lean exit 0 seconds 5.76
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step3.olean Six/Tab5/Step3.lean exit 0 seconds 7.34
+$ lean -o .build/clean-bj5ksa5u/Six/Catalog.olean Six/Catalog.lean exit 0 seconds 1.54
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step5.olean Six/Tab6/Step5.lean exit 0 seconds 57.98
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Book.olean Six/Tab5/Book.lean exit 0 seconds 4.75
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Book.olean Six/Tab6/Book.lean exit 0 seconds 27.65
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Check0.olean Six/Tab5/Check0.lean exit 0 seconds 5.24
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check9.olean Six/Tab6/Check9.lean exit 0 seconds 7.85
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check8.olean Six/Tab6/Check8.lean exit 0 seconds 7.59
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check7.olean Six/Tab6/Check7.lean exit 0 seconds 7.92
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check4.olean Six/Tab6/Check4.lean exit 0 seconds 8.32
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check6.olean Six/Tab6/Check6.lean exit 0 seconds 7.96
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check5.olean Six/Tab6/Check5.lean exit 0 seconds 8.28
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check3.olean Six/Tab6/Check3.lean exit 0 seconds 8.23
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check1.olean Six/Tab6/Check1.lean exit 0 seconds 8.65
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step4.olean Six/Tab6/Step4.lean exit 0 seconds 94.64
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check2.olean Six/Tab6/Check2.lean exit 0 seconds 8.22
+$ lean -o .build/clean-bj5ksa5u/Six/Scale.olean Six/Scale.lean exit 0 seconds 1.49
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check10.olean Six/Tab6/Check10.lean exit 0 seconds 1.7
+$ lean -o .build/clean-bj5ksa5u/Six/Allowance.olean Six/Allowance.lean exit 0 seconds 1.52
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Check0.olean Six/Tab6/Check0.lean exit 0 seconds 8.17
+$ lean -o .build/clean-bj5ksa5u/Six/Equality.olean Six/Equality.lean exit 0 seconds 1.72
+$ lean -o .build/clean-bj5ksa5u/Six/Marks.olean Six/Marks.lean exit 0 seconds 1.42
+$ lean -o .build/clean-bj5ksa5u/Six/Forced.olean Six/Forced.lean exit 0 seconds 1.65
+$ lean -o .build/clean-bj5ksa5u/Six/Symbolic.olean Six/Symbolic.lean exit 0 seconds 1.47
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step7.olean Six/Tab6/Step7.lean exit 0 seconds 8.0
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step5.olean Six/Tab5/Step5.lean exit 0 seconds 4.07
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Plans4.olean Six/Tab6/Plans4.lean exit 0 seconds 7.49
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step1.olean Six/Tab6/Step1.lean exit 0 seconds 89.92
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Plans3.olean Six/Tab6/Plans3.lean exit 0 seconds 8.13
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Plans2.olean Six/Tab6/Plans2.lean exit 0 seconds 8.14
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Plans5.olean Six/Tab6/Plans5.lean exit 0 seconds 3.23
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Plans1.olean Six/Tab6/Plans1.lean exit 0 seconds 8.53
+$ lean -o .build/clean-bj5ksa5u/Six/Blend.olean Six/Blend.lean exit 0 seconds 1.68
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data9.olean Six/Tab6/Data9.lean exit 0 seconds 1.33
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Plans0.olean Six/Tab6/Plans0.lean exit 0 seconds 8.39
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data7.olean Six/Tab5/Data7.lean exit 0 seconds 1.17
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Plans0.olean Six/Tab5/Plans0.lean exit 0 seconds 6.88
+$ lean -o .build/clean-bj5ksa5u/Six/Rect.olean Six/Rect.lean exit 0 seconds 1.89
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Symbols.olean Six/Tab6/Symbols.lean exit 0 seconds 1.58
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Symbols.olean Six/Tab5/Symbols.lean exit 0 seconds 1.22
+$ lean -o .build/clean-bj5ksa5u/Six/Tiles.olean Six/Tiles.lean exit 0 seconds 1.47
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step8.olean Six/Tab6/Step8.lean exit 0 seconds 2.06
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data10.olean Six/Tab6/Data10.lean exit 0 seconds 1.25
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step6.olean Six/Tab5/Step6.lean exit 0 seconds 2.11
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data8.olean Six/Tab5/Data8.lean exit 0 seconds 1.18
+$ lean -o .build/clean-bj5ksa5u/Six/Polar.olean Six/Polar.lean exit 0 seconds 1.86
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step10.olean Six/Tab6/Step10.lean exit 0 seconds 1.26
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step9.olean Six/Tab6/Step9.lean exit 0 seconds 1.35
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step8.olean Six/Tab5/Step8.lean exit 0 seconds 1.31
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step7.olean Six/Tab5/Step7.lean exit 0 seconds 1.33
+$ lean -o .build/clean-bj5ksa5u/Six/Coefficients.olean Six/Coefficients.lean exit 0 seconds 1.76
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data11.olean Six/Tab6/Data11.lean exit 0 seconds 1.22
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data9.olean Six/Tab5/Data9.lean exit 0 seconds 1.34
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Data10.olean Six/Tab5/Data10.lean exit 0 seconds 1.2
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step11.olean Six/Tab6/Step11.lean exit 0 seconds 1.3
+$ lean -o .build/clean-bj5ksa5u/Six/Motion.olean Six/Motion.lean exit 0 seconds 1.52
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step9.olean Six/Tab5/Step9.lean exit 0 seconds 1.27
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Step10.olean Six/Tab5/Step10.lean exit 0 seconds 1.24
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Data12.olean Six/Tab6/Data12.lean exit 0 seconds 1.2
+$ lean -o .build/clean-bj5ksa5u/Six/Tangent.olean Six/Tangent.lean exit 0 seconds 1.65
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Complete.olean Six/Tab5/Complete.lean exit 0 seconds 1.46
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step12.olean Six/Tab6/Step12.lean exit 0 seconds 1.37
+$ lean -o .build/clean-bj5ksa5u/Six/Support.olean Six/Support.lean exit 0 seconds 1.63
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Exhaustive.olean Six/Tab5/Exhaustive.lean exit 0 seconds 1.41
+$ lean -o .build/clean-bj5ksa5u/Six/Cost.olean Six/Cost.lean exit 0 seconds 1.5
+$ lean -o .build/clean-bj5ksa5u/Six/ProofTree.olean Six/ProofTree.lean exit 0 seconds 1.43
+$ lean -o .build/clean-bj5ksa5u/Six/Reorder.olean Six/Reorder.lean exit 0 seconds 1.55
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step3.olean Six/Tab6/Step3.lean exit 0 seconds 130.22
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1536.olean Six/Tab6/Cell1536.lean exit 0 seconds 13.72
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1969.olean Six/Tab6/Cell1969.lean exit 0 seconds 13.49
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1953.olean Six/Tab6/Cell1953.lean exit 0 seconds 15.98
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1905.olean Six/Tab6/Cell1905.lean exit 0 seconds 16.97
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1600.olean Six/Tab6/Cell1600.lean exit 0 seconds 11.64
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Step2.olean Six/Tab6/Step2.lean exit 0 seconds 133.74
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1552.olean Six/Tab6/Cell1552.lean exit 0 seconds 10.77
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1616.olean Six/Tab6/Cell1616.lean exit 0 seconds 10.7
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Complete.olean Six/Tab6/Complete.lean exit 0 seconds 1.71
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2097.olean Six/Tab6/Cell2097.lean exit 0 seconds 13.39
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1985.olean Six/Tab6/Cell1985.lean exit 0 seconds 11.22
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Exhaustive.olean Six/Tab6/Exhaustive.lean exit 0 seconds 2.3
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2113.olean Six/Tab6/Cell2113.lean exit 0 seconds 11.51
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1632.olean Six/Tab6/Cell1632.lean exit 0 seconds 9.35
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1696.olean Six/Tab6/Cell1696.lean exit 0 seconds 10.68
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1921.olean Six/Tab6/Cell1921.lean exit 0 seconds 9.53
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2081.olean Six/Tab6/Cell2081.lean exit 0 seconds 10.79
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2001.olean Six/Tab6/Cell2001.lean exit 0 seconds 9.6
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1584.olean Six/Tab6/Cell1584.lean exit 0 seconds 9.17
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2129.olean Six/Tab6/Cell2129.lean exit 0 seconds 10.45
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2177.olean Six/Tab6/Cell2177.lean exit 0 seconds 9.59
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2161.olean Six/Tab6/Cell2161.lean exit 0 seconds 9.05
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2337.olean Six/Tab6/Cell2337.lean exit 0 seconds 9.97
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1792.olean Six/Tab6/Cell1792.lean exit 0 seconds 9.46
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell318.olean Six/Tab5/Cell318.lean exit 0 seconds 8.58
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1712.olean Six/Tab6/Cell1712.lean exit 0 seconds 7.9
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2385.olean Six/Tab6/Cell2385.lean exit 0 seconds 9.18
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2145.olean Six/Tab6/Cell2145.lean exit 0 seconds 8.7
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2033.olean Six/Tab6/Cell2033.lean exit 0 seconds 7.75
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2321.olean Six/Tab6/Cell2321.lean exit 0 seconds 9.07
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2401.olean Six/Tab6/Cell2401.lean exit 0 seconds 8.03
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2305.olean Six/Tab6/Cell2305.lean exit 0 seconds 8.82
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2017.olean Six/Tab6/Cell2017.lean exit 0 seconds 7.66
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2193.olean Six/Tab6/Cell2193.lean exit 0 seconds 7.69
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2353.olean Six/Tab6/Cell2353.lean exit 0 seconds 8.17
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1568.olean Six/Tab6/Cell1568.lean exit 0 seconds 7.18
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2417.olean Six/Tab6/Cell2417.lean exit 0 seconds 7.58
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1680.olean Six/Tab6/Cell1680.lean exit 0 seconds 7.22
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2449.olean Six/Tab6/Cell2449.lean exit 0 seconds 6.95
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell279.olean Six/Tab5/Cell279.lean exit 0 seconds 6.72
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell334.olean Six/Tab5/Cell334.lean exit 0 seconds 7.65
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1648.olean Six/Tab6/Cell1648.lean exit 0 seconds 7.05
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2433.olean Six/Tab6/Cell2433.lean $ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2225.olean Six/Tab6/Cell2225.lean exit 0 seconds 7.31
+exit 0 seconds 7.09
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1728.olean Six/Tab6/Cell1728.lean exit 0 seconds 6.59
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2209.olean Six/Tab6/Cell2209.lean exit 0 seconds 6.61
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2049.olean Six/Tab6/Cell2049.lean exit 0 seconds 6.9
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2369.olean Six/Tab6/Cell2369.lean exit 0 seconds 7.09
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1937.olean Six/Tab6/Cell1937.lean exit 0 seconds 5.96
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2241.olean Six/Tab6/Cell2241.lean exit 0 seconds 6.8
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1776.olean Six/Tab6/Cell1776.lean exit 0 seconds 7.07
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2465.olean Six/Tab6/Cell2465.lean exit 0 seconds 6.74
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2289.olean Six/Tab6/Cell2289.lean exit 0 seconds 6.47
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1808.olean Six/Tab6/Cell1808.lean exit 0 seconds 7.44
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1840.olean Six/Tab6/Cell1840.lean exit 0 seconds 7.09
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1856.olean Six/Tab6/Cell1856.lean exit 0 seconds 6.81
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1872.olean Six/Tab6/Cell1872.lean exit 0 seconds 6.59
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2257.olean Six/Tab6/Cell2257.lean exit 0 seconds 6.04
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1744.olean Six/Tab6/Cell1744.lean exit 0 seconds 6.4
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1824.olean Six/Tab6/Cell1824.lean exit 0 seconds 7.15
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2497.olean Six/Tab6/Cell2497.lean exit 0 seconds 6.16
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1888.olean Six/Tab6/Cell1888.lean exit 0 seconds 6.16
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1664.olean Six/Tab6/Cell1664.lean exit 0 seconds 5.87
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2065.olean Six/Tab6/Cell2065.lean exit 0 seconds 5.6
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2481.olean Six/Tab6/Cell2481.lean exit 0 seconds 6.34
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell366.olean Six/Tab5/Cell366.lean exit 0 seconds 6.38
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell382.olean Six/Tab5/Cell382.lean exit 0 seconds 5.14
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell295.olean Six/Tab5/Cell295.lean exit 0 seconds 5.49
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1760.olean Six/Tab6/Cell1760.lean exit 0 seconds 5.58
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2273.olean Six/Tab6/Cell2273.lean exit 0 seconds 6.1
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2513.olean Six/Tab6/Cell2513.lean exit 0 seconds 5.7
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell350.olean Six/Tab5/Cell350.lean exit 0 seconds 6.0
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell398.olean Six/Tab5/Cell398.lean exit 0 seconds 1.45
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell2529.olean Six/Tab6/Cell2529.lean exit 0 seconds 1.62
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Cell1904.olean Six/Tab6/Cell1904.lean exit 0 seconds 1.75
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Cell311.olean Six/Tab5/Cell311.lean exit 0 seconds 3.39
+$ lean -o .build/clean-bj5ksa5u/Six/Tab5/Sorted.olean Six/Tab5/Sorted.lean exit 0 seconds 1.64
+$ lean -o .build/clean-bj5ksa5u/Six/Tab6/Sorted.olean Six/Tab6/Sorted.lean exit 0 seconds 4.44
+$ lean -o .build/clean-bj5ksa5u/Six/Five.olean Six/Five.lean exit 0 seconds 1.74
+$ lean -o .build/clean-bj5ksa5u/Six/Maximum.olean Six/Maximum.lean exit 0 seconds 2.15
+$ lean -o .build/clean-bj5ksa5u/Six/AllChoices.olean Six/AllChoices.lean exit 0 seconds 2.26
+$ lean -o .build/clean-bj5ksa5u/Six/Euclid.olean Six/Euclid.lean exit 0 seconds 2.25
+$ lean -o .build/clean-bj5ksa5u/Six/Result.olean Six/Result.lean exit 0 seconds 2.3
+compiled 196 modules, build seconds 320.14
+$ lean Audit.lean exit 0 seconds 3.34
+axioms audit passed 917 declarations
+$ leanchecker -v Six Bridge exit 0 seconds 342.77
+kernel replay passed 196 modules
+PASS, elapsed seconds 666.26
+Indexed statement, equivalence, positivity and uniqueness of radii compiled
+Controls passed (4 true, 14 false)
+inspection passed
+'IndexedPacking.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.indexed_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.melissen_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.exact_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.strictly_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.unique_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.nonincreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.positive_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Independent.Statement
+replaying Independent.Review
+replaying Independent.Positive
+PASS additional review
+PASS verify.sh

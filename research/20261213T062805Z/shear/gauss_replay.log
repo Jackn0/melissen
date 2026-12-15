@@ -1,0 +1,4 @@
+PASS constants
+PASS phase 1 leaves 7026 splits 7025 depth 25
+PASS phase 2 leaves 2799 splits 2798 depth 25
+PASS phase 3 leaves 328268 splits 328267 depth 31

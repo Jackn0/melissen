@@ -1,0 +1,7 @@
+read cores 1482
+wedge 179.99 0 0 1024 failures 0 positives 90 best 6.00858e-08 N=2 core=422
+wedge 179.987 0 0 1024 failures 0 positives 195 best 4.68286e-08 N=2 core=952
+wedge 179.984 0 0 1024 failures 0 positives 76 best 3.38927e-08 N=2 core=1447
+wedge 179.98 0 0 1024 failures 0 positives 12 best 7.04221e-09 N=1024 core=276
+wedge 179.975 0 0 1024 failures 0 positives 1 best 2.36817e-09 N=1024 core=0
+wedge 179.968 0 0 1024 failures 0 positives 2 best 3.64101e-10 N=1024 core=76

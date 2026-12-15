@@ -1,0 +1,36 @@
+scalar bounds passed
+rechecking 000
+s 1.30591 alpha 0.00037315 bins 512 total [4.06832,4.17585] second 2.79206
+constant x1e9 [2475435867,2477891522]
+FAR passed boxes 1
+PASS ab boxes 13821 skipped 0 proved 6911 depth 19 trigonometric nodes 127370
+rechecking 014
+s 1.31225 alpha 0.0239343 bins 512 total [9.8064,10.0428] second 6.69428
+constant x1e9 [2478544678,2481865724]
+FAR passed boxes 1
+PASS ab boxes 14267 skipped 0 proved 7134 depth 19 trigonometric nodes 133897
+rechecking 080
+s 1.41844 alpha 0.450435 bins 512 total [9.95255,10.0337] second 6.29965
+constant x1e9 [2512475997,2518028424]
+FAR passed boxes 1
+PASS ab boxes 12959 skipped 0 proved 6480 depth 19 trigonometric nodes 115308
+rechecking 123
+s 1.59 alpha 1.23499 bins 512 total [9.97699,10.0195] second 5.8001
+constant x1e9 [2460180161,2467993369]
+FAR passed boxes 5
+PASS ab boxes 14077 skipped 0 proved 7039 depth 19 trigonometric nodes 126470
+rechecking 175
+s 1.798 alpha 2.25847 bins 512 total [9.98756,10.0112] second 5.38186
+constant x1e9 [2265951561,2274854649]
+FAR passed boxes 9
+PASS ab boxes 17505 skipped 0 proved 8753 depth 19 trigonometric nodes 164467
+rechecking 207
+s 1.89844 alpha 2.7663 bins 512 total [9.99218,10.0071] second 5.22714
+constant x1e9 [2138926561,2146365254]
+FAR passed boxes 9
+PASS ab boxes 18867 skipped 0 proved 9434 depth 19 trigonometric nodes 177475
+rechecking 257
+s 1.999 alpha 3.27965 bins 512 total [9.99573,10.0039] second 5.09389
+constant x1e9 [1998409594,2003643321]
+FAR passed boxes 11
+PASS ab boxes 20153 skipped 0 proved 10077 depth 19 trigonometric nodes 188794

@@ -1,0 +1,265 @@
+Begin T.Fast10.C4 Tue, 15 Dec 2026 04:04:26 +0800
+batch kernel replay T.Fast10.C4 222 modules 39 batches
+2026-12-15 04:07:58 0 6 1037 210.9
+2026-12-15 04:08:29 2 7 1891 241.8
+2026-12-15 04:08:33 4 7 1116 246.5
+2026-12-15 04:09:00 3 7 491 272.9
+2026-12-15 04:09:16 1 8 1040 289.5
+2026-12-15 04:11:48 8 6 1203 167.8
+2026-12-15 04:12:01 5 7 620 243.2
+2026-12-15 04:12:52 7 6 168 258.3
+2026-12-15 04:12:53 6 5 139 264.1
+2026-12-15 04:13:54 9 8 623 277.6
+2026-12-15 04:14:40 11 5 815 158.7
+2026-12-15 04:15:28 10 7 1264 220.2
+2026-12-15 04:15:57 13 5 540 184.4
+2026-12-15 04:16:40 14 5 897 165.5
+2026-12-15 04:17:09 12 5 271 257.6
+2026-12-15 04:19:34 16 6 315 246.0
+2026-12-15 04:19:42 15 7 344 301.9
+2026-12-15 04:19:43 17 7 1292 225.6
+2026-12-15 04:20:44 18 7 788 244.5
+2026-12-15 04:20:55 19 7 1084 225.8
+2026-12-15 04:23:19 22 6 726 216.3
+2026-12-15 04:23:49 21 6 374 247.4
+2026-12-15 04:23:56 23 8 2003 191.9
+2026-12-15 04:24:31 24 6 806 215.9
+2026-12-15 04:25:13 20 6 192 338.6
+2026-12-15 04:26:51 26 5 670 182.1
+2026-12-15 04:27:40 27 6 1109 223.9
+2026-12-15 04:27:44 28 5 560 192.8
+2026-12-15 04:27:50 25 5 184 271.1
+2026-12-15 04:29:40 30 6 523 169.2
+2026-12-15 04:29:49 29 9 1662 276.4
+2026-12-15 04:30:02 31 4 494 142.2
+2026-12-15 04:30:18 32 5 891 153.8
+2026-12-15 04:31:14 33 4 206 203.4
+2026-12-15 04:31:51 36 3 661 108.5
+2026-12-15 04:32:05 35 3 156 136.1
+2026-12-15 04:32:05 38 1 189 51.5
+2026-12-15 04:32:10 37 2 79 112.3
+2026-12-15 04:32:24 34 4 545 164.1
+replaying T.Fast10.C4.Root4
+replaying T.Fast10.C4.Unit4_24817
+replaying T.Fast10.C4.Unit4_24857
+replaying T.Fast10.C4.Unit4_24871
+replaying T.Fast10.C4.Unit4_24888
+replaying T.Fast10.C4.Unit4_24896
+replaying T.Fast10.C4.Unit4_24905
+replaying T.Fast10.C4.Unit4_24915
+replaying T.Fast10.C4.Unit4_24930
+replaying T.Fast10.C4.Unit4_24957
+replaying T.Fast10.C4.Unit4_24989
+replaying T.Fast10.C4.Unit4_24992
+replaying T.Fast10.C4.Unit4_25000
+replaying T.Fast10.C4.Unit4_25003
+replaying T.Fast10.C4.Unit4_25005
+replaying T.Fast10.C4.Unit4_25014
+replaying T.Fast10.C4.Unit4_25035
+replaying T.Fast10.C4.Unit4_25053
+replaying T.Fast10.C4.Unit4_25060
+replaying T.Fast10.C4.Unit4_25067
+replaying T.Fast10.C4.Unit4_25074
+replaying T.Fast10.C4.Unit4_25081
+replaying T.Fast10.C4.Unit4_25088
+replaying T.Fast10.C4.Unit4_25094
+replaying T.Fast10.C4.Unit4_25120
+replaying T.Fast10.C4.Unit4_25138
+replaying T.Fast10.C4.Unit4_25141
+replaying T.Fast10.C4.Unit4_25143
+replaying T.Fast10.C4.Unit4_25161
+replaying T.Fast10.C4.Unit4_25167
+replaying T.Fast10.C4.Unit4_25172
+replaying T.Fast10.C4.Unit4_25180
+replaying T.Fast10.C4.Unit4_25261
+replaying T.Fast10.C4.Unit4_25325
+replaying T.Fast10.C4.Unit4_25386
+replaying T.Fast10.C4.Unit4_25403
+replaying T.Fast10.C4.Unit4_25418
+replaying T.Fast10.C4.Unit4_25454
+replaying T.Fast10.C4.Unit4_25476
+replaying T.Fast10.C4.Unit4_25490
+replaying T.Fast10.C4.Unit4_25502
+replaying T.Fast10.C4.Unit4_25539
+replaying T.Fast10.C4.Unit4_25573
+replaying T.Fast10.C4.Unit4_25577
+replaying T.Fast10.C4.Unit4_25580
+replaying T.Fast10.C4.Unit4_25602
+replaying T.Fast10.C4.Unit4_25620
+replaying T.Fast10.C4.Unit4_25628
+replaying T.Fast10.C4.Unit4_25635
+replaying T.Fast10.C4.Unit4_25655
+replaying T.Fast10.C4.Unit4_25659
+replaying T.Fast10.C4.Unit4_25690
+replaying T.Fast10.C4.Unit4_25721
+replaying T.Fast10.C4.Unit4_25733
+replaying T.Fast10.C4.Unit4_25754
+replaying T.Fast10.C4.Unit4_25760
+replaying T.Fast10.C4.Unit4_25774
+replaying T.Fast10.C4.Unit4_25801
+replaying T.Fast10.C4.Unit4_25811
+replaying T.Fast10.C4.Unit4_25829
+replaying T.Fast10.C4.Unit4_25877
+replaying T.Fast10.C4.Unit4_25906
+replaying T.Fast10.C4.Unit4_25953
+replaying T.Fast10.C4.Unit4_26041
+replaying T.Fast10.C4.Unit4_26112
+replaying T.Fast10.C4.Unit4_26136
+replaying T.Fast10.C4.Unit4_26161
+replaying T.Fast10.C4.Unit4_26176
+replaying T.Fast10.C4.Unit4_26211
+replaying T.Fast10.C4.Unit4_26237
+replaying T.Fast10.C4.Unit4_26240
+replaying T.Fast10.C4.Unit4_26269
+replaying T.Fast10.C4.Unit4_26277
+replaying T.Fast10.C4.Unit4_26284
+replaying T.Fast10.C4.Unit4_26303
+replaying T.Fast10.C4.Unit4_26403
+replaying T.Fast10.C4.Unit4_26435
+replaying T.Fast10.C4.Unit4_26460
+replaying T.Fast10.C4.Unit4_26480
+replaying T.Fast10.C4.Unit4_26489
+replaying T.Fast10.C4.Unit4_26535
+replaying T.Fast10.C4.Unit4_26661
+replaying T.Fast10.C4.Unit4_26728
+replaying T.Fast10.C4.Unit4_26799
+replaying T.Fast10.C4.Unit4_26827
+replaying T.Fast10.C4.Unit4_26848
+replaying T.Fast10.C4.Unit4_26856
+replaying T.Fast10.C4.Unit4_26877
+replaying T.Fast10.C4.Unit4_26902
+replaying T.Fast10.C4.Unit4_26996
+replaying T.Fast10.C4.Unit4_27028
+replaying T.Fast10.C4.Unit4_27053
+replaying T.Fast10.C4.Unit4_27073
+replaying T.Fast10.C4.Unit4_27082
+replaying T.Fast10.C4.Unit4_27118
+replaying T.Fast10.C4.Unit4_27178
+replaying T.Fast10.C4.Unit4_27242
+replaying T.Fast10.C4.Unit4_27305
+replaying T.Fast10.C4.Unit4_27355
+replaying T.Fast10.C4.Unit4_27501
+replaying T.Fast10.C4.Unit4_27571
+replaying T.Fast10.C4.Unit4_27618
+replaying T.Fast10.C4.Unit4_27650
+replaying T.Fast10.C4.Unit4_27669
+replaying T.Fast10.C4.Unit4_27702
+replaying T.Fast10.C4.Unit4_27716
+replaying T.Fast10.C4.Unit4_27736
+replaying T.Fast10.C4.Unit4_27747
+replaying T.Fast10.C4.Unit4_27766
+replaying T.Fast10.C4.Unit4_27828
+replaying T.Fast10.C4.Unit4_27896
+replaying T.Fast10.C4.Unit4_27919
+replaying T.Fast10.C4.Unit4_27943
+replaying T.Fast10.C4.Unit4_27947
+replaying T.Fast10.C4.Unit4_27998
+replaying T.Fast10.C4.Unit4_28116
+replaying T.Fast10.C4.Unit4_28192
+replaying T.Fast10.C4.Unit4_28234
+replaying T.Fast10.C4.Unit4_28259
+replaying T.Fast10.C4.Unit4_28269
+replaying T.Fast10.C4.Unit4_28438
+replaying T.Fast10.C4.Unit4_28579
+replaying T.Fast10.C4.Unit4_28621
+replaying T.Fast10.C4.Unit4_28646
+replaying T.Fast10.C4.Unit4_28656
+replaying T.Fast10.C4.Unit4_28784
+replaying T.Fast10.C4.Unit4_28839
+replaying T.Fast10.C4.Unit4_28926
+replaying T.Fast10.C4.Unit4_28948
+replaying T.Fast10.C4.Unit4_28970
+replaying T.Fast10.C4.Unit4_29008
+replaying T.Fast10.C4.Unit4_29065
+replaying T.Fast10.C4.Unit4_29123
+replaying T.Fast10.C4.Unit4_29313
+replaying T.Fast10.C4.Unit4_29377
+replaying T.Fast10.C4.Unit4_29465
+replaying T.Fast10.C4.Unit4_29509
+replaying T.Fast10.C4.Unit4_29538
+replaying T.Fast10.C4.Unit4_29635
+replaying T.Fast10.C4.Unit4_29779
+replaying T.Fast10.C4.Unit4_29917
+replaying T.Fast10.C4.Unit4_30052
+replaying T.Fast10.C4.Unit4_30075
+replaying T.Fast10.C4.Unit4_30103
+replaying T.Fast10.C4.Unit4_30137
+replaying T.Fast10.C4.Unit4_30142
+replaying T.Fast10.C4.Unit4_30160
+replaying T.Fast10.C4.Unit4_30180
+replaying T.Fast10.C4.Unit4_30254
+replaying T.Fast10.C4.Unit4_30312
+replaying T.Fast10.C4.Unit4_30338
+replaying T.Fast10.C4.Unit4_30358
+replaying T.Fast10.C4.Unit4_30544
+replaying T.Fast10.C4.Unit4_30566
+replaying T.Fast10.C4.Unit4_30587
+replaying T.Fast10.C4.Unit4_30625
+replaying T.Fast10.C4.Unit4_30682
+replaying T.Fast10.C4.Unit4_30751
+replaying T.Fast10.C4.Unit4_30918
+replaying T.Fast10.C4.Unit4_30942
+replaying T.Fast10.C4.Unit4_30981
+replaying T.Fast10.C4.Unit4_31033
+replaying T.Fast10.C4.Unit4_31142
+replaying T.Fast10.C4.Unit4_31219
+replaying T.Fast10.C4.Unit4_31407
+replaying T.Fast10.C4.Unit4_31603
+replaying T.Fast10.C4.Unit4_31623
+replaying T.Fast10.C4.Unit4_31663
+replaying T.Fast10.C4.Unit4_31810
+replaying T.Fast10.C4.Unit4_31845
+replaying T.Fast10.C4.Unit4_31927
+replaying T.Fast10.C4.Unit4_32367
+replaying T.Fast10.C4.Unit4_32409
+replaying T.Fast10.C4.Unit4_32429
+replaying T.Fast10.C4.Unit4_32458
+replaying T.Fast10.C4.Unit4_32481
+replaying T.Fast10.C4.Unit4_32495
+replaying T.Fast10.C4.Unit4_32506
+replaying T.Fast10.C4.Unit4_32516
+replaying T.Fast10.C4.Unit4_32529
+replaying T.Fast10.C4.Unit4_32539
+replaying T.Fast10.C4.Unit4_32664
+replaying T.Fast10.C4.Unit4_32694
+replaying T.Fast10.C4.Unit4_32715
+replaying T.Fast10.C4.Unit4_32757
+replaying T.Fast10.C4.Unit4_32918
+replaying T.Fast10.C4.Unit4_32944
+replaying T.Fast10.C4.Unit4_33169
+replaying T.Fast10.C4.Unit4_33272
+replaying T.Fast10.C4.Unit4_33300
+replaying T.Fast10.C4.Unit4_33560
+replaying T.Fast10.C4.Unit4_33583
+replaying T.Fast10.C4.Unit4_33591
+replaying T.Fast10.C4.Unit4_33705
+replaying T.Fast10.C4.Unit4_j0
+replaying T.Fast10.C4.Unit4_j102
+replaying T.Fast10.C4.Unit4_j110
+replaying T.Fast10.C4.Unit4_j111
+replaying T.Fast10.C4.Unit4_j116
+replaying T.Fast10.C4.Unit4_j122
+replaying T.Fast10.C4.Unit4_j127
+replaying T.Fast10.C4.Unit4_j131
+replaying T.Fast10.C4.Unit4_j135
+replaying T.Fast10.C4.Unit4_j143
+replaying T.Fast10.C4.Unit4_j147
+replaying T.Fast10.C4.Unit4_j150
+replaying T.Fast10.C4.Unit4_j157
+replaying T.Fast10.C4.Unit4_j163
+replaying T.Fast10.C4.Unit4_j17
+replaying T.Fast10.C4.Unit4_j170
+replaying T.Fast10.C4.Unit4_j20
+replaying T.Fast10.C4.Unit4_j30
+replaying T.Fast10.C4.Unit4_j32
+replaying T.Fast10.C4.Unit4_j39
+replaying T.Fast10.C4.Unit4_j49
+replaying T.Fast10.C4.Unit4_j51
+replaying T.Fast10.C4.Unit4_j69
+replaying T.Fast10.C4.Unit4_j71
+replaying T.Fast10.C4.Unit4_j72
+replaying T.Fast10.C4.Unit4_j8
+replaying T.Fast10.C4.Unit4_j82
+replaying T.Fast10.C4.Unit4_j98
+kernel batches OK T.Fast10.C4 222
+End T.Fast10.C4 Tue, 15 Dec 2026 04:32:24 +0800 exit=0 seconds=1678

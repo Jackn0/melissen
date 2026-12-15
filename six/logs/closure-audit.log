@@ -1,0 +1,5 @@
+'MelissenBridge.Coding.Tab5.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Coding.Tab6.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Coding.optimal_reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Reverse.strengthened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Graphs.match_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

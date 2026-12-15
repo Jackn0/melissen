@@ -1,0 +1,13 @@
+constants: Definitions 85, Modules 2332, Results 12
+compiler auxiliaries (partial, unused by proofs): [Malfatti.Apex.run._unsafe_rec]
+Malfatti.melissen_one: theorem in Results.One; axioms [propext, Classical.choice, Quot.sound]; 28 constants of Definitions in its statement
+Malfatti.melissen_two: theorem in Results.Two; axioms [propext, Classical.choice, Quot.sound]; 28 constants of Definitions in its statement
+Malfatti.melissen_three: theorem in Results.Three; axioms [propext, Classical.choice, Quot.sound]; 28 constants of Definitions in its statement
+Malfatti.melissen_four: theorem in Results.Four; axioms [propext, Classical.choice, Quot.sound]; 28 constants of Definitions in its statement
+Malfatti.Statement.euclideanMelissen_one: theorem in Results.One; axioms [propext, Classical.choice, Quot.sound]; 7 constants of Definitions in its statement
+Malfatti.Statement.euclideanMelissen_two: theorem in Results.Two; axioms [propext, Classical.choice, Quot.sound]; 7 constants of Definitions in its statement
+Malfatti.Statement.euclideanMelissen_three: theorem in Results.Three; axioms [propext, Classical.choice, Quot.sound]; 7 constants of Definitions in its statement
+Malfatti.Statement.euclideanMelissen_four: theorem in Results.Four; axioms [propext, Classical.choice, Quot.sound]; 7 constants of Definitions in its statement
+Malfatti.Statement.isGreatest_four: theorem in Results.Four; axioms [propext, Classical.choice, Quot.sound]; 5 constants of Definitions in its statement
+Malfatti.Statement.volume_iUnion_le_four: theorem in Results.Four; axioms [propext, Classical.choice, Quot.sound]; 5 constants of Definitions in its statement
+audit passed

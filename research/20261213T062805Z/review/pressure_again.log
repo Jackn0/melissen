@@ -1,0 +1,6 @@
+Lorentz Gram and derivatives -(I + 1)**2 [-1, -1, -2]
+Exact second differences and downstream leading coefficients passed
+Triangle and wall speeds passed
+tail certificate exact replay PASS pi < 22/7, 4^(-2/5) < 575/1000, constant < 3/2
+PASS area/(r perimeter) <= 27/80 {'split': 25641, 'omitted': 434, 'accepted': 25208} max depth 17 max bound 24319433007294572 / 72057594037927936
+PASS

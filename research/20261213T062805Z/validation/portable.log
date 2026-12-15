@@ -1,0 +1,14 @@
+melissen.pyz 58750 bytes, SHA256 0373a0a3e5570c2ee0ba996e8ab95d80374b4d7b77f93743f3cf8486659a3ac9
+PASS /usr/bin/python3 345 sides n 6 byte-for-byte, verify, challenge
+PASS /usr/bin/python3 12 sides n 12 byte-for-byte, verify, challenge
+PASS /usr/bin/python3 13 sides n 13 byte-for-byte, verify, challenge
+PASS /usr/bin/python3 100 vertices n 100 byte-for-byte, verify, challenge
+PASS /usr/bin/python3 prefix sides n 348 byte-for-byte, verify, challenge
+PASS /usr/bin/python3 negative cases and uncertified N=14 scope
+PASS python3 345 sides n 6 byte-for-byte, verify, challenge
+PASS python3 12 sides n 12 byte-for-byte, verify, challenge
+PASS python3 13 sides n 13 byte-for-byte, verify, challenge
+PASS python3 100 vertices n 100 byte-for-byte, verify, challenge
+PASS python3 prefix sides n 348 byte-for-byte, verify, challenge
+PASS python3 negative cases and uncertified N=14 scope
+PASS isolated execution with only the single archive.

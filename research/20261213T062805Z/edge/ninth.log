@@ -1,0 +1,20 @@
+start 0 cap 1 mode -1 cos 1
+OK 0 depth 7 split 18 out 0 range 0 slope 19
+start 1 cap 0 mode -1 cos -1
+OK 1 depth 14 split 1217 out 53 range 0 slope 1165
+start 2 cap 1 mode 0 cos 1
+OK 2 depth 29 split 12992 out 4235 range 0 slope 8758
+start 3 cap 1 mode 0 cos -1
+OK 3 depth 29 split 12992 out 4235 range 0 slope 8758
+start 4 cap 0 mode 0 cos 1
+OK 4 depth 28 split 149442 out 42518 range 0 slope 106925
+start 5 cap 0 mode 0 cos -1
+OK 5 depth 40 split 291705 out 104823 range 0 slope 186883
+start 6 cap 0 mode 1 cos 1
+OK 6 depth 40 split 397944 out 172571 range 0 slope 225374
+start 7 cap 0 mode 1 cos -1
+OK 7 depth 25 split 137427 out 33451 range 0 slope 103977
+start 8 cap 0 mode 2 cos 1
+OK 8 depth 40 split 640734 out 318571 range 0 slope 322164
+start 9 cap 0 mode 2 cos -1
+OK 9 depth 27 split 15491 out 13425 range 0 slope 2067

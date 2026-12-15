@@ -1,0 +1,6 @@
+'MelissenBridge.Global.five_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Global.five_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Global.six_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Global.six_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Global.optimal_last_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Global.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

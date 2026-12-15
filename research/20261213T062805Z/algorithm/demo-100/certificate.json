@@ -1,0 +1,1425 @@
+{
+  "schema": "triangle-greedy-proof-v1",
+  "input": {
+    "vertices": [
+      "0",
+      "0",
+      "5",
+      "0",
+      "3.2",
+      "2.4"
+    ]
+  },
+  "n": 100,
+  "layout_sha256_canonical_json": "b1ada0742e5043f1fe7b5b62ad27d99dadf30d3b768e48a029536bf017cd9a50",
+  "exact_priority_replayed": true,
+  "all_walls_and_pairs_checked": true,
+  "witness": "Use the layout.json decimal centers as rationals. Multiply every printed radius by the exact factor below.",
+  "rational_radius_factor": "9999999999999999999999999999999999999/10000000000000000000000000000000000000",
+  "witness_area": [
+    "5.756360917836450726847866327784372024955399",
+    "5.756360917836450726847866327784372024955400"
+  ],
+  "greedy_sum_r2": [
+    "1.832306588589341436210482591322740769407090",
+    "1.832306588589341436210482591322740769407091"
+  ],
+  "greedy_area": [
+    "5.756360917836450726847866327784372026106446",
+    "5.756360917836450726847866327784372026106447"
+  ],
+  "greedy_coverage": [
+    "0.9593934863060751211413110546307286710177410",
+    "0.9593934863060751211413110546307286710177411"
+  ],
+  "coverage_bounds": {
+    "optimal_coverage": [
+      "0.9593934863060751211413110546307286710177410",
+      "0.9832696779272907181312904685541806453288185"
+    ],
+    "ideal_greedy_coverage": [
+      "0.9593934863060751211413110546307286710177410",
+      "0.9593934863060751211413110546307286710177411"
+    ],
+    "ideal_greedy_gap_upper": "0.02387619162121559698997941392345197431107741",
+    "odd_upper": "0.9947617991559833661906071747193499368125339",
+    "power_upper": "0.9934068950798959819116752251427720003679600",
+    "wall_upper": "0.9832696779272907181312904685541806453288185",
+    "proofs": [
+      "theory/ODD.md",
+      "profile/PHYSICAL.md",
+      "radial/WALL.md"
+    ],
+    "units": "Fractions of triangle area. Gaps are additive upper bounds.",
+    "rational_witness_coverage": [
+      "0.9593934863060751211413110546307286708258998",
+      "0.9593934863060751211413110546307286708258999"
+    ],
+    "rational_witness_gap_upper": "0.02387619162121559698997941392345197450291855"
+  },
+  "prefix_certificate": {
+    "criterion": "g_k/R >= 1/8",
+    "criterion_holds": false,
+    "through_n": 11,
+    "comparison": "exact_real_algebraic",
+    "proof": "apex/EIGHTH.md",
+    "sixth": {
+      "criterion": "g_k/R >= 1/6",
+      "criterion_holds": false,
+      "through_n": 7,
+      "proof": "apex/SIXTH.md"
+    },
+    "fifth": {
+      "criterion": "g_k/R >= 1/5",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "search/TFIFTH.md"
+    },
+    "quarter": {
+      "criterion": "g_k/R >= 1/4",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "endcap/QUARTER.md"
+    },
+    "chain": {
+      "criterion": "g_k/R >= 12/25",
+      "criterion_holds": false,
+      "through_n": 2,
+      "proof": "chain/CHAINS.md"
+    },
+    "width": {
+      "criterion": "g_k/R >= H/(H+sqrt(3)*R), H = minimum altitude",
+      "criterion_holds": false,
+      "through_n": 1,
+      "proof": "theory/PREFIX.md"
+    },
+    "scope": "Ideal greedy prefix only. Failure is inconclusive. Rounded coordinates and shrunken witnesses are not asserted optimal."
+  },
+  "optimality_proof": {
+    "through_n": 13,
+    "covers_requested_n": false,
+    "proof": "atlas/THIRTEEN.md",
+    "atlas_through": 13,
+    "atlas_proof": "atlas/THIRTEEN.md",
+    "scope": "Ideal greedy disks only. Coverage outside these sufficient conditions is undetermined."
+  },
+  "ideal_greedy_optimal_within_proved_scope": false,
+  "ideal_greedy_optimal_by_prefix_theorem": false,
+  "rational_witness_claimed_optimal": false,
+  "symbolic_layout": {
+    "origin": "vertex A",
+    "vertex_ids": "0=A, 1=B, 2=C",
+    "side_ids": "0=BC, 1=CA, 2=AB",
+    "coefficient_order": [
+      "A",
+      "B",
+      "C",
+      "M",
+      "N",
+      "H"
+    ],
+    "expression_reference": "ALGORITHM.md",
+    "max_abs_error_per_xy_or_r_in_units_of_printed_radius": "1/10000000000000000000000000000000000000",
+    "formulas": [
+      {
+        "kind": "incircle"
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 1,
+        "k": 1
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 2
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 2,
+        "k": 1
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 1,
+        "k": 2
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 3
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 1,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 4
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 1,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 1,
+        "k": 3
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 2,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 2,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 1,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 0,
+        "k": 5
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          6,
+          9,
+          6,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          6,
+          9,
+          6,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 1,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          16,
+          8,
+          1,
+          8,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          16,
+          8,
+          1,
+          8,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          16,
+          8,
+          1,
+          8,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          16,
+          8,
+          1,
+          8,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 1,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          9,
+          12,
+          4,
+          12,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          9,
+          12,
+          4,
+          12,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "corner",
+        "vertex": 2,
+        "k": 2
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          1,
+          6,
+          9,
+          6,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          6,
+          9,
+          6,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 1,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          9,
+          6,
+          18,
+          17
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          9,
+          6,
+          18,
+          17
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          12,
+          12,
+          4,
+          12,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          12,
+          12,
+          4,
+          12,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 1,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          9,
+          6,
+          1,
+          6,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          4,
+          12,
+          9,
+          12,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          12,
+          9,
+          12,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          9,
+          12,
+          4,
+          12,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          9,
+          12,
+          4,
+          12,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 3,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 3,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          25,
+          10,
+          1,
+          10,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          25,
+          10,
+          1,
+          10,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          16,
+          8,
+          1,
+          8,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 2,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          16,
+          8,
+          1,
+          8,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          12,
+          12,
+          4,
+          12,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          12,
+          12,
+          4,
+          12,
+          8,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          9,
+          6,
+          18,
+          17
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          9,
+          6,
+          9,
+          6,
+          18,
+          17
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 2,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 2,
+        "coefficients": [
+          4,
+          4,
+          1,
+          4,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          1,
+          8,
+          16,
+          8,
+          32,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          1,
+          8,
+          16,
+          8,
+          32,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          4,
+          12,
+          12,
+          12,
+          24,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          12,
+          12,
+          12,
+          24,
+          7
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          25,
+          10,
+          1,
+          10,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          25,
+          10,
+          1,
+          10,
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 1,
+        "k": 0,
+        "coefficients": [
+          12,
+          12,
+          9,
+          12,
+          18,
+          17
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 0,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          12,
+          12,
+          9,
+          12,
+          18,
+          17
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 0,
+        "coefficients": [
+          4,
+          12,
+          9,
+          12,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 0,
+        "coefficients": [
+          4,
+          12,
+          9,
+          12,
+          18,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 1,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 2,
+        "k": 1,
+        "coefficients": [
+          1,
+          4,
+          4,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "kind": "branch",
+        "vertex": 1,
+        "side": 0,
+        "k": 2,
+        "coefficients": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+rooted [48336171, 373537388] primitive [164796, 897380]
+PASS T 5 root graphs 12 of 12 leaf boxes 281543 depth 21
+PASS T 6 root graphs 52 of 52 leaf boxes 749082 depth 20
+PASS T 7 root graphs 241 of 241 leaf boxes 2042347 depth 20
+PASS T 8 root graphs 1173 of 1173 leaf boxes 5564984 depth 19
+PASS T 9 root graphs 5929 of 5929 leaf boxes 15116568 depth 19
+PASS T 10 root graphs 30880 of 30880 leaf boxes 40259649 depth 19
+PASS T 11 root graphs 164796 of 164796 leaf boxes 99043550 depth 19
+PASS T 12 root graphs 897380 of 897380 leaf boxes 212396450 depth 18
+PASS W 11 {'split': 8726895, 'passed': 8891691, 'core': 164796}
+PASS all logs for 12 T graphs 1100463 leaf boxes 375454173

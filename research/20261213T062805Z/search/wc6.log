@@ -1,0 +1,20 @@
+PASS 3 {'depth': 8, 'events': 5180, 'split': 185, 'gap0': 168, 'gap2': 18, 'maps': 1} 0.012508917000000008
+PASS 4 {'depth': 7, 'events': 7739, 'split': 252, 'small': 14, 'gap0': 229, 'gap2': 12, 'maps': 3} 0.017842999999999998
+PASS 5 {'depth': 7, 'events': 22904, 'split': 631, 'small': 74, 'gap0': 557, 'maps': 12, 'gap2': 8, 'gap8': 4} 0.057065542000000025
+PASS 6 {'depth': 7, 'events': 53796, 'split': 1386, 'small': 264, 'maps': 52, 'gap0': 1156, 'gap2': 16, 'gap8': 2} 0.162993375
+PASS 7 {'depth': 7, 'small': 993, 'maps': 241, 'events': 129557, 'split': 3289, 'gap0': 2507, 'gap2': 24, 'gap8': 6} 0.4088230409999999
+partial 8 500 {'depth': 7, 'small': 973, 'maps': 500, 'events': 17607, 'split': 615, 'gap0': 141, 'gap2': 1} 0.13561233300000008
+partial 8 1000 {'depth': 7, 'small': 2959, 'maps': 1000, 'events': 259250, 'split': 6539, 'gap0': 4523, 'gap2': 46, 'gap8': 11} 0.9627592080000003
+PASS 8 {'depth': 7, 'small': 3636, 'maps': 1173, 'events': 347100, 'split': 8584, 'gap0': 6033, 'gap2': 66, 'gap8': 22} 1.2387749580000003
+partial 9 500 {'depth': 2, 'small': 570, 'maps': 500, 'events': 1151, 'split': 70} 0.10576133299999979
+partial 9 1000 {'depth': 6, 'small': 1324, 'maps': 1000, 'events': 6321, 'split': 338, 'gap0': 14} 0.20242629199999973
+partial 9 1500 {'depth': 6, 'small': 2077, 'maps': 1500, 'events': 10192, 'split': 591, 'gap0': 14} 0.30239833299999974
+partial 9 2000 {'depth': 6, 'small': 2731, 'maps': 2000, 'events': 12111, 'split': 745, 'gap0': 14} 0.38610275000000005
+partial 9 2500 {'depth': 7, 'small': 3920, 'maps': 2500, 'events': 59361, 'split': 1911, 'gap0': 491} 0.611810958
+partial 9 3000 {'depth': 7, 'small': 5184, 'maps': 3000, 'events': 99728, 'split': 3114, 'gap0': 930} 0.8305705419999998
+partial 9 3500 {'depth': 7, 'small': 6760, 'maps': 3500, 'events': 160969, 'split': 4935, 'gap0': 1674, 'gap2': 1} 1.125438542
+partial 9 4000 {'depth': 7, 'small': 7647, 'maps': 4000, 'events': 170128, 'split': 5351, 'gap0': 1703, 'gap2': 1} 1.2558594999999997
+partial 9 4500 {'depth': 7, 'small': 9410, 'maps': 4500, 'events': 389909, 'split': 10136, 'gap0': 5178, 'gap2': 36, 'gap8': 12} 2.026928375
+partial 9 5000 {'depth': 7, 'small': 11506, 'maps': 5000, 'events': 558127, 'split': 14767, 'gap0': 8189, 'gap2': 59, 'gap8': 13} 2.8081042919999994
+partial 9 5500 {'depth': 7, 'small': 13007, 'maps': 5500, 'events': 763080, 'split': 19236, 'gap0': 11586, 'gap2': 112, 'gap8': 31} 3.569662
+PASS 9 {'depth': 7, 'small': 14533, 'maps': 5929, 'events': 928262, 'split': 23104, 'gap0': 14315, 'gap2': 142, 'gap8': 43} 4.222046208

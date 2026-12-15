@@ -1,0 +1,17 @@
+l160_checked PASS rows 60 leaves 19273395
+apex33 PASS rows 64 leaves 515884
+apex35 PASS rows 40 leaves 820935
+mix32 PASS 32 rows, leaves 4398148 L11 rank/bend [(79, 124), (80, 129), (90, 144), (106, 160), (107, 168)]
+thin36 PASS strip coordinates, walls and tangencies, leaves 1590045
+T PASS m=4..9 maps 7410 leaves 112862253
+W PASS m=3..10 maps 38291 leaves 643155 L PASS m=3..10 maps 38291
+CLI PASS 1,10,10: old 37 new 40; N=41 outside. 3-4-5, equilateral 13/14, false proof rejected.
+Rooted maps PASS 38291 simple links, no separating 3-cycle, canonical and distinct, Tutte counts
+Recomputed PASS apex35
+Recomputed PASS apex33
+Recomputed PASS thin36
+Recomputed PASS verify18
+Recomputed PASS chain21
+Recomputed PASS mix32
+Recomputed PASS wc9
+Recomputed PASS arc31

@@ -1,0 +1,5 @@
+PASS 345 n 6 gap_comparisons 30 equal_pairs 1 ideal_pairs 15 witness_pairs 15 proved_through 6 scope 6 6 4 4 2 1
+PASS 12 n 12 gap_comparisons 132 equal_pairs 21 ideal_pairs 66 witness_pairs 66 proved_through 12 scope 10 4 4 4 1 1
+PASS 13 n 13 gap_comparisons 156 equal_pairs 21 ideal_pairs 78 witness_pairs 78 proved_through 13 scope 10 4 4 4 1 1
+PASS 100 n 100 gap_comparisons 9900 equal_pairs 78 ideal_pairs 4950 witness_pairs 4950 proved_through 13 scope 11 7 4 4 2 1
+PASS prefix n 348 gap_comparisons 120756 equal_pairs 70 ideal_pairs 60378 witness_pairs 60378 proved_through 348 scope 348 264 205 139 74 63

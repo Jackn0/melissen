@@ -1,0 +1,106 @@
+import T.Fast10.C7.Unit7_45654
+import T.Fast10.C7.Unit7_45734
+import T.Fast10.C7.Unit7_45767
+import T.Fast10.C7.Unit7_45797
+import T.Fast10.C7.Unit7_45820
+import T.Fast10.C7.Unit7_45830
+import T.Fast10.C7.Unit7_45840
+import T.Fast10.C7.Unit7_45846
+import T.Fast10.C7.Unit7_45849
+import T.Fast10.C7.Unit7_45875
+import T.Fast10.C7.Unit7_45913
+import T.Fast10.C7.Unit7_45947
+import T.Fast10.C7.Unit7_45970
+import T.Fast10.C7.Unit7_45999
+import T.Fast10.C7.Unit7_46020
+import T.Fast10.C7.Unit7_46042
+import T.Fast10.C7.Unit7_46071
+import T.Fast10.C7.Unit7_46078
+import T.Fast10.C7.Unit7_46081
+import T.Fast10.C7.Unit7_46084
+import T.Fast10.C7.Unit7_46102
+import T.Fast10.C7.Unit7_46131
+import T.Fast10.C7.Unit7_46152
+import T.Fast10.C7.Unit7_46164
+import T.Fast10.C7.Unit7_46178
+import T.Fast10.C7.Unit7_46181
+import T.Fast10.C7.Unit7_46191
+import T.Fast10.C7.Unit7_46195
+import T.Fast10.C7.Unit7_46201
+import T.Fast10.C7.Unit7_46208
+import T.Fast10.C7.Unit7_46214
+import T.Fast10.C7.Unit7_46240
+import T.Fast10.C7.Unit7_46261
+import T.Fast10.C7.Unit7_46286
+import T.Fast10.C7.Unit7_46313
+import T.Fast10.C7.Unit7_46324
+import T.Fast10.C7.Unit7_46339
+import T.Fast10.C7.Unit7_46360
+import T.Fast10.C7.Unit7_46370
+import T.Fast10.C7.Unit7_46390
+import T.Fast10.C7.Unit7_46399
+import T.Fast10.C7.Unit7_j0
+import T.Fast10.C7.Unit7_46501
+import T.Fast10.C7.Unit7_46547
+import T.Fast10.C7.Unit7_46578
+import T.Fast10.C7.Unit7_46591
+import T.Fast10.C7.Unit7_46645
+import T.Fast10.C7.Unit7_46692
+import T.Fast10.C7.Unit7_46719
+import T.Fast10.C7.Unit7_46764
+import T.Fast10.C7.Unit7_46778
+import T.Fast10.C7.Unit7_46793
+import T.Fast10.C7.Unit7_46800
+import T.Fast10.C7.Unit7_46840
+import T.Fast10.C7.Unit7_46851
+import T.Fast10.C7.Unit7_46858
+import T.Fast10.C7.Unit7_46877
+import T.Fast10.C7.Unit7_j1
+import T.Fast10.C7.Unit7_46928
+import T.Fast10.C7.Unit7_46942
+import T.Fast10.C7.Unit7_46971
+import T.Fast10.C7.Unit7_46983
+import T.Fast10.C7.Unit7_j2
+import T.Fast10.C7.Unit7_47021
+import T.Fast10.C7.Unit7_47032
+import T.Fast10.C7.Unit7_47058
+import T.Fast10.C7.Unit7_47098
+import T.Fast10.C7.Unit7_47146
+import T.Fast10.C7.Unit7_47207
+import T.Fast10.C7.Unit7_47283
+import T.Fast10.C7.Unit7_47323
+import T.Fast10.C7.Unit7_j5
+import T.Fast10.C7.Unit7_47475
+import T.Fast10.C7.Unit7_47547
+import T.Fast10.C7.Unit7_47583
+import T.Fast10.C7.Unit7_47620
+import T.Fast10.C7.Unit7_47645
+import T.Fast10.C7.Unit7_47757
+import T.Fast10.C7.Unit7_47823
+import T.Fast10.C7.Unit7_47856
+import T.Fast10.C7.Unit7_47880
+import T.Fast10.C7.Unit7_47914
+import T.Fast10.C7.Unit7_47949
+import T.Fast10.C7.Unit7_47972
+import T.Fast10.C7.Unit7_47999
+import T.Fast10.C7.Unit7_48024
+import T.Fast10.C7.Unit7_48038
+import T.Fast10.C7.Unit7_48043
+import T.Fast10.C7.Unit7_48064
+import T.Fast10.C7.Unit7_48075
+import T.Fast10.C7.Unit7_48092
+import T.Fast10.C7.Unit7_48105
+import T.Fast10.C7.Unit7_48120
+import T.Fast10.C7.Unit7_48125
+import T.Fast10.C7.Unit7_48133
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+namespace MelissenBridge.Graphs.C10.Fast
+open Malfatti MelissenBridge.Polygon
+private def table7 : Lookup := (.pivot 0 (.pivot 0 (.pivot 0 (.leaf f7_1) (.leaf f7_2)) (.pivot 0 (.leaf f7_3) (.leaf f7_4))) (.pivot 0 (.pivot 0 (.leaf f7_5) (.leaf f7_6)) (.pivot 2928779211564988102512443881912039499231192416256 (.leaf f7_7) (.leaf f7_0))))
+private theorem test7 : allBelow 10 (fun u => find u table7) 1 (Polygon.begin 7) = true := by decide +kernel
+theorem enter7 {T : Triangle} {B : ℝ} (sol : book.done (Solved 10 T B)) : Safe 10 (Exclude.Reduced 10 T B) (Polygon.begin 7) := by
+  have h : invariant (Safe 10 (Exclude.Reduced 10 T B)) table7 := (meet 0 (meet 0 (meet 0 (joint7_1 sol) (joint7_2 sol)) (meet 0 (joint7_3 sol) (joint7_4 sol))) (meet 0 (meet 0 (joint7_5 sol) (joint7_6 sol)) (meet 2928779211564988102512443881912039499231192416256 (joint7_7 sol) (joint7_0 sol))))
+  exact outer h test7
+end MelissenBridge.Graphs.C10.Fast

@@ -1,0 +1,7 @@
+C++ sha256 56004a3a655c1ac19c306ccf6ede8d02fff3deba6e04ed3cc4578cd5c8f0c445
+checked input 4 5d28a5c3586054cb450cd8e3853fbc8c1fcd2894f30d513bc5dca41277562a18
+PASS 4 3 rooted maps {'events': 6511280, 'LARGE': 23352, 'sweeps': 470368, 'boxes': 39806, 'atoms': 8206981008, 'SMALL': 696}
+checked input 5 3453672321abc7b86ebd0a2f0097136db4af552bea626ec5a0e42f13355ba46e
+PASS 5 12 rooted maps {'events': 11781961, 'LARGE': 41607, 'sweeps': 960752, 'boxes': 80070, 'atoms': 16602174496, 'SMALL': 1920}
+checked input 6 1ea6d2ae85ce9de00e0c39f3f52c4c738183664c401488c6a3ee2f1af641ff42
+PASS 6 52 rooted maps {'events': 35541789, 'LARGE': 124700, 'sweeps': 3360178, 'boxes': 274962, 'atoms': 59387074072, 'SMALL': 7820}

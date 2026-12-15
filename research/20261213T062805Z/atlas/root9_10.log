@@ -1,0 +1,7 @@
+start 9 5 10 5929 0 5929
+progress 1000 45.03 {'split': 251905, 'depth': 18, 'y': 11085, 'outside': 22524, 'graphs': 1000, 'size': 60364, 'area': 158873, 'width': 59}
+progress 2000 354.97 {'split': 1942678, 'depth': 19, 'y': 31385, 'outside': 91933, 'graphs': 2000, 'size': 233899, 'area': 1586935, 'width': 526}
+progress 3000 411.97 {'split': 2259256, 'depth': 19, 'y': 44031, 'outside': 124882, 'graphs': 3000, 'size': 290009, 'area': 1802772, 'width': 562}
+progress 4000 673.95 {'split': 3732562, 'depth': 19, 'y': 63592, 'outside': 207497, 'graphs': 4000, 'size': 395610, 'area': 3068943, 'width': 920}
+progress 5000 793.06 {'split': 4414454, 'depth': 19, 'y': 80576, 'outside': 267236, 'graphs': 5000, 'size': 466085, 'area': 3604520, 'width': 1037}
+done 9 5 10 0 5929 860.19 {'split': 4814090, 'depth': 19, 'y': 95417, 'outside': 308161, 'graphs': 5929, 'size': 508253, 'area': 3907040, 'width': 1148}

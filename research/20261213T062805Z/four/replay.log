@@ -1,0 +1,59 @@
+Sun Dec 13 06:59:49 UTC 2026
+corner_gap {'split': 73, 'max_depth': 8, 'proved': 74} gap >= 1791232851 / 10^12
+malfatti {'split': 724, 'max_depth': 16, 'exterior': 90, 'proved': 635} gap >= 114621721 / 10^12
+bipyramid {'split': 664, 'max_depth': 12, 'proved': 650, 'exterior': 15} gap >= 41011920 / 10^12
+M5 {'split': 2347, 'max_depth': 17, 'exterior': 182, 'proved': 2166} gap >= 2725191 / 10^12
+P5 {'split': 2571, 'max_depth': 14, 'proved': 2565, 'exterior': 7} gap >= 41098823 / 10^12
+W5 {'split': 125, 'max_depth': 9, 'proved': 126} gap >= 379910037 / 10^12
+Edge sets checked: 18564
+Labelled incidences: 1632
+Fixed-wall incidences: 68
+Types: {'M center': 1, 'M corner': 3, 'M side': 3, 'P': 3, 'W': 3, 'recursive': 55}
+W ((0, 1, 2), (0, 1, 3), (0, 2, 3), (1, 2, 4), (1, 3, 5), (1, 4, 5), (2, 3, 6), (2, 4, 6), (3, 5, 6), (4, 5, 6))
+M center ((0, 1, 2), (0, 1, 3), (0, 2, 4), (0, 3, 4), (1, 2, 5), (1, 3, 5), (2, 4, 5), (3, 4, 6), (3, 5, 6), (4, 5, 6))
+M side ((0, 1, 2), (0, 1, 3), (0, 2, 4), (0, 3, 4), (1, 2, 5), (1, 3, 5), (2, 4, 6), (2, 5, 6), (3, 4, 5), (4, 5, 6))
+P ((0, 1, 2), (0, 1, 3), (0, 2, 4), (0, 3, 4), (1, 2, 5), (1, 3, 5), (2, 4, 6), (2, 5, 6), (3, 4, 6), (3, 5, 6))
+M corner ((0, 1, 2), (0, 1, 3), (0, 2, 4), (0, 3, 4), (1, 2, 5), (1, 3, 6), (1, 5, 6), (2, 4, 6), (2, 5, 6), (3, 4, 6))
+circle_gap {'split': 4077, 'max_depth': 23, 'proved': 3901, 'exterior': 177} gap >= 28837 / 10^12
+P_circle {'split': 126, 'max_depth': 10, 'exterior': 71, 'proved': 56} gap >= 622039855 / 10^12
+P_line {'split': 230, 'max_depth': 12, 'exterior': 132, 'proved': 99} gap >= 463696405 / 10^12
+M N<=20 pass=352840 exterior=1445 depth=25 first_fail_counts=3:174,4:572,5:1755,6:2996,7:3973,8:4964,9:6282,10:8492,11:10643,12:15658,13:19120,14:19526,15:26282,16:32621,17:42143,18:47540,19:52401,20:59142,
+P N<=20 pass=7986881 exterior=2577 depth=28 first_fail_counts=4:753,5:7071,6:25107,7:48516,8:72343,9:114441,10:165150,11:223654,12:315675,13:447306,14:462339,15:569216,16:882709,17:1034591,18:1037350,19:1101485,20:1481751,
+W N<=20 pass=1787 exterior=0 depth=13 first_fail_counts=3:68,4:65,5:98,6:109,7:132,8:71,9:104,10:113,11:56,12:101,13:139,14:85,15:74,16:52,17:150,18:173,19:123,20:72,
+WC N<=20 pass=1750 exterior=2203 depth=21 first_fail_counts=4:162,5:112,6:225,7:215,8:320,9:181,10:252,11:180,12:352,13:166,14:289,15:133,16:273,17:240,18:292,19:219,20:341,
+WL N<=20 pass=2455 exterior=3777 depth=23 first_fail_counts=4:305,5:260,6:441,7:545,8:546,9:419,10:375,11:341,12:305,13:192,14:272,15:370,16:379,17:306,18:299,19:425,20:451,
+L N<=20 pass=167160 exterior=1683 depth=39 first_fail_counts=3:1421,4:2506,5:3053,6:6069,7:10961,8:10604,9:7748,10:6206,11:9156,12:8887,13:7108,14:13124,15:14193,16:15653,17:15331,18:7532,19:12490,20:16800,
+LA N<=20 pass=81706 exterior=1118 depth=35 first_fail_counts=4:342,5:1028,6:1544,7:2894,8:6670,9:5216,10:3318,11:2565,12:5301,13:4714,14:7882,15:10267,16:8818,17:6197,18:1592,19:5461,20:9014,
+LB N<=20 pass=109196 exterior=0 depth=36 first_fail_counts=4:867,5:1382,6:3421,7:7618,8:12909,9:13726,10:8116,11:7690,12:7754,13:4379,14:3970,15:7723,16:5031,17:6461,18:6745,19:5548,20:5855,
+graph match 3 1
+graph match 4 3
+graph match 5 12
+graph match 6 52
+graph match 7 241
+graph match 8 1173
+graph match 9 5929
+graph match 10 30880
+strip 3 1
+strip 4 3
+strip 5 12
+strip 6 52
+strip 7 241
+strip 8 1173
+strip 9 5929
+strip 10 30880
+Core 3, up to 12, graphs 1, leaves 67351, depth 23
+Core 4, up to 12, graphs 3, leaves 95118, depth 19
+Core 5, up to 12, graphs 12, leaves 196016, depth 18
+Core 6, up to 12, graphs 52, leaves 443081, depth 17
+Core 7, up to 12, graphs 241, leaves 1176284, depth 16
+Core 8, up to 12, graphs 1173, leaves 3180840, depth 15
+Core 9, up to 12, graphs 5929, leaves 8790071, depth 14
+Core 10, up to 12, graphs 30880, leaves 23639925, depth 13
+angle 3 to 12 {'split': 842, 'passed': 843, 'core': 1} depth 12
+angle 4 to 12 {'split': 1522, 'passed': 1525, 'core': 3} depth 10
+angle 5 to 12 {'split': 4275, 'passed': 4287, 'core': 12} depth 10
+angle 6 to 12 {'split': 13966, 'passed': 14018, 'core': 52} depth 10
+angle 7 to 12 {'split': 48016, 'passed': 48257, 'core': 241} depth 10
+angle 8 to 12 {'split': 178787, 'passed': 179960, 'core': 1173} depth 10
+Sun Dec 13 07:02:55 UTC 2026
+REPLAY_OK

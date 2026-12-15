@@ -1,0 +1,32 @@
+PASS 655200 intervals, margin lower bound 26339957/687493500
+task=1 row=0 n=12 count=10000 depth=15 broad=0 fine=4995 s=3.92237
+task=1 row=0 n=12 count=20000 depth=24 broad=0 fine=9996 s=7.98976
+task=1 row=0 n=12 count=30000 depth=24 broad=0 fine=14997 s=12.0032
+task=1 row=0 n=12 count=32793 depth=24 broad=0 fine=16397 s=13.1066
+PASS
+task=1 row=1 n=12 count=9389 depth=19 broad=0 fine=4695 s=3.66929
+PASS
+task=2 row=0 n=12 count=10000 depth=18 broad=0 fine=4997 s=4.10908
+task=2 row=0 n=12 count=20000 depth=21 broad=0 fine=9996 s=8.20249
+task=2 row=0 n=12 count=23297 depth=21 broad=0 fine=11649 s=9.55066
+PASS
+task=2 row=1 n=12 count=8973 depth=19 broad=0 fine=4487 s=3.70464
+PASS
+task=3 row=0 n=12 count=10000 depth=17 broad=0 fine=4996 s=4.08508
+task=3 row=0 n=12 count=16451 depth=19 broad=0 fine=8226 s=6.71534
+PASS
+task=3 row=1 n=12 count=5607 depth=17 broad=0 fine=2804 s=2.27925
+PASS
+task=4 row=0 n=12 count=10000 depth=17 broad=0 fine=4996 s=4.1383
+task=4 row=0 n=12 count=20000 depth=18 broad=0 fine=9997 s=8.28913
+task=4 row=0 n=12 count=30000 depth=19 broad=419 fine=14576 s=12.293
+task=4 row=0 n=12 count=40000 depth=21 broad=1227 fine=18769 s=16.064
+task=4 row=0 n=12 count=50000 depth=22 broad=2002 fine=22994 s=19.8707
+task=4 row=0 n=12 count=60000 depth=22 broad=2783 fine=27212 s=23.6828
+task=4 row=0 n=12 count=70000 depth=22 broad=3467 fine=31530 s=27.5809
+task=4 row=0 n=12 count=72841 depth=22 broad=3868 fine=32553 s=28.5936
+PASS
+task=4 row=1 n=12 count=10000 depth=18 broad=40 fine=4956 s=4.22704
+task=4 row=1 n=12 count=20000 depth=21 broad=856 fine=9139 s=8.11756
+task=4 row=1 n=12 count=28061 depth=21 broad=1478 fine=12553 s=11.3159
+PASS

@@ -1,0 +1,5 @@
+'MelissenBridge.Spare.funded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Spare.line_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Spare.coins_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Spare.boost_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.Spare.full_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+finite events=283 lower=0.000268464
+lo=10 hi=36 cnt=0.82486 par=35.6868 tail=1.11795 faces=521 p=1 l=1 r=1 maxd=5 boxes=73 atoms=29949648
+finite events=241 lower=0.000338433
+lo=10 hi=36 cnt=1.66472 par=35.7631 tail=32.5961 faces=438 p=1 l=1 r=1 maxd=4 boxes=25 atoms=8519704
+PASS both H_t lower bounds for 0 < t <= 1/10
+lo=10 hi=36 cnt=0.919869 par=35.9335 tail=19.8326 faces=840 p=1 l=1 r=1 maxd=4 boxes=67 atoms=43294640
+Strip integral, bins 24448 bends 271 max upper 0.6381189559264872

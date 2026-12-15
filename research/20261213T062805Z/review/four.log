@@ -1,0 +1,4 @@
+PASS P root and derivative polynomial identities, 10 x 10 exact grid
+PASS M {'depth': 16, 'split': 727, 'passed': 654, 'omitted': 74} margin >= 43793577 / 10^12
+PASS W {'depth': 8, 'split': 73, 'passed': 74} margin >= 1791232851 / 10^12
+PASS P {'depth': 12, 'split': 1260, 'omitted': 19, 'passed': 1242} margin >= 546159879 / 10^12

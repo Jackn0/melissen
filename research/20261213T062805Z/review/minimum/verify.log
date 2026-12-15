@@ -1,0 +1,10 @@
+blocked 6/5 14 margin >= 0.211409
+blocked 3/2 61/10 margin >= 0.062375
+blocked 2 18/5 margin >= 0.223737
+blocked 3 3 margin >= 4.583592
+cell 6/5 wall 6/125 cos margins >= 0.001585 0.001248
+cell 3/2 14 7/200 cos margins >= 0.003079 0.005101
+cell 2 61/10 1/50 cos margins >= 0.004716 0.006499
+cell 3 18/5 0 cos margins >= 0.008438 0.002008
+equilateral 1.441028 1.508994
+PASS

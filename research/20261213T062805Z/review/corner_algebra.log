@@ -1,0 +1,6 @@
+Angles and both outward normal projections passed.
+Physical orientation, marked disk and wall transforms passed.
+E2 with A2, A3 and A0 passed.
+Moving center, second wall and second corner satellite passed.
+Middle satellite Lorentz record, sign and exact contact passed.
+PASS

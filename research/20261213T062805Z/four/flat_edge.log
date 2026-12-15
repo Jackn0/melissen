@@ -1,0 +1,4 @@
+branch 0 {'split': 194, 'depth': 13, 'slope': 134, 'pure': 36, 'outside': 25}
+branch 1 {'split': 137, 'depth': 12, 'outside': 40, 'pure': 40, 'slope': 58}
+branch 2 {'split': 125, 'depth': 12, 'slope': 125, 'corner': 1}
+triangle {'split': 278, 'depth': 12, 'slope-0': 101, 'outside': 22, 'slope-2': 113, 'slope-1': 43}

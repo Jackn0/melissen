@@ -1,0 +1,11 @@
+PASS wedge and wall endpoints
+PASS 1 L >= 21 {'split': 50, 'b': 10, 'width': 1, 'upper': 14, 'end': 14, 'a': 12} depth 13
+PASS 2 L >= 21 {'split': 1270, 'b': 54, 'upper': 665, 'end': 68, 'width': 6, 'lower': 478} depth 23
+PASS 3 L >= 21 {'split': 1407, 'b': 28, 'upper': 565, 'end': 219, 'lower': 593, 'width': 3} depth 29
+PASS 4 L >= 21 {'split': 432, 'b': 18, 'upper': 151, 'end': 49, 'lower': 214, 'width': 1} depth 21
+PASS 5 L >= 21 {'split': 223, 'b': 13, 'upper': 76, 'end': 33, 'lower': 102} depth 20
+PASS 1 L >= 157/10 {'split': 81, 'b': 17, 'upper': 41, 'end': 10, 'a': 14} depth 16
+PASS 2 L >= 157/10 {'split': 2848, 'b': 115, 'upper': 1580, 'width': 11, 'end': 156, 'lower': 987} depth 24
+PASS 3 L >= 157/10 {'split': 4917, 'b': 59, 'upper': 2303, 'end': 915, 'width': 5, 'lower': 1636} depth 29
+PASS 4 L >= 157/10 {'split': 1190, 'b': 37, 'upper': 435, 'end': 184, 'lower': 533, 'width': 2} depth 22
+PASS 5 L >= 157/10 {'split': 622, 'b': 26, 'upper': 226, 'end': 112, 'lower': 258, 'width': 1} depth 21

@@ -1,0 +1,1 @@
+circle_gap {'split': 4077, 'max_depth': 23, 'proved': 3901, 'exterior': 177} gap >= 28837 / 10^12

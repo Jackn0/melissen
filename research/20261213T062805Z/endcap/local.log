@@ -1,0 +1,21 @@
+start 254 14 420
+shift 21
+branch 0 {'split': 1892, 'depth': 17, 'slope': 1221, 'pure': 363, 'outside': 309}
+branch 1 {'split': 849, 'depth': 17, 'outside': 178, 'pure': 200, 'slope': 472}
+branch 2 {'split': 1059, 'depth': 15, 'slope': 1059, 'corner': 1}
+triangle 2075 805 0
+triangle {'split': 275, 'depth': 12, 'slope-0': 112, 'outside': 21, 'slope-2': 105, 'slope-1': 38}
+triangle 2014 1000 19
+triangle {'split': 214, 'depth': 14, 'slope-0': 95, 'outside': 17, 'slope-2': 103}
+triangle 2075 1000 28
+triangle {'split': 232, 'depth': 14, 'slope-0': 110, 'outside': 18, 'slope-2': 105}
+start 255 8 78
+shift 1
+BC 3040
+branch 0 {'split': 918, 'depth': 15, 'slope': 758, 'pure': 88, 'outside': 73}
+branch 1 {'split': 283, 'depth': 15, 'outside': 69, 'pure': 75, 'slope': 140}
+branch 2 {'split': 503, 'depth': 13, 'slope': 503, 'corner': 1}
+triangle 2140 835 0
+triangle {'split': 334, 'depth': 13, 'slope-0': 130, 'outside': 22, 'slope-2': 134, 'slope-1': 49}
+triangle 2140 1000 30
+triangle {'split': 225, 'depth': 14, 'slope-0': 112, 'outside': 18, 'slope-2': 96}

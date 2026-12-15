@@ -1,0 +1,186 @@
+6 3 0 {'split': 19256, 'depth': 22, 'outside': 360, 'prefix': 8, 'size': 184, 'total': 18498, 'add': 207}
+6 4 0 {'split': 220486, 'depth': 25, 'outside': 1460, 'prefix': 18, 'size': 304, 'total': 218705}
+6 4 1 {'split': 8732, 'depth': 19, 'outside': 295, 'size': 112, 'prefix': 2, 'total': 8324}
+6 4 2 {'split': 11502, 'depth': 19, 'outside': 355, 'prefix': 10, 'size': 110, 'total': 11013, 'add': 15}
+6 4 3 {'split': 249, 'depth': 17, 'outside': 54, 'size': 27, 'total': 166, 'prefix': 3}
+6 4 4 {'split': 3481, 'depth': 17, 'outside': 195, 'size': 78, 'prefix': 2, 'total': 3206, 'add': 1}
+6 4 5 {'split': 3268, 'depth': 19, 'outside': 201, 'size': 71, 'total': 2996, 'prefix': 1}
+6 5 0 {'split': 27, 'depth': 7, 'size': 20, 'outside': 8}
+6 5 1 {'split': 258, 'depth': 13, 'outside': 28, 'size': 229, 'prefix': 2}
+6 5 2 {'split': 15206, 'depth': 19, 'outside': 232, 'prefix': 8, 'size': 723, 'total': 14244}
+6 5 3 {'split': 27, 'depth': 7, 'size': 20, 'outside': 8}
+6 5 4 {'split': 15206, 'depth': 19, 'outside': 232, 'prefix': 8, 'size': 723, 'total': 14244}
+6 5 5 {'split': 34672, 'depth': 21, 'outside': 140, 'prefix': 18, 'size': 3147, 'total': 31368}
+6 5 6 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 5 7 {'split': 1126, 'depth': 15, 'size': 117, 'prefix': 2, 'outside': 101, 'total': 907}
+6 5 8 {'split': 2432, 'depth': 17, 'size': 81, 'prefix': 2, 'total': 2173, 'outside': 177}
+6 5 9 {'split': 1503, 'depth': 15, 'outside': 113, 'size': 93, 'prefix': 2, 'total': 1296}
+6 5 10 {'split': 5269, 'depth': 18, 'outside': 258, 'prefix': 7, 'size': 74, 'total': 4931}
+6 5 11 {'split': 5982, 'depth': 17, 'outside': 243, 'prefix': 9, 'size': 78, 'total': 5653}
+6 5 12 {'split': 8, 'depth': 4, 'size': 6, 'outside': 3}
+6 5 13 {'split': 4467, 'depth': 17, 'outside': 200, 'prefix': 5, 'size': 98, 'total': 4165}
+6 5 14 {'split': 23, 'depth': 9, 'outside': 9, 'size': 12, 'prefix': 3}
+6 5 15 {'split': 29, 'depth': 9, 'outside': 14, 'size': 13, 'prefix': 3}
+6 5 16 {'split': 654, 'depth': 14, 'size': 77, 'outside': 70, 'total': 508}
+6 5 17 {'split': 1269, 'depth': 16, 'size': 68, 'prefix': 2, 'total': 1086, 'outside': 114}
+6 5 18 {'split': 933, 'depth': 15, 'size': 43, 'prefix': 1, 'total': 806, 'outside': 84}
+6 5 19 {'split': 20, 'depth': 8, 'size': 14, 'outside': 7}
+6 5 20 {'split': 1774, 'depth': 16, 'outside': 143, 'prefix': 4, 'size': 32, 'total': 1596}
+6 5 21 {'split': 2896, 'depth': 17, 'outside': 169, 'prefix': 5, 'size': 61, 'total': 2662}
+6 5 22 {'split': 132, 'depth': 13, 'size': 43, 'total': 50, 'outside': 40}
+6 5 23 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 5 24 {'split': 22, 'depth': 9, 'outside': 9, 'size': 11, 'prefix': 3}
+6 5 25 {'split': 29, 'depth': 9, 'outside': 14, 'size': 13, 'prefix': 3}
+6 5 26 {'split': 8, 'depth': 4, 'size': 6, 'outside': 3}
+6 5 27 {'split': 750, 'depth': 15, 'size': 29, 'prefix': 1, 'outside': 80, 'total': 641}
+6 5 28 {'split': 132, 'depth': 13, 'size': 43, 'total': 50, 'outside': 40}
+6 5 29 {'split': 57, 'depth': 13, 'size': 30, 'outside': 21, 'prefix': 1, 'total': 6}
+6 6 0 {'split': 4, 'depth': 3, 'size': 3, 'outside': 2}
+6 6 1 {'split': 10, 'depth': 5, 'size': 8, 'outside': 3}
+6 6 2 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 3 {'split': 6, 'depth': 4, 'size': 5, 'outside': 2}
+6 6 4 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 5 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 6 {'split': 4, 'depth': 3, 'size': 3, 'outside': 2}
+6 6 7 {'split': 33, 'depth': 8, 'size': 25, 'outside': 9}
+6 6 8 {'split': 44, 'depth': 8, 'size': 36, 'outside': 9}
+6 6 9 {'split': 60, 'depth': 9, 'size': 50, 'prefix': 2, 'outside': 9}
+6 6 10 {'split': 496, 'depth': 14, 'outside': 32, 'prefix': 3, 'size': 343, 'total': 119}
+6 6 11 {'split': 135, 'depth': 11, 'outside': 25, 'size': 109, 'prefix': 2}
+6 6 12 {'split': 21, 'depth': 7, 'size': 17, 'outside': 5}
+6 6 13 {'split': 233, 'depth': 13, 'outside': 27, 'prefix': 3, 'size': 204}
+6 6 14 {'split': 10, 'depth': 5, 'size': 8, 'outside': 3}
+6 6 15 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 16 {'split': 60, 'depth': 9, 'size': 50, 'prefix': 2, 'outside': 9}
+6 6 17 {'split': 496, 'depth': 14, 'outside': 32, 'prefix': 3, 'size': 343, 'total': 119}
+6 6 18 {'split': 135, 'depth': 11, 'outside': 25, 'size': 109, 'prefix': 2}
+6 6 19 {'split': 61, 'depth': 10, 'outside': 10, 'size': 50, 'prefix': 2}
+6 6 20 {'split': 3200, 'depth': 17, 'outside': 90, 'prefix': 9, 'size': 313, 'total': 2789}
+6 6 21 {'split': 3200, 'depth': 17, 'outside': 90, 'prefix': 9, 'size': 313, 'total': 2789}
+6 6 22 {'split': 312, 'depth': 17, 'outside': 25, 'prefix': 8, 'size': 280}
+6 6 23 {'split': 6, 'depth': 4, 'size': 5, 'outside': 2}
+6 6 24 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 25 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 26 {'split': 21, 'depth': 7, 'size': 17, 'outside': 5}
+6 6 27 {'split': 233, 'depth': 13, 'outside': 27, 'prefix': 3, 'size': 204}
+6 6 28 {'split': 312, 'depth': 17, 'outside': 25, 'prefix': 8, 'size': 280}
+6 6 29 {'split': 898, 'depth': 21, 'outside': 34, 'prefix': 18, 'size': 703, 'total': 144}
+6 6 30 {'split': 16, 'depth': 9, 'outside': 4, 'size': 10, 'prefix': 3}
+6 6 31 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 32 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 33 {'split': 16, 'depth': 9, 'outside': 4, 'size': 10, 'prefix': 3}
+6 6 34 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 35 {'split': 16, 'depth': 9, 'outside': 4, 'size': 10, 'prefix': 3}
+6 6 36 {'split': 11, 'depth': 5, 'size': 8, 'outside': 4}
+6 6 37 {'split': 80, 'depth': 13, 'size': 52, 'outside': 23, 'total': 6}
+6 6 38 {'split': 37, 'depth': 11, 'size': 24, 'outside': 14}
+6 6 39 {'split': 337, 'depth': 14, 'size': 139, 'outside': 53, 'total': 146}
+6 6 40 {'split': 271, 'depth': 14, 'size': 61, 'outside': 45, 'total': 166}
+6 6 41 {'split': 179, 'depth': 14, 'size': 81, 'outside': 40, 'total': 59}
+6 6 42 {'split': 17, 'depth': 7, 'size': 11, 'outside': 7}
+6 6 43 {'split': 590, 'depth': 15, 'size': 77, 'outside': 71, 'total': 443}
+6 6 44 {'split': 1, 'depth': 1, 'size': 2}
+6 6 45 {'split': 52, 'depth': 11, 'size': 37, 'outside': 16}
+6 6 46 {'split': 121, 'depth': 14, 'size': 84, 'outside': 29, 'total': 9}
+6 6 47 {'split': 782, 'depth': 15, 'outside': 85, 'size': 59, 'prefix': 2, 'total': 637}
+6 6 48 {'split': 714, 'depth': 15, 'outside': 87, 'prefix': 4, 'size': 20, 'total': 604}
+6 6 49 {'split': 1196, 'depth': 15, 'outside': 108, 'size': 66, 'prefix': 2, 'total': 1021}
+6 6 50 {'split': 978, 'depth': 15, 'outside': 99, 'size': 67, 'prefix': 2, 'total': 811}
+6 6 51 {'split': 2234, 'depth': 16, 'outside': 146, 'prefix': 6, 'size': 44, 'total': 2039}
+6 6 52 {'split': 1672, 'depth': 16, 'outside': 125, 'size': 44, 'prefix': 2, 'total': 1502}
+6 6 53 {'split': 2289, 'depth': 16, 'outside': 155, 'prefix': 4, 'size': 56, 'total': 2075}
+6 6 54 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+6 6 55 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+6 6 56 {'split': 18, 'depth': 7, 'size': 12, 'outside': 7}
+6 6 57 {'split': 431, 'depth': 15, 'size': 181, 'total': 177, 'outside': 74}
+6 6 58 {'split': 439, 'depth': 14, 'outside': 68, 'size': 37, 'total': 335}
+6 6 59 {'split': 570, 'depth': 15, 'size': 226, 'prefix': 1, 'outside': 76, 'total': 268}
+6 6 60 {'split': 2095, 'depth': 16, 'outside': 147, 'prefix': 6, 'size': 42, 'total': 1901}
+6 6 61 {'split': 2989, 'depth': 17, 'outside': 173, 'prefix': 8, 'size': 43, 'total': 2766}
+6 6 62 {'split': 3040, 'depth': 17, 'outside': 185, 'prefix': 7, 'size': 37, 'total': 2812}
+6 6 63 {'split': 11880, 'depth': 19, 'outside': 279, 'prefix': 13, 'size': 122, 'total': 11467}
+6 6 64 {'split': 2, 'depth': 2, 'size': 3}
+6 6 65 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+6 6 66 {'split': 2, 'depth': 2, 'size': 3}
+6 6 67 {'split': 1265, 'depth': 16, 'outside': 127, 'size': 68, 'prefix': 2, 'total': 1069}
+6 6 68 {'split': 16, 'depth': 9, 'outside': 4, 'size': 10, 'prefix': 3}
+6 6 69 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 70 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 71 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 72 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 73 {'split': 22, 'depth': 9, 'outside': 9, 'size': 11, 'prefix': 3}
+6 6 74 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 75 {'split': 22, 'depth': 9, 'outside': 9, 'size': 11, 'prefix': 3}
+6 6 76 {'split': 1, 'depth': 1, 'size': 2}
+6 6 77 {'split': 48, 'depth': 12, 'size': 26, 'outside': 19, 'total': 4}
+6 6 78 {'split': 29, 'depth': 11, 'size': 17, 'outside': 13}
+6 6 79 {'split': 238, 'depth': 14, 'size': 17, 'outside': 43, 'total': 179}
+6 6 80 {'split': 247, 'depth': 14, 'size': 14, 'total': 189, 'outside': 45}
+6 6 81 {'split': 219, 'depth': 14, 'size': 69, 'outside': 45, 'total': 106}
+6 6 82 {'split': 111, 'depth': 13, 'size': 32, 'total': 53, 'outside': 27}
+6 6 83 {'split': 473, 'depth': 15, 'size': 36, 'outside': 66, 'total': 372}
+6 6 84 {'split': 312, 'depth': 15, 'size': 45, 'outside': 54, 'total': 214}
+6 6 85 {'split': 170, 'depth': 14, 'size': 34, 'outside': 37, 'total': 100}
+6 6 86 {'split': 8, 'depth': 4, 'size': 6, 'outside': 3}
+6 6 87 {'split': 8, 'depth': 4, 'size': 6, 'outside': 3}
+6 6 88 {'split': 184, 'depth': 13, 'size': 24, 'total': 120, 'outside': 41}
+6 6 89 {'split': 471, 'depth': 14, 'size': 90, 'total': 310, 'outside': 72}
+6 6 90 {'split': 317, 'depth': 14, 'total': 248, 'outside': 59, 'size': 11}
+6 6 91 {'split': 347, 'depth': 14, 'size': 22, 'total': 262, 'outside': 64}
+6 6 92 {'split': 1158, 'depth': 16, 'size': 38, 'prefix': 2, 'total': 1006, 'outside': 113}
+6 6 93 {'split': 1141, 'depth': 16, 'outside': 122, 'size': 35, 'prefix': 2, 'total': 983}
+6 6 94 {'split': 451, 'depth': 15, 'size': 14, 'total': 367, 'outside': 71}
+6 6 95 {'split': 1572, 'depth': 16, 'outside': 146, 'prefix': 5, 'size': 30, 'total': 1392}
+6 6 96 {'split': 9, 'depth': 4, 'size': 7, 'outside': 3}
+6 6 97 {'split': 21, 'depth': 7, 'size': 10, 'total': 4, 'outside': 8}
+6 6 98 {'split': 14, 'depth': 6, 'size': 11, 'outside': 4}
+6 6 99 {'split': 5, 'depth': 4, 'size': 4, 'outside': 2}
+6 6 100 {'split': 327, 'depth': 14, 'total': 249, 'size': 13, 'outside': 66}
+6 6 101 {'split': 757, 'depth': 15, 'outside': 106, 'prefix': 5, 'size': 28, 'total': 619}
+6 6 102 {'split': 1166, 'depth': 16, 'outside': 133, 'prefix': 5, 'size': 30, 'total': 999}
+6 6 103 {'split': 18, 'depth': 6, 'size': 14, 'outside': 5}
+6 6 104 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 105 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 106 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 107 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 108 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 109 {'split': 22, 'depth': 9, 'outside': 9, 'size': 11, 'prefix': 3}
+6 6 110 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 111 {'split': 22, 'depth': 9, 'outside': 9, 'size': 10, 'prefix': 3, 'total': 1}
+6 6 112 {'split': 22, 'depth': 9, 'outside': 9, 'size': 10, 'prefix': 3, 'total': 1}
+6 6 113 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+6 6 114 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+6 6 115 {'split': 89, 'depth': 12, 'size': 35, 'total': 30, 'outside': 25}
+6 6 116 {'split': 19, 'depth': 7, 'size': 10, 'outside': 10}
+6 6 117 {'split': 117, 'depth': 12, 'size': 29, 'total': 60, 'outside': 29}
+6 6 118 {'split': 58, 'depth': 12, 'size': 20, 'outside': 22, 'total': 17}
+6 6 119 {'split': 56, 'depth': 14, 'outside': 22, 'size': 28, 'prefix': 3, 'total': 4}
+6 6 120 {'split': 240, 'depth': 14, 'size': 43, 'outside': 47, 'total': 151}
+6 6 121 {'split': 138, 'depth': 13, 'size': 20, 'outside': 34, 'total': 85}
+6 6 122 {'split': 110, 'depth': 13, 'size': 10, 'total': 74, 'outside': 27}
+6 6 123 {'split': 9, 'depth': 4, 'size': 7, 'outside': 3}
+6 6 124 {'split': 21, 'depth': 7, 'size': 10, 'total': 4, 'outside': 8}
+6 6 125 {'split': 14, 'depth': 6, 'size': 11, 'outside': 4}
+6 6 126 {'split': 6, 'depth': 4, 'size': 5, 'outside': 2}
+6 6 127 {'split': 406, 'depth': 15, 'size': 67, 'total': 259, 'outside': 81}
+6 6 128 {'split': 149, 'depth': 13, 'size': 8, 'total': 106, 'outside': 36}
+6 6 129 {'split': 234, 'depth': 13, 'total': 176, 'size': 9, 'outside': 50}
+6 6 130 {'split': 508, 'depth': 15, 'total': 396, 'size': 32, 'outside': 81}
+6 6 131 {'split': 29, 'depth': 8, 'size': 8, 'total': 9, 'outside': 13}
+6 6 132 {'split': 29, 'depth': 8, 'size': 8, 'total': 9, 'outside': 13}
+6 6 133 {'split': 19, 'depth': 8, 'size': 12, 'outside': 8}
+6 6 134 {'split': 16, 'depth': 9, 'outside': 4, 'size': 10, 'prefix': 3}
+6 6 135 {'split': 16, 'depth': 9, 'outside': 4, 'size': 10, 'prefix': 3}
+6 6 136 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 137 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 138 {'split': 18, 'depth': 9, 'outside': 6, 'size': 10, 'prefix': 3}
+6 6 139 {'split': 21, 'depth': 9, 'outside': 7, 'size': 12, 'prefix': 3}
+6 6 140 {'split': 22, 'depth': 9, 'outside': 9, 'size': 11, 'prefix': 3}
+6 6 141 {'split': 2, 'depth': 2, 'size': 3}
+6 6 142 {'split': 2, 'depth': 2, 'size': 3}
+6 6 143 {'split': 3, 'depth': 2, 'size': 3, 'outside': 1}
+6 6 144 {'split': 5, 'depth': 4, 'size': 4, 'outside': 2}
+6 6 145 {'split': 72, 'depth': 12, 'size': 12, 'total': 37, 'outside': 24}
+6 6 146 {'split': 18, 'depth': 6, 'size': 14, 'outside': 5}
+6 6 147 {'split': 19, 'depth': 8, 'size': 12, 'outside': 8}
+6 6 148 {'split': 17, 'depth': 8, 'size': 10, 'outside': 8}

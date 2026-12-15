@@ -1,0 +1,7 @@
+phi0 [0.010832977936952926,0.01083297793696203]
+branch 0 rate 0 {'split': 556, 'depth': 18, 'corner': 1, 'slope': 424, 'pure': 71, 'outside': 61}
+branch 0 rate 1 {'split': 1332, 'depth': 16, 'slope': 925, 'pure': 219, 'outside': 189}
+branch 1 rate 0 {'split': 218, 'depth': 12, 'outside': 40, 'pure': 61, 'slope': 118}
+branch 1 rate 1 {'split': 489, 'depth': 15, 'outside': 90, 'pure': 130, 'slope': 270}
+branch 2 rate 0 {'split': 142, 'depth': 18, 'corner': 2, 'slope': 141}
+branch 2 rate 1 {'split': 221, 'depth': 14, 'slope': 221, 'corner': 1}

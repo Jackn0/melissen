@@ -1,0 +1,12 @@
+Chromium 141.0.7390.0
+index 1280 { width: 1280, formulas: 0, text: 1258 }
+REPORT 1280 { width: 1280, formulas: 117, text: 7711 }
+REVIEW 1280 { width: 1280, formulas: 5, text: 3998 }
+README 1280 { width: 1280, formulas: 11, text: 4682 }
+layout 1280 { width: 1280, formulas: 0, text: 770 }
+index 390 { width: 390, formulas: 0, text: 1258 }
+REPORT 390 { width: 390, formulas: 117, text: 7704 }
+REVIEW 390 { width: 390, formulas: 5, text: 3991 }
+README 390 { width: 390, formulas: 11, text: 4675 }
+layout 390 { width: 390, formulas: 0, text: 770 }
+PASS desktop and mobile, no outside requests, SVG/CSV export, all presets and prefixes

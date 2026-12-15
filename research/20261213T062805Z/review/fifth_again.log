@@ -1,0 +1,9 @@
+angular exclusion at .24 34920078172339/3344113870008
+s 135 /1000 q^ 6 = 26808753332089/136821750708889
+s 160 /1000 q^ 5 = 4084101/20511149
+s 200 /1000 q^ 4 = 16/81
+root floor 4 covered leaves 314
+root floor 5 covered leaves 236
+root floor 6 covered leaves 39
+root floor 7 covered leaves 37
+PASS 626 rectangles minimum integer margin 5

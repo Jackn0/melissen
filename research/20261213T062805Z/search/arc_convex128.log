@@ -1,0 +1,8 @@
+OK K=128 m=3 graphs=1 leaves=369 pruned=1 depth=16 largest_count=83
+OK K=128 m=4 graphs=3 leaves=827 pruned=15 depth=15 largest_count=90
+OK K=128 m=5 graphs=12 leaves=2612 pruned=66 depth=15 largest_count=89
+OK K=128 m=6 graphs=52 leaves=9346 pruned=333 depth=16 largest_count=91
+OK K=128 m=7 graphs=241 leaves=36184 pruned=1776 depth=16 largest_count=93
+OK K=128 m=8 graphs=1173 leaves=145453 pruned=10296 depth=16 largest_count=95
+OK K=128 m=9 graphs=5929 leaves=587167 pruned=59160 depth=16 largest_count=97
+OK K=128 m=10 graphs=30880 leaves=2384175 pruned=316240 depth=16 largest_count=99

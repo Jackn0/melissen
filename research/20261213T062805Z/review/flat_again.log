@@ -1,0 +1,5 @@
+PASS scalar bounds
+PASS wall 0 {'split': 94, 'outside': 9, 'equality': 17, 'center': 69} depth 11
+PASS wall 1 {'split': 48, 'center': 19, 'equality': 16, 'outside': 14} depth 11
+PASS wall 2 {'split': 76, 'center': 76, 'corner': 1} depth 9
+PASS three disks {'split': 153, 'center-2': 65, 'outside': 14, 'center-1': 22, 'center-0': 53} depth 12

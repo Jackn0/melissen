@@ -1,0 +1,12 @@
+no wall [2143841853..2143841947] < [2952790016..2952790016] / 68719476736
+small wall [2889725116..2889725181] < [2952790016..2952790016] / 68719476736
+corners + 11 [3993217974..3993218034] < [4011330085..4011330154] / 68719476736
+corners + 11 [3504878989..3504879074] < [3869227149..3869227210] / 68719476736
+OK 1/12 wall 1 endpoint 1 splits 27 outside 0 direct 0 slope 28 depth 6
+OK 1/12 wall 1 endpoint 0 splits 701 outside 58 direct 0 slope 644 depth 12
+OK 1/12 wall 0 endpoint 1 splits 775 outside 86 direct 0 slope 690 depth 12
+OK 1/12 wall 0 endpoint 0 splits 11757 outside 1435 direct 0 slope 10323 depth 18
+OK 1/16 wall 1 endpoint 1 splits 37 outside 0 direct 0 slope 38 depth 6
+OK 1/16 wall 1 endpoint 0 splits 942 outside 68 direct 0 slope 875 depth 12
+OK 1/16 wall 0 endpoint 1 splits 1352 outside 124 direct 0 slope 1229 depth 14
+OK 1/16 wall 0 endpoint 0 splits 22042 outside 2191 direct 0 slope 19852 depth 20

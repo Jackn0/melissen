@@ -1,0 +1,3 @@
+start 8 5 10 1173 0 1173
+progress 1000 375.9 {'split': 2094052, 'depth': 19, 'y': 21096, 'size': 142416, 'outside': 91342, 'graphs': 1000, 'area': 1839861, 'width': 337}
+done 8 5 10 0 1173 411.91 {'split': 2312987, 'depth': 19, 'y': 25381, 'size': 156656, 'outside': 105882, 'graphs': 1173, 'area': 2025848, 'width': 393}

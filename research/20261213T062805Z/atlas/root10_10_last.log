@@ -1,0 +1,9 @@
+start 10 5 10 30880 23000 30880
+progress 24000 33.0 {'split': 223907, 'depth': 17, 'y': 13640, 'outside': 34612, 'size': 45927, 'area': 130704, 'graphs': 1000, 'width': 24}
+progress 25000 135.52 {'split': 909915, 'depth': 18, 'y': 29871, 'outside': 105965, 'size': 114425, 'area': 661418, 'graphs': 2000, 'width': 236}
+progress 26000 202.22 {'split': 1362068, 'depth': 18, 'y': 41836, 'outside': 147002, 'size': 143102, 'area': 1032688, 'graphs': 3000, 'width': 440}
+progress 27000 207.72 {'split': 1403303, 'depth': 18, 'y': 51152, 'outside': 161355, 'size': 153711, 'area': 1040645, 'graphs': 4000, 'width': 440}
+progress 28000 224.73 {'split': 1519616, 'depth': 18, 'y': 63409, 'outside': 185670, 'size': 179585, 'area': 1095512, 'graphs': 5000, 'width': 440}
+progress 29000 270.86 {'split': 1841063, 'depth': 18, 'y': 77770, 'outside': 233159, 'size': 225310, 'area': 1310323, 'graphs': 6000, 'width': 501}
+progress 30000 278.71 {'split': 1899624, 'depth': 18, 'y': 87543, 'outside': 246793, 'size': 236065, 'area': 1335703, 'graphs': 7000, 'width': 520}
+done 10 5 10 23000 30880 289.53 {'split': 1980400, 'depth': 18, 'y': 98098, 'outside': 265692, 'size': 253510, 'area': 1370456, 'graphs': 7880, 'width': 524}

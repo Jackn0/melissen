@@ -1,0 +1,19 @@
+IndexedPacking.greedy_iff_prefix {A B C : IndexedPacking.Point} {n : ℕ} (h : AffineIndependent ℝ ![A, B, C]) (b : n ≤ 6)
+  (c : Fin n → IndexedPacking.Point) (r : Fin n → ℝ) :
+  IndexedPacking.Rule A B C c r ↔
+    IndexedPacking.Feasible A B C c r ∧
+      ∀ (k : ℕ),
+        1 ≤ k →
+          k ≤ n →
+            IndexedPacking.prefixArea r k =
+              Real.pi * MelissenBridge.radius A B C h ^ 2 *
+                MelissenBridge.PlaneProblem.formula (MelissenBridge.shape A B C) k
+def IndexedPacking.prefixArea : {n : ℕ} → (Fin n → ℝ) → ℕ → ℝ :=
+fun {n} r k => (List.take k (List.ofFn fun i => Real.pi * r i ^ 2)).sum
+'IndexedPacking.greedy_iff_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.certify_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.past_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.past_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.past_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.past_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexedPacking.past_cons' depends on axioms: [propext, Classical.choice, Quot.sound]

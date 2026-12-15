@@ -1,0 +1,7 @@
+Lean (version 4.8.0, aarch64-apple-darwin, commit df668f00e6c0, Release)
+lean Structure.lean
+'blocked_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exceptions' does not depend on any axioms
+'block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'linear_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0

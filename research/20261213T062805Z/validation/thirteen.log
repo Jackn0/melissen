@@ -1,0 +1,13 @@
+PASS W 12 {'radius': 1182912, 'core': 897380, 'split': 329297, 'area': 43765}
+rooted 2931682810 primitive 4970296
+PASS T 5 start 0 graphs 12 of 12 leaves 388506 depth 22
+PASS T 6 start 0 graphs 52 of 52 leaves 985785 depth 21
+PASS T 7 start 0 graphs 241 of 241 leaves 2697596 depth 20
+PASS T 8 start 0 graphs 1173 of 1173 leaves 7585136 depth 20
+PASS T 9 start 0 graphs 5929 of 5929 leaves 22180517 depth 20
+PASS T 10 start 0 graphs 30880 of 30880 leaves 64193153 depth 20
+PASS T 11 start 0 graphs 164796 of 164796 leaves 181509192 depth 19
+PASS T 12 start 0 graphs 897380 of 897380 leaves 477938515 depth 19
+PASS T 13 start 0 graphs 2500000 of 2500000 leaves 418480998 depth 19
+PASS T 13 start 2500000 graphs 2470296 of 2470296 leaves 678243916 depth 19
+PASS all logs for 13 T graphs 6070759 leaf boxes 1854203314

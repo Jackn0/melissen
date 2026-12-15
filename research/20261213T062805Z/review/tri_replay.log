@@ -1,0 +1,14 @@
+compiling strip_aux d9fd9d135612c594ff9b358c5e4f8eff373874e5f0276e5d492b9cf39bb557dd
+lo=10 hi=36 cnt=0.919869 par=35.9335 tail=19.8326 faces=840 p=1 l=1 r=1 maxd=4 boxes=67 atoms=43294640
+exact replay aux1.log 5f29d8ce4554a5ff582e7584f49db0cf5c4deebf958da259bbc6ba98adaeb1d9
+finite events=283 lower=0.000483121
+exact replay aux2.log 6260579ea9128ab64f9662ebe31b00838d9dd05c10a9715eeb5bedc12dc23a54
+compiling tri_finite 69451070efe8148fb79bddd67852e0338e4fb7f636b14840649e4cc4bb086f7f
+PASSED T octahedron: h in [1/80,3/5], t in [1/192,1/4]
+exact replay tc_finite.log ab3a49c9235ea24af684c568b7e3b361c72c75ff1fd5ab8934ba8a7ec58a98cc
+compiling tri_compact 4eccca126cc1669f6fe77eb20ba6b00ed4de67b801ace9cbae4132c31f66262a
+PASSED category=0 [6,42): 242 covered 0 outside 98 parents 57600 boxes 682325 sweeps 33979847160 atoms
+exact replay tc_narrow.log 43b03a07e71318c60c5869ff922eff6dd62fbd2ca58beeaeda02a969536f2c3f
+PASSED category=1 [21,149): 1724 covered 346 outside 22 parents 62693 boxes 860095 sweeps 44972709096 atoms
+exact replay tc_broad.log 95c751a7656027fc5066f197d77af6c766fa7088b101beb960541d090a941554
+PASS

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 794" width="1080" height="794">
+<title>Greedy circle packing, numerical candidate</title>
+<rect width="1080" height="794" fill="#f5f5f1"/>
+<g font-family="system-ui,sans-serif" fill="#163d45">
+<text x="52" y="52" font-size="28" font-weight="600">Greedy packing  /  6 disks</text>
+<text x="52" y="85" font-size="19">Total area 4.86998845513    ·    Coverage 81.166474%</text>
+<text x="1028" y="52" text-anchor="end" font-size="17">Numerical candidate</text>
+<polygon points="55,667.8 1025,667.8 675.8,202.2" fill="white" stroke="#163d45" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="637" cy="473.8" r="194" fill="#147e80" stroke="#164349" stroke-width="0.95"><title>#1 r=1</title></circle>
+<text x="637" y="478.8" text-anchor="middle" font-size="15" fill="white">1</text>
+<circle cx="357.3454226" cy="567.0181925" r="100.7818075" fill="#96d4cc" stroke="#164349" stroke-width="0.95"><title>#2 r=0.5194938532959157040002458790149514369512</title></circle>
+<text x="357.3454226" y="572.0181925" text-anchor="middle" font-size="15" fill="#163d45">2</text>
+<circle cx="876.7971876" cy="593.6985938" r="74.10140618" fill="#96d4cc" stroke="#164349" stroke-width="0.95"><title>#3 r=0.3819660112501051517954131656343618822797</title></circle>
+<text x="876.7971876" y="598.6985938" text-anchor="middle" font-size="15" fill="#163d45">3</text>
+<circle cx="212.0665886" cy="615.4444705" r="52.35552954" fill="#96d4cc" stroke="#164349" stroke-width="0.95"><title>#4 r=0.2698738636122383875561565931476590681030</title></circle>
+<text x="212.0665886" y="620.4444705" text-anchor="middle" font-size="15" fill="#163d45">4</text>
+<circle cx="411.0072536" cy="443.3398946" r="34.03626785" fill="#96d4cc" stroke="#164349" stroke-width="0.95"><title>#5 r=0.1754446796632413360022129111345629325609</title></circle>
+<text x="411.0072536" y="448.3398946" text-anchor="middle" font-size="15" fill="#163d45">5</text>
+<circle cx="474.4818661" cy="633.7637321" r="34.03626785" fill="#96d4cc" stroke="#164349" stroke-width="0.95"><title>#6 r=0.1754446796632413360022129111345629325609</title></circle>
+<text x="474.4818661" y="638.7637321" text-anchor="middle" font-size="15" fill="#163d45">6</text>
+</g></svg>

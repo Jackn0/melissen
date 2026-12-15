@@ -1,0 +1,7 @@
+verifying octa_finite d4ce2a55c5e610b14d24bf7e42e495b6657fdf678efa287377ec30165fa90ba6
+PASSED every compact octahedral shape for t*d >= 1/48.
+exact replay finite_check.log 3b1ff4f0dd563754550315177e5054aa281c87b783f5081f70577064f0491c28
+verifying octa_project dcb8bccde77f2a20715c7733e7b580298e59a6074c0ae46a924e4eb37a4310ac
+PASSED 0 512: 512 leaves, 25508 projection boxes, 332567 sweeps, 6919408728 atom evaluations
+exact replay project_checked.log 8040f06c8b44ff7d5637b5d05fee3ec0ddbd13812515025770297d0d039c0aa1
+PASS

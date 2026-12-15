@@ -1,0 +1,18 @@
+all rooted maps [1, 1, 3, 13, 68, 399, 2530, 16965, 118668, 857956, 6369883] primitive [0, 1, 0, 1, 3, 12, 52, 241, 1173, 5929, 30880]
+PASS 3 1 maps, all 3 pairs of strip witnesses core_sha256 d2214e7efa7de3b07746e216763eca152b52055cebf71bf8ce5a44255fdea0fc axis_sha256 64c1d24439d7d4ed9251915cc24d69de692deb31d4632234e293c16b66f10a3d
+PASS 4 3 maps, all 9 pairs of strip witnesses core_sha256 26a9b9c1ce3e14452f76a8fc1006561cf6c51343d91de6f015463215b3309c5f axis_sha256 ce5849682896e4a28188e8e651ef4aaf3dcf349f28de7fd6d7c0285268423b22
+PASS 5 12 maps, all 36 pairs of strip witnesses core_sha256 4c53501d9b8c265085afc5e7bbc86dcf16f77613f3a8220d457d43343c9f7591 axis_sha256 6fb770c03e67d523998cb96597eb7f71e747e5166f8f01cedf8d0b7685c38ade
+PASS 6 52 maps, all 156 pairs of strip witnesses core_sha256 97fbddf4ec793a8ee8692249e15d9d985163d45a6b5f2958a4b4f2e2bebf939b axis_sha256 4bbda214c33997f86fbb39c0b572a90220b547951cfb07fd37f49053a4232491
+PASS 7 241 maps, all 723 pairs of strip witnesses core_sha256 ec9479bbb2475c5369ac4148463c14a5b51baec322e77b90eeb30dee907fb255 axis_sha256 3f905bed9f01f22f48e86707d80061140352bd1fc89cc8d29dcb434fe45ae238
+PASS 8 1173 maps, all 3519 pairs of strip witnesses core_sha256 05b94f4fbf8f0cbe90c1c35940607d56c3504c49270df2629b682850860cb79a axis_sha256 73f95be37ebc1de989143358514f38412bacf2ca746d74fb9ac493dbbd150929
+PASS 9 5929 maps, all 17787 pairs of strip witnesses core_sha256 07230a85fd22fab3db1b816727c43e88b7832af9f6ab4ccab38803025949b574 axis_sha256 15e041e29970498e20c4294842ab9bb599a7266d6babe57d2e16e76cc35774c8
+PASS 10 30880 maps, all 92640 pairs of strip witnesses core_sha256 4e1d18f38e558ec52c482971ac9008729952b3c8fec7bdb9abd4e75c49fe7cd1 axis_sha256 4ee62aeb454b03c99aa911c7071778d9147335100959d3f687b014f0148245b0
+PASS root5_10.log coverage 0 12 leaf count 224443
+PASS root6_10.log coverage 0 52 leaf count 461312
+PASS root7_10.log coverage 0 241 leaf count 1018827
+PASS root8_10.log coverage 0 1173 leaf count 2314160
+PASS root9_10.log coverage 0 5929 leaf count 4820019
+PASS root10_10.log coverage 0 23000 leaf count 6754254
+PASS root10_10_last.log coverage 23000 30880 leaf count 1988280
+PASS root10_10.log coverage 0 30880 leaf count 8742534
+PASS L and W inventories through m=10, n=12

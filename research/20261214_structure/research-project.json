@@ -1,0 +1,40 @@
+{
+  "title": "不可分块大小与条带中近满宽圆的贡献",
+  "domain": "mathematics",
+  "question": "任意三角形能否取全局最优布局，令超过某个固定大小的不可分块共含 O(log N) 盘？",
+  "sources": [
+    {
+      "kind": "paper",
+      "url": "https://armj.math.stonybrook.edu/html-articles/Files-2015-2024/16-47/",
+      "claim": "Melissen 面积问题的表述，Conjecture 1",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "kind": "repo",
+      "url": "../20261214_poly/REPORT.md",
+      "claim": "带预算的多项式充分条件",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "kind": "repo",
+      "url": "../20261213T062805Z/search/L128.md",
+      "claim": "局部三切域 1/128 比较，项目未外审稿",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "knownBoundary": "先前的三角形 1/8 贪心结论和局部 L 的 1/128 阈值结论是不同命题。",
+  "proposedContribution": "从带严格损失项的平行条带密度估计，推出极瘦三角形最优布局中的块大小界。",
+  "scores": {
+    "significance": 5,
+    "tractability": 3,
+    "formalizability": 3,
+    "noveltyEvidence": 2
+  },
+  "status": "delivered",
+  "blocker": "g_N/R 可以趋于零，最小半径常数及条带严格余量不能照搬。",
+  "generalGoal": "unresolved",
+  "result": "g_N ≥ R/128 时的统一块界及顶角递推。另有一般情形的必要条件。",
+  "confidence": "区间复算与算术检查已通过。完整证明尚未外审。",
+  "report": "REPORT.md",
+  "verification": "REVIEW.md"
+}

@@ -1,0 +1,35 @@
+source 56004a3a655c1ac19c306ccf6ede8d02fff3deba6e04ed3cc4578cd5c8f0c445
+input 4 5d28a5c3586054cb450cd8e3853fbc8c1fcd2894f30d513bc5dca41277562a18
+LARGE 4 0 ok=7973 attempts=10620 events=2250968 depth=5 margin-unit=208
+SMALL 4 0 low=10 high=36 n=1 lam=663610769 ok=158 attempts=168 boxes=8461 sweeps=99798 atoms=1896345656 depth=1 depth2=4
+LARGE 4 1 ok=8060 attempts=10736 events=2196209 depth=5 margin-unit=242
+SMALL 4 1 low=10 high=36 n=1 lam=253477132 ok=380 attempts=464 boxes=22873 sweeps=270604 atoms=4408278152 depth=2 depth2=4
+LARGE 4 2 ok=7319 attempts=9748 events=2064103 depth=5 margin-unit=237
+SMALL 4 2 low=10 high=36 n=1 lam=663610769 ok=158 attempts=168 boxes=8472 sweeps=99966 atoms=1902357200 depth=1 depth2=4
+checked all 3 maps, m= 4
+input 5 3453672321abc7b86ebd0a2f0097136db4af552bea626ec5a0e42f13355ba46e
+LARGE 5 0 ok=3950 attempts=5256 events=1114546 depth=5 margin-unit=337
+SMALL 5 0 low=10 high=36 n=1 lam=559829227 ok=146 attempts=152 boxes=5939 sweeps=71169 atoms=1289575808 depth=1 depth2=4
+LARGE 5 1 ok=4646 attempts=6184 events=1348584 depth=5 margin-unit=203
+SMALL 5 1 low=10 high=36 n=1 lam=786036138 ok=149 attempts=156 boxes=6377 sweeps=76336 atoms=1411138984 depth=1 depth2=4
+LARGE 5 2 ok=3740 attempts=4976 events=1038532 depth=5 margin-unit=1073
+SMALL 5 2 low=10 high=36 n=1 lam=337796584 ok=191 attempts=212 boxes=8715 sweeps=104272 atoms=1733854848 depth=1 depth2=4
+LARGE 5 3 ok=3254 attempts=4328 events=927924 depth=5 margin-unit=6784
+SMALL 5 3 low=10 high=36 n=1 lam=559829072 ok=146 attempts=152 boxes=5137 sweeps=62440 atoms=1093130968 depth=1 depth2=4
+LARGE 5 4 ok=3266 attempts=4344 events=908940 depth=4 margin-unit=2170
+SMALL 5 4 low=10 high=36 n=1 lam=337796561 ok=149 attempts=156 boxes=5495 sweeps=66615 atoms=1128687552 depth=1 depth2=4
+LARGE 5 5 ok=4169 attempts=5548 events=1135713 depth=5 margin-unit=196
+SMALL 5 5 low=10 high=36 n=1 lam=166109610 ok=293 attempts=348 boxes=17651 sweeps=206501 atoms=3182163008 depth=2 depth2=4
+LARGE 5 6 ok=3800 attempts=5056 events=1069304 depth=5 margin-unit=155
+SMALL 5 6 low=10 high=36 n=1 lam=559829227 ok=146 attempts=152 boxes=5861 sweeps=70261 atoms=1276509112 depth=1 depth2=4
+LARGE 5 7 ok=2426 attempts=3224 events=705779 depth=4 margin-unit=3669
+SMALL 5 7 low=10 high=36 n=1 lam=985685360 ok=128 attempts=128 boxes=3946 sweeps=48932 atoms=918207320 depth=0 depth2=4
+LARGE 5 8 ok=2390 attempts=3176 events=699783 depth=4 margin-unit=2290
+SMALL 5 8 low=10 high=36 n=1 lam=985685360 ok=128 attempts=128 boxes=3936 sweeps=48818 atoms=921346352 depth=0 depth2=4
+LARGE 5 9 ok=3011 attempts=4004 events=862230 depth=4 margin-unit=9863
+SMALL 5 9 low=10 high=36 n=1 lam=559829072 ok=146 attempts=152 boxes=5133 sweeps=62464 atoms=1094534168 depth=1 depth2=4
+LARGE 5 10 ok=2978 attempts=3960 events=828354 depth=4 margin-unit=529
+SMALL 5 10 low=10 high=36 n=1 lam=337796561 ok=149 attempts=156 boxes=5565 sweeps=67573 atoms=1146736624 depth=1 depth2=4
+LARGE 5 11 ok=3977 attempts=5292 events=1142272 depth=5 margin-unit=167
+SMALL 5 11 low=10 high=36 n=1 lam=786036138 ok=149 attempts=156 boxes=6315 sweeps=75371 atoms=1406289752 depth=1 depth2=4
+checked all 12 maps, m= 5

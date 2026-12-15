@@ -1,0 +1,6 @@
+Lean (version 4.8.0, aarch64-apple-darwin, commit df668f00e6c0, Release)
+lean Growth.lean
+'exit_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exit_size' does not depend on any axioms
+'cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit code 0

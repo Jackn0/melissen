@@ -1,0 +1,50 @@
+test_345_and_all_gap_kinds (test_greedy.PackingTest) ... ok
+test_cached_bend_powers (test_greedy.PackingTest) ... ok
+test_chain_criterion (test_greedy.PackingTest) ... ok
+test_cli_input_and_replay (test_greedy.PackingTest) ... ok
+test_coverage_bounds (test_greedy.PackingTest) ... ok
+test_dependent_radicals (test_greedy.PackingTest) ... ok
+test_eighth_criterion (test_greedy.PackingTest) ... ok
+test_equilateral (test_greedy.PackingTest) ... ok
+test_exact_proof_scope (test_greedy.PackingTest) ... ok
+test_extreme_inputs (test_greedy.PackingTest) ... ok
+test_fifth_criterion (test_greedy.PackingTest) ... ok
+test_large_n (test_greedy.PackingTest) ... ok
+test_near_tie_requires_exact_decision (test_greedy.PackingTest) ... ok
+test_one_two_three (test_greedy.PackingTest) ... ok
+test_pi (test_greedy.PackingTest) ... ok
+test_prefix_certificate_edge (test_greedy.PackingTest) ... ok
+test_prefix_exact_equality (test_greedy.PackingTest) ... ok
+test_profile_power_floor (test_greedy.PackingTest) ... ok
+test_quarter_criterion (test_greedy.PackingTest) ... ok
+test_random_vertices (test_greedy.PackingTest) ... ok
+test_reject_bad_shapes_and_counts (test_greedy.PackingTest) ... ok
+test_reject_forgery (test_greedy.PackingTest) ... ok
+test_rigid_motions_and_permutations (test_greedy.PackingTest) ... ok
+test_sixth_criterion (test_greedy.PackingTest) ... ok
+test_symbolic_coordinate_verifier (test_greedy.PackingTest) ... ok
+test_wall_radical_bounds (test_greedy.PackingTest) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 3.575s
+
+OK
+PASS demo-345 n 6 pairs 15 walls 18 ideal covered True
+PASS demo-12 n 12 pairs 66 walls 36 ideal covered True
+PASS demo-13 n 13 pairs 78 walls 39 ideal covered True
+PASS demo-100 n 100 pairs 4950 walls 300 ideal covered False
+PASS demo-prefix n 348 pairs 60378 walls 1044 ideal covered True
+PASS W 12 {'radius': 1182912, 'core': 897380, 'split': 329297, 'area': 43765}
+rooted 2931682810 primitive 4970296
+PASS T 5 start 0 graphs 12 of 12 leaves 388506 depth 22
+PASS T 6 start 0 graphs 52 of 52 leaves 985785 depth 21
+PASS T 7 start 0 graphs 241 of 241 leaves 2697596 depth 20
+PASS T 8 start 0 graphs 1173 of 1173 leaves 7585136 depth 20
+PASS T 9 start 0 graphs 5929 of 5929 leaves 22180517 depth 20
+PASS T 10 start 0 graphs 30880 of 30880 leaves 64193153 depth 20
+PASS T 11 start 0 graphs 164796 of 164796 leaves 181509192 depth 19
+PASS T 12 start 0 graphs 897380 of 897380 leaves 477938515 depth 19
+PASS T 13 start 0 graphs 2500000 of 2500000 leaves 418480998 depth 19
+PASS T 13 start 2500000 graphs 2470296 of 2470296 leaves 678243916 depth 19
+PASS all logs for 13 T graphs 6070759 leaf boxes 1854203314
+PASS checks requested. This does not repeat the complete enumeration or prove the conjecture.

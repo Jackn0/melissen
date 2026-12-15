@@ -1,0 +1,12 @@
+test 33497574 < 46137344 / 2^30
+test 45151984 < 46137344 / 2^30
+test 62394064 < 62676953 / 2^30
+test 54763768 < 60456612 / 2^30
+pass t=1/12 wall=1 unit=1 leaves=40 skips=0 depth=9 floor=1782
+pass t=1/12 wall=1 unit=0 leaves=984 skips=64 depth=18 floor=520
+pass t=1/12 wall=0 unit=1 leaves=768 skips=84 depth=14 floor=278
+pass t=1/12 wall=0 unit=0 leaves=7615 skips=993 depth=22 floor=259
+pass t=1/16 wall=1 unit=1 leaves=48 skips=0 depth=10 floor=17938
+pass t=1/16 wall=1 unit=0 leaves=1390 skips=84 depth=20 floor=1182
+pass t=1/16 wall=0 unit=1 leaves=1356 skips=115 depth=15 floor=361
+pass t=1/16 wall=0 unit=0 leaves=15065 skips=1550 depth=25 floor=62

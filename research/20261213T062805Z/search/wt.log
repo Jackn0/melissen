@@ -1,0 +1,9 @@
+positive denominator -10*(u - 1)*(u + 1)*(u**2 - 2*u - 1)**2
+nonnegative Bernstein 7 first positive 1
+positive denominator -(u - 1)*(u + 1)*(u**2 - 2*u - 1)**2
+nonnegative Bernstein 7 first positive 2
+positive denominator 5*(u - 1)**4*(u + 1)**8
+nonnegative Bernstein 13 first positive 2
+positive denominator 135*(u - 1)**4*(u + 1)**4
+nonnegative Bernstein 10 first positive 1
+PASSED W thin endpoint inequalities

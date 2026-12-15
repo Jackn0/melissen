@@ -1,0 +1,5 @@
+N 1 H(35 h_N) 85 sorted L table 171 W table before merging 173 L shapes/addresses 97 97 W shapes/addresses 9 9 PASS
+N 5 H(35 h_N) 562 sorted L table 2159 W table before merging 17881 L shapes/addresses 97 492 W shapes/addresses 9 46 PASS
+N 20 H(35 h_N) 2398 sorted L table 14096 W table before merging 125226 L shapes/addresses 97 1952 W shapes/addresses 9 183 PASS
+N 100 H(35 h_N) 10551 sorted L table 99462 W table before merging 902768 L shapes/addresses 97 9728 W shapes/addresses 9 915 PASS
+N 500 H(35 h_N) 52032 sorted L table 657978 W table before merging 6084862 L shapes/addresses 97 48546 W shapes/addresses 9 4506 PASS

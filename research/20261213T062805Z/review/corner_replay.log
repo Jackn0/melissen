@@ -1,0 +1,5 @@
+strips 64 PASS dual=0 strip=63 calls=795760 cut=6365,1064,0,44424 ok=346059 depth=21 seconds=14.61
+strips 64 PASS dual=1 strip=63 calls=967338 cut=1040,76342,158175,112732 ok=135412 depth=39 seconds=13.68
+strips 80 PASS dual=0 strip=79 calls=782624 cut=7356,1108,0,40754 ok=342134 depth=20 seconds=14.49
+strips 80 PASS dual=1 strip=79 calls=972612 cut=1280,78227,158603,113363 ok=134873 depth=38 seconds=13.60
+PASS

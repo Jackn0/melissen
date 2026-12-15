@@ -1,0 +1,41 @@
+inductive MelissenBridge.PlaneProblem.Greedy : Malfatti.Statement.Plane →
+  Malfatti.Statement.Plane → Malfatti.Statement.Plane → List MelissenBridge.PlaneProblem.Circle → Prop
+number of parameters: 3
+constructors:
+MelissenBridge.PlaneProblem.Greedy.empty : ∀ {A B C : Malfatti.Statement.Plane}, Greedy A B C []
+MelissenBridge.PlaneProblem.Greedy.step : ∀ {A B C : Malfatti.Statement.Plane}
+  {l : List MelissenBridge.PlaneProblem.Circle} {D : MelissenBridge.PlaneProblem.Circle},
+  Greedy A B C l → Biggest A B C l D → Greedy A B C (D :: l)
+def MelissenBridge.PlaneProblem.Biggest : Malfatti.Statement.Plane →
+  Malfatti.Statement.Plane →
+    Malfatti.Statement.Plane → List MelissenBridge.PlaneProblem.Circle → MelissenBridge.PlaneProblem.Circle → Prop :=
+fun A B C l D => Allowed A B C l D ∧ ∀ (E : MelissenBridge.PlaneProblem.Circle), Allowed A B C l E → E.r ≤ D.r
+def MelissenBridge.PlaneProblem.Allowed : Malfatti.Statement.Plane →
+  Malfatti.Statement.Plane →
+    Malfatti.Statement.Plane → List MelissenBridge.PlaneProblem.Circle → MelissenBridge.PlaneProblem.Circle → Prop :=
+fun A B C l D => 0 ≤ D.r ∧ Metric.closedBall D.centre D.r ⊆ (convexHull ℝ) {A, B, C} ∧ ∀ E ∈ l, Apart D E
+def MelissenBridge.areas : Malfatti.Statement.Plane → Malfatti.Statement.Plane → Malfatti.Statement.Plane → ℕ → Set ℝ :=
+fun A B C n =>
+  {a |
+    ∃ c r,
+      (∀ (i : Fin n), 0 ≤ r i) ∧
+        (∀ (i : Fin n), Metric.closedBall (c i) (r i) ⊆ (convexHull ℝ) {A, B, C}) ∧
+          (Pairwise fun i j => Disjoint (Metric.ball (c i) (r i)) (Metric.ball (c j) (r j))) ∧
+            a = ∑ i, Real.pi * r i ^ 2}
+MelissenBridge.PlaneProblem.melissen_through_six (A B C : Malfatti.Statement.Plane)
+  (h : AffineIndependent ℝ ![A, B, C]) :
+  (∀ (l : List MelissenBridge.PlaneProblem.Circle), Greedy A B C l → l.length < 6 → ∃ D, Biggest A B C l D) ∧
+    (∀ (n : ℕ), 1 ≤ n → n ≤ 6 → ∃ l, l.length = n ∧ Greedy A B C l) ∧
+      ∀ (l : List MelissenBridge.PlaneProblem.Circle),
+        Greedy A B C l → 1 ≤ l.length → l.length ≤ 6 → IsGreatest (MelissenBridge.areas A B C l.length) (total l)
+MelissenBridge.PlaneProblem.comparison {A B C : Malfatti.Statement.Plane} {l : List MelissenBridge.PlaneProblem.Circle}
+  {n : ℕ} (h : AffineIndependent ℝ ![A, B, C]) (w : Greedy A B C l) (lo : 1 ≤ n) (hi : n ≤ 6) (len : l.length = n)
+  (c : Fin n → Malfatti.Statement.Plane) (r : Fin n → ℝ) (hr : ∀ (i : Fin n), 0 ≤ r i)
+  (inside : ∀ (i : Fin n), Metric.closedBall (c i) (r i) ⊆ (convexHull ℝ) {A, B, C})
+  (sep : Pairwise fun i j => Disjoint (Metric.ball (c i) (r i)) (Metric.ball (c j) (r j))) :
+  ∑ i, Real.pi * r i ^ 2 ≤ total l
+'MelissenBridge.PlaneProblem.melissen_through_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.melissen_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.melissen_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.exact_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MelissenBridge.PlaneProblem.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

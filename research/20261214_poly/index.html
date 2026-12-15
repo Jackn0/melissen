@@ -1,0 +1,14 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>三角形圆填充研究</title>
+<style>body{max-width:52rem;margin:6vh auto;padding:1rem;font:17px/1.8 system-ui;color:#142a43}b{color:#9d4319}a{color:#075e74}h2{font-size:1.16em}section{border-top:1px solid #b9cbd2;margin:1.5em 0}small{color:#526779}code{font-size:0.94em}</style>
+<small>2026 年 12 月 14 日 · 本地研究记录</small><h1>三角形的最大面积圆填充</h1>
+<b>一般命题仍未解决</b>
+<p>给定任意三角形和圆数，能否总在多项式时间内得到全局最优布局？缺口在于尚不能控制最优布局中大型不可分块的圆数总和。</p>
+<p><a href="REPORT.md">完整推导</a> · <a href="README.md">运行说明</a> · <a href="REVIEW.md">复核与限制</a> · <a href="RESEARCH-LOG.md">证据与研究尝试</a></p>
+<section><h2>精确构造的条件定理</h2>
+<p>固定普通块大小上限 B，大块合计最多 K 枚圆。理论位复杂度为 2<sup>O<sub>B</sub>(K)</sup> (N+L)<sup>O<sub>B</sub>(1)</sup>。取 K=N 时覆盖全局，取 K 为对数级时只在结构条件成立的输入上保证全局。手证工作稿，未经外部审查。</p>
+<a href="exact.py">原型</a> · <a href="core_maps.py">图生成</a> · <a href="prune.py">区间上界</a> · <a href="tests.py">测试</a> · <a href="tests.log">结果</a> · <a href="t4.json">四盘布局</a></section>
+<section><h2>曲率递推与反驳检查</h2><p>算术引理已通过 Lean 4.8.0。几何与复杂度仅手证。饱和双锥例子排除了一种简化证明的路线。</p>
+<a href="Growth.lean">Lean 源码</a> · <a href="lean.log">公理检查</a> · <a href="obstruction.py">双锥端点检验</a> · <a href="obstruction.log">结果</a></section>
+<section><h2>3、4、5 三角形的四盘交叉核验</h2><p>整图遍历核对 68 张图，排除 67 个竞争者。仅适用于这个样例。</p>
+<a href="census4.py">独立遍历</a> · <a href="census4.log">核查结果</a> · <a href="research-project.json">研究状态</a></section></html>

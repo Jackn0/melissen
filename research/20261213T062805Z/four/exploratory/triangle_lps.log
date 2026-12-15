@@ -1,0 +1,54 @@
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+17 5 20 300 677 50867 slack 0.0003754283437665277 [-0.     -0.     -0.      0.1636  0.0954  0.0702  0.0845  0.0833  0.0799
+  0.0877  0.0756  0.2598 -0.     -0.     -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+20 6 20 301 1086 105281 slack 0.002125634209833014 [-0.     -0.      0.0781  0.0659  0.0622  0.0506  0.0587  0.075   0.0713
+  0.0673  0.0714  0.077   0.0617  0.0923 -0.      0.0713  0.0969 -0.
+ -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+21 6 20 300 1281 137241 slack 0.0020348381081007156 [-0.     -0.     -0.      0.1194  0.0316  0.0923  0.0503  0.0652  0.0705
+  0.0642  0.0678  0.0741  0.0704  0.0545  0.0795  0.1245 -0.      0.0357
+ -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+19 6 40 318 911 79402 slack 0.0008770727256524362 [-0.      0.0234 -0.     -0.      0.1906  0.0526  0.0614  0.0829  0.0836
+  0.0782  0.0876  0.0725  0.1024  0.0102  0.0258  0.1288 -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+19 6 40 315 911 79402 slack -0.0008167927332409865 [-0.     -0.     -0.     -0.      0.2154  0.0525  0.0612  0.0824  0.083
+  0.0777  0.087   0.0723  0.0585  0.129  -0.      0.081  -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+15 5 60 340 441 25732 slack 0.00019983215744279697 [-0.      0.1038 -0.      0.1167  0.0285  0.1306  0.1094  0.1182  0.1134
+  0.2794 -0.     -0.     -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+15 5 60 345 441 25732 slack 0.003344439780375186 [-0.      0.1029 -0.      0.1155  0.0273  0.1326  0.1106  0.1196  0.1142
+  0.2774 -0.     -0.     -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+12 4 80 360 229 9535 slack -0.004148578278428136 [-0.      0.1363  0.0725  0.03    0.174   0.16    0.1319  0.0987  0.1838
+  0.0127 -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+15 5 80 360 441 25732 slack -8.307628480614871e-06 [-0.      0.08   -0.      0.1283 -0.      0.157   0.1188  0.1333  0.1164
+  0.2662 -0.     -0.     -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+12 4 100 380 229 9535 slack -0.004960322187761086 [ 0.0489  0.0809  0.0147  0.0533  0.2054  0.176   0.1325  0.1069  0.1814
+ -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+15 5 100 380 441 25732 slack -0.0003950501162497969 [-0.      0.0957  0.0457  0.0168 -0.      0.192   0.1288  0.1514  0.1699
+  0.0898  0.1099 -0.     -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+12 4 120 400 229 9535 slack -0.005999598261559153 [ 0.0344  0.0881  0.0248 -0.      0.2451  0.195   0.1363  0.11    0.1663
+ -0.     -0.    ]
+./four/triangle_guess.py:70: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  res=so.linprog(obj,A_ub=A,b_ub=rhs,bounds=bounds,method='highs',options={'threads':1,'parallel':False})
+15 5 120 400 441 25732 slack -0.001136982166421871 [-0.      0.0908  0.0267 -0.      0.1407  0.0843  0.1353  0.17    0.1215
+  0.2307 -0.     -0.     -0.     -0.    ]

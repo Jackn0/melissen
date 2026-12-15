@@ -1,0 +1,13 @@
+m 3 templates 1 histogram of longest internal path {0: 1}
+m 4 templates 3 histogram of longest internal path {3: 3}
+m 5 templates 12 histogram of longest internal path {2: 9, 4: 3}
+m 6 templates 52 histogram of longest internal path {1: 7, 2: 33, 3: 9, 5: 3}
+m 7 templates 241 histogram of longest internal path {1: 40, 2: 147, 3: 42, 4: 9, 6: 3}
+m 8 templates 1173 histogram of longest internal path {1: 201, 2: 723, 3: 195, 4: 42, 5: 9, 7: 3}
+m 9 templates 5929 histogram of longest internal path {0: 1, 1: 997, 2: 3680, 3: 993, 4: 204, 5: 42, 6: 9, 8: 3}
+m 10 templates 30880 histogram of longest internal path {0: 6, 1: 4925, 2: 19355, 3: 5295, 4: 1041, 5: 204, 6: 42, 7: 9, 9: 3}
+all templates PASS 38291
+exact model I = 1 points 0..100 PASS
+exact model I = 7/25 points 0..100 PASS
+exact model I = 1 points 0..100 PASS
+two separated finite poles I = 140737521909761/140737488355328 points 0..256 PASS

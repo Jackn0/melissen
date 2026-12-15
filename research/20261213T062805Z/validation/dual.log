@@ -1,0 +1,80 @@
+test_eq (validation.test_challenge.Challenge) ... ok
+test_examples (validation.test_challenge.Challenge) ... ok
+test_independent_radii (validation.test_challenge.Challenge) ... ok
+test_reject (validation.test_challenge.Challenge) ... ok
+test_tangent (validation.test_challenge.Challenge) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.868s
+
+OK
+PASS 345 pairs 15 greedy interval nested, rational witness feasible
+PASS 12 pairs 66 greedy interval nested, rational witness feasible
+PASS 13 pairs 78 greedy interval nested, rational witness feasible
+PASS 100 pairs 4950 greedy interval nested, rational witness feasible
+PASS prefix pairs 60378 greedy interval nested, rational witness feasible
+PASS 204 direct-radius vs inverse-radius intervals
+test_eq (validation.test_challenge.Challenge.test_eq) ... ok
+test_examples (validation.test_challenge.Challenge.test_examples) ... ok
+test_independent_radii (validation.test_challenge.Challenge.test_independent_radii) ... ok
+test_reject (validation.test_challenge.Challenge.test_reject) ... ok
+test_tangent (validation.test_challenge.Challenge.test_tangent) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.133s
+
+OK
+PASS 345 pairs 15 greedy interval nested, rational witness feasible
+PASS 12 pairs 66 greedy interval nested, rational witness feasible
+PASS 13 pairs 78 greedy interval nested, rational witness feasible
+PASS 100 pairs 4950 greedy interval nested, rational witness feasible
+PASS prefix pairs 60378 greedy interval nested, rational witness feasible
+PASS 204 direct-radius vs inverse-radius intervals
+Python 3.9.6
+----------------------------------------------------------------------
+Ran 26 tests in 3.345s
+
+OK
+PASS byte-identical files and certificate replay 345 n 6
+PASS byte-identical files and certificate replay 12 n 12
+PASS byte-identical files and certificate replay 13 n 13
+PASS byte-identical files and certificate replay 100 n 100
+PASS byte-identical files and certificate replay prefix n 348
+PASS extreme cases 5 exponent 20
+PASS extreme cases 5 exponent 80
+PASS extreme cases 5 exponent 180
+PASS extreme cases 5 exponent 450
+PASS extreme cases 5 exponent 900
+PASS rejected modified example: strict priority
+PASS rejected modified example: equal priorities must use creation order
+PASS rejected modified example: printed triangle
+PASS rejected modified example: printed coordinates
+PASS rejected modified example: branch parallel
+PASS rejected modified example: greedy area
+PASS rejected modified example: witness gap
+PASS rejected modified example: wall bound
+PASS independent layout check matches example_check.log
+Python 3.15.0
+----------------------------------------------------------------------
+Ran 26 tests in 1.555s
+
+OK
+PASS byte-identical files and certificate replay 345 n 6
+PASS byte-identical files and certificate replay 12 n 12
+PASS byte-identical files and certificate replay 13 n 13
+PASS byte-identical files and certificate replay 100 n 100
+PASS byte-identical files and certificate replay prefix n 348
+PASS extreme cases 5 exponent 20
+PASS extreme cases 5 exponent 80
+PASS extreme cases 5 exponent 180
+PASS extreme cases 5 exponent 450
+PASS extreme cases 5 exponent 900
+PASS rejected modified example: strict priority
+PASS rejected modified example: equal priorities must use creation order
+PASS rejected modified example: printed triangle
+PASS rejected modified example: printed coordinates
+PASS rejected modified example: branch parallel
+PASS rejected modified example: greedy area
+PASS rejected modified example: witness gap
+PASS rejected modified example: wall bound
+PASS independent layout check matches example_check.log

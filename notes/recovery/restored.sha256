@@ -1,0 +1,5 @@
+32dc5db54a8fedd27689fecfeea18867dc611514e2e6f0b9dca73874c20ef691  T/Surplus.lean
+2fcc0fd7933ad4048d522a847becf5b910a14fd5fb433f7dad414dd9ba17310a  logs/T-Ten.sha256
+6c27ce17b8a03873e0ce59b2a58970e686a6f8bf0d45c45993e7c7928cd0cb48  logs/T-Ten.coverage
+1cde5afe256beebccb4df9f056f1a2661c62a4088569dbc2a4b3cd3372db2777  tests/InspectTTen.lean
+0ff56710067f86ca772954b3fdb558a088b8e2ceaf976f7a09853a7a2e210613  logs/T-Ten-axioms.log

@@ -1,0 +1,19 @@
+non-library declarations reached from public results 1912064
+T declarations 1895938
+Six declarations 20880
+Bridge declarations 146
+Independent declarations 16
+Modules declarations 2334
+Results declarations 12
+Definitions declarations 85
+compiler auxiliaries 52
+indexed statement dependencies [IndexedPacking.AlwaysReachable,
+ IndexedPacking.AlwaysContinue,
+ IndexedPacking.Through,
+ IndexedPacking.Point,
+ IndexedPacking.Rule,
+ IndexedPacking.Claim,
+ IndexedPacking.Feasible]
+indexed theorem axioms [propext, Classical.choice, Quot.sound]
+inspection passed
+'IndexedPacking.certified_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

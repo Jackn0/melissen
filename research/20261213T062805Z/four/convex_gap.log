@@ -1,0 +1,5 @@
+nonnegativity 21 [(0, 21)]
+wall, root deficit 22 [(0, 22)]
+edges 124 [(0, 120), (1, 4)]
+covering and deficit constants passed
+PASS

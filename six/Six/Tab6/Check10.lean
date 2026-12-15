@@ -1,0 +1,12 @@
+import Six.Tab6.Book
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 8000000
+namespace MelissenBridge.Graphs.C6
+open Malfatti Coding Coding.Tab6
+def plan320 : Guide := (.node (.node (.node (.node (.node (.hint 1382 [0,5,2,1,3,4]) (.node (.hint 2427 [1,0,5,2,3,4]) (.hint 2278 [2,0,1,5,3,4]))) (.node (.hint 1448 [0,5,1,3,2,4]) (.node (.hint 2509 [1,0,5,3,2,4]) (.hint 1450 [0,5,2,1,4,3])))) (.node (.node (.hint 1449 [0,5,1,2,4,3]) (.node (.hint 2511 [1,0,5,2,4,3]) (.hint 1396 [0,5,2,1,4,3]))) (.node (.hint 2447 [1,0,5,2,4,3]) (.node (.hint 2300 [2,0,1,5,4,3]) (.hint 1515 [0,5,2,1,4,3]))))) (.node (.node (.node (.hint 1449 [0,5,2,1,4,3]) (.node (.hint 1450 [0,5,1,2,4,3]) (.hint 2514 [1,0,5,2,4,3]))) (.node (.hint 1455 [0,5,1,4,2,3]) (.node (.hint 2527 [1,0,5,4,2,3]) (.hint 1523 [0,5,1,4,2,3])))) (.node (.node (.hint 1383 [0,5,3,1,2,4]) (.node (.hint 2425 [1,0,5,3,2,4]) (.hint 1399 [0,5,3,1,2,4]))) (.node (.hint 2443 [1,0,5,3,2,4]) (.node (.hint 1447 [0,5,2,3,1,4]) (.hint 1518 [0,5,3,1,2,4])))))) (.node (.node (.node (.node (.hint 1454 [0,5,2,1,4,3]) (.node (.hint 1453 [0,5,1,2,4,3]) (.hint 2505 [1,0,5,2,4,3]))) (.node (.hint 1401 [0,5,2,1,4,3]) (.node (.hint 2444 [1,0,5,2,4,3]) (.hint 2301 [2,0,1,5,4,3])))) (.node (.node (.hint 1520 [0,5,2,1,4,3]) (.node (.hint 1402 [0,5,2,1,4,3]) (.hint 2445 [1,0,5,2,4,3]))) (.node (.hint 2298 [2,0,1,5,4,3]) (.node (.hint 1521 [0,5,2,1,4,3]) (.hint 1465 [0,5,1,4,2,3]))))) (.node (.node (.node (.hint 2520 [1,0,5,4,2,3]) (.node (.hint 1533 [0,5,1,4,2,3]) (.hint 1383 [0,5,3,2,1,4]))) (.node (.hint 1324 [0,5,1,3,2,4]) (.node (.hint 2373 [1,0,5,3,2,4]) (.hint 2216 [2,0,1,5,3,4])))) (.node (.node (.hint 2083 [3,0,1,2,5,4]) (.node (.hint 1447 [0,5,1,3,2,4]) (.hint 2496 [1,0,5,3,2,4]))) (.node (.hint 1490 [0,5,1,3,2,4]) (.node (.hint 1453 [0,5,2,1,4,3]) (.hint 1454 [0,5,1,2,4,3])))))))
+theorem proof320 : follows 6 book plan320 b0_320 = true := by decide +kernel
+def plan321 : Guide := (.node (.node (.node (.hint 2516 [1,0,5,2,4,3]) (.node (.hint 1463 [0,5,1,4,3,2]) (.hint 2529 [1,0,5,4,3,2]))) (.node (.hint 1531 [0,5,1,4,3,2]) (.node (.hint 1395 [0,5,1,2,4,3]) (.hint 2448 [1,0,5,2,4,3])))) (.node (.node (.hint 2293 [2,0,1,5,4,3]) (.node (.hint 1514 [0,5,1,2,4,3]) (.hint 1466 [0,5,1,4,3,2]))) (.node (.hint 2526 [1,0,5,4,3,2]) (.node (.hint 1534 [0,5,1,4,3,2]) (.hint 118 [5,0,4,1,3,2])))))
+theorem proof321 : follows 6 book plan321 b0_321 = true := by decide +kernel
+
+end MelissenBridge.Graphs.C6

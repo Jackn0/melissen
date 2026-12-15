@@ -1,0 +1,5 @@
+PASS exact identities 529
+exact log tsign PASS finite calls=10068 positive=5012 exterior=534 depth=5 events=12031304 margin_units=286522 overflow_split=0
+exact log tsmall PASS small calls=1110 positive=582 exterior=485 depth=2 margin_units=55127699
+grid64,precision38,grouped tsign PASS finite calls=10084 positive=5066 exterior=2024 depth=3 events=10082543 margin_units=1147916 overflow_split=0
+grid64,precision38,grouped tsmall PASS small calls=4096 positive=2090 exterior=2006 depth=0 margin_units=4859486201

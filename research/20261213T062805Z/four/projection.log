@@ -1,0 +1,3 @@
+PASS 10 3 lanes 7 vertices 36 pairs 2739 slack >= 2050 /10^6
+PASS 21 6 lanes 14 vertices 136 pairs 71920 slack >= 3611 /10^6
+PASS 25 7 lanes 24 vertices 190 pairs 162286 slack >= 1855 /10^6

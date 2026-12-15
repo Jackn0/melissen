@@ -1,0 +1,6 @@
+angle 3 to 12 {'split': 842, 'passed': 843, 'core': 1} depth 12
+angle 4 to 12 {'split': 1522, 'passed': 1525, 'core': 3} depth 10
+angle 5 to 12 {'split': 4275, 'passed': 4287, 'core': 12} depth 10
+angle 6 to 12 {'split': 13966, 'passed': 14018, 'core': 52} depth 10
+angle 7 to 12 {'split': 48016, 'passed': 48257, 'core': 241} depth 10
+angle 8 to 12 {'split': 178787, 'passed': 179960, 'core': 1173} depth 10

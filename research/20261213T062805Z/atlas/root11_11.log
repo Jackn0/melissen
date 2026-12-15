@@ -1,0 +1,166 @@
+start 11 11 11 164796 0 164796
+progress 1000 1.98 {'split': 5679, 'depth': 9, 'y': 3798, 'graphs': 1000, 'outside': 2362, 'size': 519}
+progress 2000 3.08 {'split': 12059, 'depth': 9, 'y': 7880, 'graphs': 2000, 'outside': 5040, 'size': 1139}
+progress 3000 4.68 {'split': 21726, 'depth': 11, 'y': 12833, 'graphs': 3000, 'outside': 8935, 'size': 2950, 'area': 8}
+progress 4000 6.73 {'split': 34194, 'depth': 12, 'y': 18477, 'graphs': 4000, 'outside': 14009, 'size': 5672, 'area': 36}
+progress 5000 8.64 {'split': 45818, 'depth': 12, 'y': 23891, 'graphs': 5000, 'outside': 18726, 'size': 8136, 'area': 65}
+progress 6000 11.43 {'split': 62985, 'depth': 12, 'y': 30317, 'graphs': 6000, 'outside': 24959, 'size': 13292, 'area': 417}
+progress 7000 14.73 {'split': 83373, 'depth': 13, 'y': 37147, 'graphs': 7000, 'outside': 32635, 'size': 19650, 'area': 941}
+progress 8000 18.15 {'split': 104587, 'depth': 13, 'y': 43937, 'graphs': 8000, 'outside': 39687, 'size': 27454, 'area': 1509}
+progress 9000 21.43 {'split': 125413, 'depth': 13, 'y': 50646, 'graphs': 9000, 'outside': 47257, 'size': 34625, 'area': 1885}
+progress 10000 24.01 {'split': 141842, 'depth': 13, 'y': 56176, 'graphs': 10000, 'outside': 53063, 'size': 40571, 'area': 2032}
+progress 11000 25.26 {'split': 148896, 'depth': 13, 'y': 60673, 'graphs': 11000, 'outside': 55802, 'size': 41389, 'area': 2032}
+progress 12000 26.92 {'split': 158180, 'depth': 13, 'y': 65809, 'graphs': 12000, 'outside': 59334, 'size': 43005, 'area': 2032}
+progress 13000 30.38 {'split': 178382, 'depth': 13, 'y': 73056, 'graphs': 13000, 'outside': 66092, 'size': 50029, 'area': 2205}
+progress 14000 35.4 {'split': 207123, 'depth': 13, 'y': 81055, 'graphs': 14000, 'outside': 74946, 'size': 62152, 'area': 2970}
+progress 15000 38.88 {'split': 227676, 'depth': 13, 'y': 88182, 'graphs': 15000, 'outside': 81853, 'size': 69575, 'area': 3066}
+progress 16000 48.13 {'split': 280904, 'depth': 14, 'y': 97444, 'graphs': 16000, 'outside': 94092, 'size': 96312, 'area': 9054, 'width': 2}
+progress 17000 61.01 {'split': 352862, 'depth': 14, 'y': 107215, 'graphs': 17000, 'outside': 109070, 'size': 130621, 'area': 22952, 'width': 4}
+progress 18000 69.42 {'split': 401072, 'depth': 14, 'y': 116291, 'graphs': 18000, 'outside': 121109, 'size': 153660, 'area': 28005, 'width': 7}
+progress 19000 85.55 {'split': 492781, 'depth': 15, 'y': 126765, 'graphs': 19000, 'outside': 137608, 'size': 198300, 'area': 49069, 'width': 39}
+progress 20000 115.96 {'split': 661645, 'depth': 15, 'y': 138274, 'graphs': 20000, 'outside': 163002, 'size': 263772, 'area': 116517, 'width': 80}
+progress 21000 138.91 {'split': 791311, 'depth': 15, 'y': 149167, 'graphs': 21000, 'outside': 182736, 'size': 322623, 'area': 157646, 'width': 139}
+progress 22000 171.87 {'split': 980421, 'depth': 15, 'y': 160691, 'graphs': 22000, 'outside': 208007, 'size': 397173, 'area': 236354, 'width': 196}
+progress 23000 198.61 {'split': 1138766, 'depth': 16, 'y': 170154, 'graphs': 23000, 'outside': 226882, 'size': 460122, 'area': 304350, 'width': 258}
+progress 24000 200.33 {'split': 1148587, 'depth': 16, 'y': 175666, 'graphs': 24000, 'outside': 230472, 'size': 461839, 'area': 304352, 'width': 258}
+progress 25000 203.41 {'split': 1166206, 'depth': 16, 'y': 182909, 'graphs': 25000, 'outside': 236540, 'size': 466956, 'area': 304543, 'width': 258}
+progress 26000 206.96 {'split': 1187073, 'depth': 16, 'y': 190243, 'graphs': 26000, 'outside': 243480, 'size': 474497, 'area': 304595, 'width': 258}
+progress 27000 216.33 {'split': 1239498, 'depth': 16, 'y': 199970, 'graphs': 27000, 'outside': 255760, 'size': 500553, 'area': 309953, 'width': 262}
+progress 28000 234.65 {'split': 1339353, 'depth': 16, 'y': 211129, 'graphs': 28000, 'outside': 274491, 'size': 549064, 'area': 332400, 'width': 269}
+progress 29000 250.05 {'split': 1422051, 'depth': 16, 'y': 221817, 'graphs': 29000, 'outside': 290205, 'size': 591973, 'area': 346765, 'width': 291}
+progress 30000 293.22 {'split': 1652651, 'depth': 16, 'y': 234844, 'graphs': 30000, 'outside': 319560, 'size': 684546, 'area': 443253, 'width': 448}
+progress 31000 346.49 {'split': 1941173, 'depth': 16, 'y': 248354, 'graphs': 31000, 'outside': 354864, 'size': 793812, 'area': 574545, 'width': 598}
+progress 32000 412.71 {'split': 2287972, 'depth': 16, 'y': 263069, 'graphs': 32000, 'outside': 391228, 'size': 920961, 'area': 743821, 'width': 893}
+progress 33000 545.05 {'split': 2982183, 'depth': 16, 'y': 280805, 'graphs': 33000, 'outside': 450045, 'size': 1088220, 'area': 1194725, 'width': 1388}
+progress 34000 689.87 {'split': 3793422, 'depth': 17, 'y': 299467, 'graphs': 34000, 'outside': 508597, 'size': 1287394, 'area': 1730052, 'width': 1912}
+progress 35000 787.16 {'split': 4347542, 'depth': 17, 'y': 312188, 'graphs': 35000, 'outside': 542772, 'size': 1407762, 'area': 2117656, 'width': 2164}
+progress 36000 790.26 {'split': 4365675, 'depth': 17, 'y': 319417, 'graphs': 36000, 'outside': 548554, 'size': 1413322, 'area': 2118218, 'width': 2164}
+progress 37000 795.85 {'split': 4397570, 'depth': 17, 'y': 328249, 'graphs': 37000, 'outside': 557746, 'size': 1426300, 'area': 2120111, 'width': 2164}
+progress 38000 810.98 {'split': 4481894, 'depth': 17, 'y': 338685, 'graphs': 38000, 'outside': 573499, 'size': 1464381, 'area': 2141121, 'width': 2208}
+progress 39000 848.79 {'split': 4675805, 'depth': 17, 'y': 351610, 'graphs': 39000, 'outside': 601384, 'size': 1544284, 'area': 2215221, 'width': 2306}
+progress 40000 903.1 {'split': 4950873, 'depth': 17, 'y': 365711, 'graphs': 40000, 'outside': 633725, 'size': 1651663, 'area': 2337246, 'width': 2528}
+progress 41000 1045.46 {'split': 5693885, 'depth': 17, 'y': 384318, 'graphs': 41000, 'outside': 694602, 'size': 1836074, 'area': 2816775, 'width': 3116}
+progress 42000 1252.23 {'split': 6840248, 'depth': 17, 'y': 406322, 'graphs': 42000, 'outside': 768697, 'size': 2096664, 'area': 3606694, 'width': 3871}
+progress 43000 1653.35 {'split': 8929945, 'depth': 18, 'y': 430471, 'graphs': 43000, 'outside': 860916, 'size': 2346273, 'area': 5330641, 'width': 4644}
+progress 44000 1657.98 {'split': 8954620, 'depth': 18, 'y': 438590, 'graphs': 44000, 'outside': 868484, 'size': 2355643, 'area': 5331259, 'width': 4644}
+progress 45000 1672.46 {'split': 9026254, 'depth': 18, 'y': 449024, 'graphs': 45000, 'outside': 882878, 'size': 2391077, 'area': 5343608, 'width': 4667}
+progress 46000 1752.1 {'split': 9415173, 'depth': 18, 'y': 464173, 'graphs': 46000, 'outside': 923925, 'size': 2529197, 'area': 5538901, 'width': 4977}
+progress 47000 2065.93 {'split': 10873432, 'depth': 18, 'y': 487457, 'graphs': 47000, 'outside': 1004544, 'size': 2803124, 'area': 6619566, 'width': 5741}
+progress 48000 2336.21 {'split': 12174152, 'depth': 18, 'y': 503330, 'graphs': 48000, 'outside': 1050588, 'size': 2911366, 'area': 7750748, 'width': 6120}
+progress 49000 2553.06 {'split': 13263878, 'depth': 18, 'y': 521288, 'graphs': 49000, 'outside': 1104194, 'size': 3104347, 'area': 8576475, 'width': 6574}
+progress 50000 2591.58 {'split': 13450793, 'depth': 18, 'y': 527620, 'graphs': 50000, 'outside': 1115706, 'size': 3145066, 'area': 8705753, 'width': 6648}
+progress 51000 2592.71 {'split': 13455773, 'depth': 18, 'y': 531277, 'graphs': 51000, 'outside': 1117847, 'size': 3145248, 'area': 8705753, 'width': 6648}
+progress 52000 2594.54 {'split': 13464082, 'depth': 18, 'y': 536101, 'graphs': 52000, 'outside': 1121407, 'size': 3146143, 'area': 8705783, 'width': 6648}
+progress 53000 2597.41 {'split': 13477417, 'depth': 18, 'y': 542022, 'graphs': 53000, 'outside': 1126962, 'size': 3148936, 'area': 8705849, 'width': 6648}
+progress 54000 2600.05 {'split': 13489758, 'depth': 18, 'y': 547748, 'graphs': 54000, 'outside': 1132317, 'size': 3151133, 'area': 8705912, 'width': 6648}
+progress 55000 2603.26 {'split': 13505448, 'depth': 18, 'y': 554182, 'graphs': 55000, 'outside': 1138630, 'size': 3154889, 'area': 8706099, 'width': 6648}
+progress 56000 2608.28 {'split': 13529456, 'depth': 18, 'y': 561603, 'graphs': 56000, 'outside': 1147151, 'size': 3162572, 'area': 8707482, 'width': 6648}
+progress 57000 2613.86 {'split': 13555884, 'depth': 18, 'y': 569156, 'graphs': 57000, 'outside': 1156439, 'size': 3171252, 'area': 8709389, 'width': 6648}
+progress 58000 2618.94 {'split': 13580755, 'depth': 18, 'y': 576489, 'graphs': 58000, 'outside': 1165057, 'size': 3179185, 'area': 8711376, 'width': 6648}
+progress 59000 2627.06 {'split': 13621415, 'depth': 18, 'y': 584801, 'graphs': 59000, 'outside': 1176708, 'size': 3193953, 'area': 8718305, 'width': 6648}
+progress 60000 2633.25 {'split': 13654288, 'depth': 18, 'y': 592561, 'graphs': 60000, 'outside': 1187558, 'size': 3205067, 'area': 8722454, 'width': 6648}
+progress 61000 2642.06 {'split': 13700754, 'depth': 18, 'y': 600851, 'graphs': 61000, 'outside': 1199924, 'size': 3222536, 'area': 8731795, 'width': 6648}
+progress 62000 2649.56 {'split': 13742161, 'depth': 18, 'y': 608786, 'graphs': 62000, 'outside': 1212249, 'size': 3238982, 'area': 8737496, 'width': 6648}
+progress 63000 2652.32 {'split': 13757362, 'depth': 18, 'y': 614224, 'graphs': 63000, 'outside': 1217697, 'size': 3243558, 'area': 8738235, 'width': 6648}
+progress 64000 2654.66 {'split': 13769638, 'depth': 18, 'y': 620905, 'graphs': 64000, 'outside': 1222405, 'size': 3245419, 'area': 8738261, 'width': 6648}
+progress 65000 2658.71 {'split': 13790307, 'depth': 18, 'y': 629191, 'graphs': 65000, 'outside': 1229645, 'size': 3251054, 'area': 8738769, 'width': 6648}
+progress 66000 2664.06 {'split': 13817275, 'depth': 18, 'y': 637556, 'graphs': 66000, 'outside': 1238021, 'size': 3260707, 'area': 8740343, 'width': 6648}
+progress 67000 2675.95 {'split': 13875610, 'depth': 18, 'y': 647707, 'graphs': 67000, 'outside': 1252248, 'size': 3283826, 'area': 8752180, 'width': 6649}
+progress 68000 2691.01 {'split': 13948827, 'depth': 18, 'y': 658318, 'graphs': 68000, 'outside': 1268949, 'size': 3314023, 'area': 8768887, 'width': 6650}
+progress 69000 2704.98 {'split': 14017376, 'depth': 18, 'y': 668458, 'graphs': 69000, 'outside': 1284532, 'size': 3343652, 'area': 8783084, 'width': 6650}
+progress 70000 2734.73 {'split': 14163382, 'depth': 18, 'y': 680560, 'graphs': 70000, 'outside': 1309721, 'size': 3396901, 'area': 8839531, 'width': 6669}
+progress 71000 2775.07 {'split': 14378312, 'depth': 18, 'y': 693000, 'graphs': 71000, 'outside': 1343801, 'size': 3461392, 'area': 8944420, 'width': 6699}
+progress 72000 2800.81 {'split': 14520392, 'depth': 18, 'y': 704159, 'graphs': 72000, 'outside': 1369096, 'size': 3513078, 'area': 8999352, 'width': 6707}
+progress 73000 2863.26 {'split': 14867352, 'depth': 18, 'y': 717882, 'graphs': 73000, 'outside': 1412737, 'size': 3595589, 'area': 9207367, 'width': 6777}
+progress 74000 2913.86 {'split': 15150458, 'depth': 18, 'y': 730017, 'graphs': 74000, 'outside': 1451545, 'size': 3669949, 'area': 9366131, 'width': 6816}
+progress 75000 2985.55 {'split': 15573574, 'depth': 18, 'y': 743250, 'graphs': 75000, 'outside': 1498458, 'size': 3766856, 'area': 9633149, 'width': 6861}
+progress 76000 3013.04 {'split': 15741471, 'depth': 18, 'y': 751692, 'graphs': 76000, 'outside': 1517120, 'size': 3803499, 'area': 9738290, 'width': 6870}
+progress 77000 3017.81 {'split': 15769652, 'depth': 18, 'y': 761183, 'graphs': 77000, 'outside': 1526311, 'size': 3812653, 'area': 9739635, 'width': 6870}
+progress 78000 3025.98 {'split': 15817702, 'depth': 18, 'y': 772290, 'graphs': 78000, 'outside': 1539038, 'size': 3830515, 'area': 9746989, 'width': 6870}
+progress 79000 3037.33 {'split': 15882982, 'depth': 18, 'y': 783373, 'graphs': 79000, 'outside': 1554211, 'size': 3857549, 'area': 9759975, 'width': 6874}
+progress 80000 3067.95 {'split': 16056715, 'depth': 18, 'y': 796571, 'graphs': 80000, 'outside': 1583743, 'size': 3917732, 'area': 9831760, 'width': 6909}
+progress 81000 3117.71 {'split': 16336202, 'depth': 18, 'y': 810735, 'graphs': 81000, 'outside': 1625630, 'size': 3999408, 'area': 9974454, 'width': 6975}
+progress 82000 3172.21 {'split': 16645214, 'depth': 18, 'y': 824830, 'graphs': 82000, 'outside': 1667174, 'size': 4090893, 'area': 10137223, 'width': 7094}
+progress 83000 3299.74 {'split': 17348253, 'depth': 18, 'y': 841733, 'graphs': 83000, 'outside': 1740358, 'size': 4215776, 'area': 10625877, 'width': 7509}
+progress 84000 3439.77 {'split': 18124453, 'depth': 18, 'y': 858427, 'graphs': 84000, 'outside': 1815249, 'size': 4348837, 'area': 11178077, 'width': 7863}
+progress 85000 3658.11 {'split': 19400508, 'depth': 18, 'y': 877364, 'graphs': 85000, 'outside': 1915047, 'size': 4490221, 'area': 12194552, 'width': 8324}
+progress 86000 3832.77 {'split': 20448854, 'depth': 18, 'y': 892066, 'graphs': 86000, 'outside': 1980574, 'size': 4600764, 'area': 13052909, 'width': 8541}
+progress 87000 3840.76 {'split': 20495324, 'depth': 18, 'y': 902968, 'graphs': 87000, 'outside': 1993655, 'size': 4619048, 'area': 13058112, 'width': 8541}
+progress 88000 3858.54 {'split': 20599248, 'depth': 18, 'y': 916538, 'graphs': 88000, 'outside': 2015924, 'size': 4655501, 'area': 13090744, 'width': 8541}
+progress 89000 3898.82 {'split': 20830383, 'depth': 18, 'y': 930256, 'graphs': 89000, 'outside': 2050641, 'size': 4729451, 'area': 13200388, 'width': 8647}
+progress 90000 4009.83 {'split': 21455925, 'depth': 18, 'y': 947179, 'graphs': 90000, 'outside': 2121673, 'size': 4848240, 'area': 13619773, 'width': 9060}
+progress 91000 4218.41 {'split': 22648265, 'depth': 18, 'y': 967033, 'graphs': 91000, 'outside': 2216405, 'size': 5014676, 'area': 14531437, 'width': 9714}
+progress 92000 4680.13 {'split': 25347719, 'depth': 18, 'y': 990850, 'graphs': 92000, 'outside': 2365467, 'size': 5172768, 'area': 16900139, 'width': 10495}
+progress 93000 4724.14 {'split': 25618130, 'depth': 18, 'y': 1002997, 'graphs': 93000, 'outside': 2388615, 'size': 5206397, 'area': 17102583, 'width': 10538}
+progress 94000 4778.88 {'split': 25928721, 'depth': 18, 'y': 1018147, 'graphs': 94000, 'outside': 2428785, 'size': 5293292, 'area': 17271802, 'width': 10695}
+progress 95000 5185.0 {'split': 27989723, 'depth': 18, 'y': 1041384, 'graphs': 95000, 'outside': 2554482, 'size': 5466058, 'area': 19011349, 'width': 11450}
+progress 96000 5427.74 {'split': 29157334, 'depth': 18, 'y': 1058569, 'graphs': 96000, 'outside': 2622459, 'size': 5565666, 'area': 19994832, 'width': 11808}
+progress 97000 5447.8 {'split': 29256016, 'depth': 18, 'y': 1063903, 'graphs': 97000, 'outside': 2631864, 'size': 5582090, 'area': 20063321, 'width': 11838}
+progress 98000 5449.52 {'split': 29263900, 'depth': 18, 'y': 1068752, 'graphs': 98000, 'outside': 2635302, 'size': 5582665, 'area': 20063343, 'width': 11838}
+progress 99000 5451.25 {'split': 29272297, 'depth': 18, 'y': 1073649, 'graphs': 99000, 'outside': 2639095, 'size': 5583353, 'area': 20063362, 'width': 11838}
+progress 100000 5455.24 {'split': 29291949, 'depth': 18, 'y': 1081239, 'graphs': 100000, 'outside': 2646591, 'size': 5588060, 'area': 20064221, 'width': 11838}
+progress 101000 5459.8 {'split': 29313876, 'depth': 18, 'y': 1088721, 'graphs': 101000, 'outside': 2654882, 'size': 5593806, 'area': 20065629, 'width': 11838}
+progress 102000 5463.32 {'split': 29331469, 'depth': 18, 'y': 1095323, 'graphs': 102000, 'outside': 2662157, 'size': 5597936, 'area': 20066215, 'width': 11838}
+progress 103000 5471.05 {'split': 29368998, 'depth': 18, 'y': 1104286, 'graphs': 103000, 'outside': 2673857, 'size': 5611076, 'area': 20070941, 'width': 11838}
+progress 104000 5480.39 {'split': 29414355, 'depth': 18, 'y': 1113355, 'graphs': 104000, 'outside': 2687433, 'size': 5624962, 'area': 20080767, 'width': 11838}
+progress 105000 5487.29 {'split': 29448758, 'depth': 18, 'y': 1121278, 'graphs': 105000, 'outside': 2698598, 'size': 5634987, 'area': 20087057, 'width': 11838}
+progress 106000 5500.57 {'split': 29513329, 'depth': 18, 'y': 1130852, 'graphs': 106000, 'outside': 2715440, 'size': 5653338, 'area': 20107861, 'width': 11838}
+progress 107000 5510.37 {'split': 29563612, 'depth': 18, 'y': 1139328, 'graphs': 107000, 'outside': 2730044, 'size': 5669296, 'area': 20120106, 'width': 11838}
+progress 108000 5520.06 {'split': 29613310, 'depth': 18, 'y': 1147306, 'graphs': 108000, 'outside': 2744661, 'size': 5686771, 'area': 20130734, 'width': 11838}
+progress 109000 5522.82 {'split': 29626769, 'depth': 18, 'y': 1154566, 'graphs': 109000, 'outside': 2749898, 'size': 5688650, 'area': 20130817, 'width': 11838}
+progress 110000 5528.09 {'split': 29652646, 'depth': 18, 'y': 1164309, 'graphs': 110000, 'outside': 2758492, 'size': 5695314, 'area': 20132693, 'width': 11838}
+progress 111000 5536.44 {'split': 29691990, 'depth': 18, 'y': 1174741, 'graphs': 111000, 'outside': 2769954, 'size': 5708209, 'area': 20138248, 'width': 11838}
+progress 112000 5552.1 {'split': 29764494, 'depth': 18, 'y': 1186180, 'graphs': 112000, 'outside': 2786838, 'size': 5733283, 'area': 20158355, 'width': 11838}
+progress 113000 5578.35 {'split': 29884994, 'depth': 18, 'y': 1198531, 'graphs': 113000, 'outside': 2811567, 'size': 5769125, 'area': 20206931, 'width': 11840}
+progress 114000 5605.7 {'split': 30009803, 'depth': 18, 'y': 1210402, 'graphs': 114000, 'outside': 2836710, 'size': 5807869, 'area': 20256979, 'width': 11843}
+progress 115000 5655.99 {'split': 30242182, 'depth': 18, 'y': 1222916, 'graphs': 115000, 'outside': 2874094, 'size': 5859630, 'area': 20388692, 'width': 11850}
+progress 116000 5719.52 {'split': 30518705, 'depth': 18, 'y': 1235801, 'graphs': 116000, 'outside': 2916770, 'size': 5919629, 'area': 20550617, 'width': 11888}
+progress 117000 5794.97 {'split': 30876486, 'depth': 18, 'y': 1248308, 'graphs': 117000, 'outside': 2964948, 'size': 5980082, 'area': 20788244, 'width': 11904}
+progress 118000 5870.8 {'split': 31292956, 'depth': 18, 'y': 1260656, 'graphs': 118000, 'outside': 3016914, 'size': 6058567, 'area': 21062890, 'width': 11929}
+progress 119000 5893.74 {'split': 31429626, 'depth': 18, 'y': 1272158, 'graphs': 119000, 'outside': 3036731, 'size': 6084980, 'area': 21142822, 'width': 11935}
+progress 120000 5903.99 {'split': 31488662, 'depth': 18, 'y': 1284601, 'graphs': 120000, 'outside': 3052764, 'size': 6106052, 'area': 21153310, 'width': 11935}
+progress 121000 5923.48 {'split': 31599783, 'depth': 18, 'y': 1298987, 'graphs': 121000, 'outside': 3077429, 'size': 6139970, 'area': 21192462, 'width': 11935}
+progress 122000 5964.94 {'split': 31829383, 'depth': 18, 'y': 1313197, 'graphs': 122000, 'outside': 3116089, 'size': 6196854, 'area': 21313262, 'width': 11981}
+progress 123000 6041.84 {'split': 32254593, 'depth': 18, 'y': 1328337, 'graphs': 123000, 'outside': 3175949, 'size': 6273500, 'area': 21587653, 'width': 12154}
+progress 124000 6169.06 {'split': 32934873, 'depth': 18, 'y': 1343924, 'graphs': 124000, 'outside': 3253042, 'size': 6351509, 'area': 22098053, 'width': 12345}
+progress 125000 6360.11 {'split': 34033099, 'depth': 18, 'y': 1360729, 'graphs': 125000, 'outside': 3353642, 'size': 6449408, 'area': 22981638, 'width': 12682}
+progress 126000 6477.15 {'split': 34741838, 'depth': 18, 'y': 1375917, 'graphs': 126000, 'outside': 3409370, 'size': 6507490, 'area': 23562264, 'width': 12797}
+progress 127000 6504.86 {'split': 34893185, 'depth': 18, 'y': 1391286, 'graphs': 127000, 'outside': 3441530, 'size': 6552492, 'area': 23622059, 'width': 12818}
+progress 128000 6612.46 {'split': 35377966, 'depth': 18, 'y': 1407626, 'graphs': 128000, 'outside': 3505646, 'size': 6637494, 'area': 23942147, 'width': 13053}
+progress 129000 6930.85 {'split': 36851655, 'depth': 18, 'y': 1426839, 'graphs': 129000, 'outside': 3627593, 'size': 6732676, 'area': 25179900, 'width': 13647}
+progress 130000 7095.72 {'split': 37610940, 'depth': 18, 'y': 1444103, 'graphs': 130000, 'outside': 3689444, 'size': 6783752, 'area': 25809823, 'width': 13818}
+progress 131000 7353.29 {'split': 38814254, 'depth': 18, 'y': 1463938, 'graphs': 131000, 'outside': 3789579, 'size': 6877966, 'area': 26799444, 'width': 14327}
+progress 132000 7354.48 {'split': 38821639, 'depth': 18, 'y': 1468828, 'graphs': 132000, 'outside': 3792575, 'size': 6878373, 'area': 26799536, 'width': 14327}
+progress 133000 7356.37 {'split': 38833361, 'depth': 18, 'y': 1474922, 'graphs': 133000, 'outside': 3797512, 'size': 6879800, 'area': 26799800, 'width': 14327}
+progress 134000 7359.52 {'split': 38851871, 'depth': 18, 'y': 1482049, 'graphs': 134000, 'outside': 3804443, 'size': 6883681, 'area': 26801371, 'width': 14327}
+progress 135000 7364.59 {'split': 38879270, 'depth': 18, 'y': 1490431, 'graphs': 135000, 'outside': 3814236, 'size': 6890418, 'area': 26804858, 'width': 14327}
+progress 136000 7369.16 {'split': 38904466, 'depth': 18, 'y': 1498113, 'graphs': 136000, 'outside': 3823578, 'size': 6897125, 'area': 26807323, 'width': 14327}
+progress 137000 7379.09 {'split': 38958479, 'depth': 18, 'y': 1507991, 'graphs': 137000, 'outside': 3839384, 'size': 6911650, 'area': 26822127, 'width': 14327}
+progress 138000 7386.33 {'split': 38996641, 'depth': 18, 'y': 1516314, 'graphs': 138000, 'outside': 3852398, 'size': 6922708, 'area': 26828894, 'width': 14327}
+progress 139000 7395.21 {'split': 39044371, 'depth': 18, 'y': 1525080, 'graphs': 139000, 'outside': 3867971, 'size': 6937694, 'area': 26838299, 'width': 14327}
+progress 140000 7399.39 {'split': 39069235, 'depth': 18, 'y': 1534460, 'graphs': 140000, 'outside': 3877198, 'size': 6942892, 'area': 26840358, 'width': 14327}
+progress 141000 7405.87 {'split': 39104497, 'depth': 18, 'y': 1545045, 'graphs': 141000, 'outside': 3888260, 'size': 6951840, 'area': 26846025, 'width': 14327}
+progress 142000 7417.04 {'split': 39163399, 'depth': 18, 'y': 1556469, 'graphs': 142000, 'outside': 3903404, 'size': 6968906, 'area': 26862293, 'width': 14327}
+progress 143000 7442.36 {'split': 39295743, 'depth': 18, 'y': 1569286, 'graphs': 143000, 'outside': 3930880, 'size': 7002279, 'area': 26921969, 'width': 14329}
+progress 144000 7471.14 {'split': 39438327, 'depth': 18, 'y': 1581592, 'graphs': 144000, 'outside': 3959520, 'size': 7038547, 'area': 26988338, 'width': 14330}
+progress 145000 7529.94 {'split': 39724634, 'depth': 18, 'y': 1594081, 'graphs': 145000, 'outside': 4004993, 'size': 7090062, 'area': 27166167, 'width': 14331}
+progress 146000 7577.83 {'split': 39976720, 'depth': 18, 'y': 1605966, 'graphs': 146000, 'outside': 4043078, 'size': 7142529, 'area': 27316812, 'width': 14335}
+progress 147000 7593.49 {'split': 40053924, 'depth': 18, 'y': 1620352, 'graphs': 147000, 'outside': 4063230, 'size': 7166259, 'area': 27336748, 'width': 14335}
+progress 148000 7632.85 {'split': 40239684, 'depth': 18, 'y': 1635367, 'graphs': 148000, 'outside': 4099208, 'size': 7202065, 'area': 27436694, 'width': 14350}
+progress 149000 7727.08 {'split': 40668330, 'depth': 18, 'y': 1649999, 'graphs': 149000, 'outside': 4161575, 'size': 7269970, 'area': 27721315, 'width': 14471}
+progress 150000 7855.39 {'split': 41308643, 'depth': 18, 'y': 1665832, 'graphs': 150000, 'outside': 4230113, 'size': 7331504, 'area': 28216621, 'width': 14573}
+progress 151000 7932.95 {'split': 41692727, 'depth': 18, 'y': 1682129, 'graphs': 151000, 'outside': 4288630, 'size': 7390845, 'area': 28467414, 'width': 14709}
+progress 152000 8064.32 {'split': 42322032, 'depth': 18, 'y': 1697984, 'graphs': 152000, 'outside': 4354963, 'size': 7450481, 'area': 28955632, 'width': 14972}
+progress 153000 8066.48 {'split': 42333273, 'depth': 18, 'y': 1704267, 'graphs': 153000, 'outside': 4359599, 'size': 7451542, 'area': 28955893, 'width': 14972}
+progress 154000 8070.49 {'split': 42353467, 'depth': 18, 'y': 1711753, 'graphs': 154000, 'outside': 4367249, 'size': 7455267, 'area': 28958226, 'width': 14972}
+progress 155000 8075.29 {'split': 42378730, 'depth': 18, 'y': 1719916, 'graphs': 155000, 'outside': 4377237, 'size': 7461118, 'area': 28960487, 'width': 14972}
+progress 156000 8081.66 {'split': 42413254, 'depth': 18, 'y': 1728677, 'graphs': 156000, 'outside': 4390250, 'size': 7469610, 'area': 28965745, 'width': 14972}
+progress 157000 8086.55 {'split': 42440573, 'depth': 18, 'y': 1738898, 'graphs': 157000, 'outside': 4400158, 'size': 7474824, 'area': 28968721, 'width': 14972}
+progress 158000 8099.68 {'split': 42508528, 'depth': 18, 'y': 1750794, 'graphs': 158000, 'outside': 4417483, 'size': 7490224, 'area': 28993055, 'width': 14972}
+progress 159000 8126.59 {'split': 42646324, 'depth': 18, 'y': 1762866, 'graphs': 159000, 'outside': 4446093, 'size': 7523235, 'area': 29058158, 'width': 14972}
+progress 160000 8147.45 {'split': 42754364, 'depth': 18, 'y': 1776889, 'graphs': 160000, 'outside': 4470841, 'size': 7548335, 'area': 29103327, 'width': 14972}
+progress 161000 8201.91 {'split': 43035261, 'depth': 18, 'y': 1792437, 'graphs': 161000, 'outside': 4516962, 'size': 7593709, 'area': 29278143, 'width': 15010}
+progress 162000 8221.43 {'split': 43138899, 'depth': 18, 'y': 1801132, 'graphs': 162000, 'outside': 4535346, 'size': 7610246, 'area': 29339125, 'width': 15050}
+progress 163000 8225.16 {'split': 43161676, 'depth': 18, 'y': 1809747, 'graphs': 163000, 'outside': 4544852, 'size': 7613807, 'area': 29341220, 'width': 15050}
+progress 164000 8236.68 {'split': 43224820, 'depth': 18, 'y': 1822003, 'graphs': 164000, 'outside': 4561777, 'size': 7627518, 'area': 29362472, 'width': 15050}
+done 11 11 11 0 164796 8245.1 {'split': 43272122, 'depth': 18, 'y': 1830053, 'graphs': 164796, 'outside': 4573743, 'size': 7637189, 'area': 29380881, 'width': 15052}

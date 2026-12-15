@@ -1,0 +1,62 @@
+partial 10 500 {'depth': 0, 'small': 500, 'maps': 500} 0.25150291599999997
+partial 10 1000 {'depth': 1, 'small': 1006, 'maps': 1000, 'events': 84, 'split': 6} 0.330488291
+partial 10 1500 {'depth': 1, 'small': 1542, 'maps': 1500, 'events': 621, 'split': 42} 0.407721
+partial 10 2000 {'depth': 2, 'small': 2110, 'maps': 2000, 'events': 1693, 'split': 110} 0.493205333
+partial 10 2500 {'depth': 2, 'small': 2610, 'maps': 2500, 'events': 1693, 'split': 110} 0.570792083
+partial 10 3000 {'depth': 2, 'small': 3115, 'maps': 3000, 'events': 1756, 'split': 115} 0.645735416
+partial 10 3500 {'depth': 2, 'small': 3719, 'maps': 3500, 'events': 3299, 'split': 219} 0.731331583
+partial 10 4000 {'depth': 2, 'small': 4355, 'maps': 4000, 'events': 5437, 'split': 355} 0.826219333
+partial 10 4500 {'depth': 4, 'small': 5093, 'maps': 4500, 'events': 9250, 'split': 593} 0.92922375
+partial 10 5000 {'depth': 4, 'small': 5643, 'maps': 5000, 'events': 10141, 'split': 643} 1.009480833
+partial 10 5500 {'depth': 4, 'small': 6163, 'maps': 5500, 'events': 10473, 'split': 663} 1.1027795
+partial 10 6000 {'depth': 4, 'small': 6741, 'maps': 6000, 'events': 11673, 'split': 741} 1.190121916
+partial 10 6500 {'depth': 4, 'small': 7466, 'maps': 6500, 'events': 14675, 'split': 966} 1.2906775000000001
+partial 10 7000 {'depth': 4, 'small': 8338, 'maps': 7000, 'events': 20401, 'split': 1338} 1.4108817500000002
+partial 10 7500 {'depth': 4, 'small': 8840, 'maps': 7500, 'events': 20425, 'split': 1340} 1.4937630830000002
+partial 10 8000 {'depth': 4, 'small': 9402, 'maps': 8000, 'events': 21246, 'split': 1402} 1.575288916
+partial 10 8500 {'depth': 4, 'small': 10156, 'maps': 8500, 'events': 24748, 'split': 1656} 1.695970833
+partial 10 9000 {'depth': 4, 'small': 10741, 'maps': 9000, 'events': 25603, 'split': 1741} 1.785463875
+partial 10 9500 {'depth': 4, 'small': 11351, 'maps': 9500, 'events': 26798, 'split': 1851} 1.875820083
+partial 10 10000 {'depth': 4, 'small': 11863, 'maps': 10000, 'events': 26900, 'split': 1863} 1.9584715000000001
+partial 10 10500 {'depth': 4, 'small': 12423, 'maps': 10500, 'events': 28265, 'split': 1923} 2.046953416
+partial 10 11000 {'depth': 6, 'small': 13106, 'maps': 11000, 'events': 32904, 'split': 2110, 'gap0': 4} 2.143936916
+partial 10 11500 {'depth': 6, 'small': 13915, 'maps': 11500, 'events': 40657, 'split': 2426, 'gap0': 11} 2.2696991659999997
+partial 10 12000 {'depth': 6, 'small': 15103, 'maps': 12000, 'events': 67338, 'split': 3243, 'gap0': 140} 2.48404575
+partial 10 12500 {'depth': 7, 'small': 16063, 'maps': 12500, 'events': 99441, 'split': 3974, 'gap0': 411} 2.678185
+partial 10 13000 {'depth': 7, 'small': 16584, 'maps': 13000, 'events': 99872, 'split': 3995, 'gap0': 411} 2.763215833
+partial 10 13500 {'depth': 7, 'small': 17354, 'maps': 13500, 'events': 105711, 'split': 4265, 'gap0': 411} 2.8844554159999998
+partial 10 14000 {'depth': 7, 'small': 18293, 'maps': 14000, 'events': 117447, 'split': 4728, 'gap0': 435} 3.0337393749999997
+partial 10 14500 {'depth': 7, 'small': 19677, 'maps': 14500, 'events': 152309, 'split': 5863, 'gap0': 686} 3.282878291
+partial 10 15000 {'depth': 7, 'small': 21376, 'maps': 15000, 'events': 228937, 'split': 7874, 'gap0': 1498} 3.666195958
+partial 10 15500 {'depth': 7, 'small': 21920, 'maps': 15500, 'events': 229557, 'split': 7918, 'gap0': 1498} 3.759590583
+partial 10 16000 {'depth': 7, 'small': 22694, 'maps': 16000, 'events': 235200, 'split': 8192, 'gap0': 1498} 3.8706194999999997
+partial 10 16500 {'depth': 7, 'small': 23767, 'maps': 16500, 'events': 246917, 'split': 8777, 'gap0': 1510} 4.032776041
+partial 10 17000 {'depth': 7, 'small': 25416, 'maps': 17000, 'events': 280117, 'split': 10100, 'gap0': 1684} 4.305685791
+partial 10 17500 {'depth': 7, 'small': 25984, 'maps': 17500, 'events': 281001, 'split': 10168, 'gap0': 1684} 4.391773291
+partial 10 18000 {'depth': 7, 'small': 26939, 'maps': 18000, 'events': 289243, 'split': 10626, 'gap0': 1687} 4.532060541
+partial 10 18500 {'depth': 7, 'small': 27779, 'maps': 18500, 'events': 294748, 'split': 10968, 'gap0': 1689} 4.677132083
+partial 10 19000 {'depth': 7, 'small': 28422, 'maps': 19000, 'events': 296654, 'split': 11111, 'gap0': 1689} 4.775596916
+partial 10 19500 {'depth': 7, 'small': 29017, 'maps': 19500, 'events': 298872, 'split': 11206, 'gap0': 1689} 4.863055458
+partial 10 20000 {'depth': 7, 'small': 29800, 'maps': 20000, 'events': 306060, 'split': 11500, 'gap0': 1700} 4.980446375
+partial 10 20500 {'depth': 7, 'small': 31346, 'maps': 20500, 'events': 367156, 'split': 13130, 'gap0': 2284} 5.321272125
+partial 10 21000 {'depth': 7, 'small': 33500, 'maps': 21000, 'events': 542707, 'split': 17007, 'gap0': 4498, 'gap2': 6, 'gap8': 3} 6.031568041
+partial 10 21500 {'depth': 7, 'small': 34670, 'maps': 21500, 'events': 709124, 'split': 20249, 'gap0': 7058, 'gap2': 14, 'gap8': 7} 6.657524541
+partial 10 22000 {'depth': 7, 'small': 35452, 'maps': 22000, 'events': 715858, 'split': 20537, 'gap0': 7064, 'gap2': 14, 'gap8': 7} 6.7715265
+partial 10 22500 {'depth': 7, 'small': 36651, 'maps': 22500, 'events': 740774, 'split': 21411, 'gap0': 7239, 'gap2': 14, 'gap8': 7} 6.99103
+partial 10 23000 {'depth': 7, 'small': 39112, 'maps': 23000, 'events': 900122, 'split': 25697, 'gap0': 9557, 'gap2': 19, 'gap8': 9} 7.771136791
+partial 10 23500 {'depth': 7, 'small': 40689, 'maps': 23500, 'events': 1072198, 'split': 29786, 'gap0': 12539, 'gap2': 46, 'gap8': 12} 8.531268958
+partial 10 24000 {'depth': 7, 'small': 41693, 'maps': 24000, 'events': 1082411, 'split': 30300, 'gap0': 12549, 'gap2': 46, 'gap8': 12} 8.688985083
+partial 10 24500 {'depth': 7, 'small': 43918, 'maps': 24500, 'events': 1153526, 'split': 32723, 'gap0': 13247, 'gap2': 46, 'gap8': 12} 9.149164708
+partial 10 25000 {'depth': 7, 'small': 44957, 'maps': 25000, 'events': 1171826, 'split': 33420, 'gap0': 13405, 'gap2': 46, 'gap8': 12} 9.323263208
+partial 10 25500 {'depth': 7, 'small': 45960, 'maps': 25500, 'events': 1180305, 'split': 33931, 'gap0': 13413, 'gap2': 46, 'gap8': 12} 9.470099958
+partial 10 26000 {'depth': 7, 'small': 46630, 'maps': 26000, 'events': 1184534, 'split': 34101, 'gap0': 13413, 'gap2': 46, 'gap8': 12} 9.566608500000001
+partial 10 26500 {'depth': 7, 'small': 48057, 'maps': 26500, 'events': 1235599, 'split': 35430, 'gap0': 13811, 'gap2': 48, 'gap8': 14} 9.852009958
+partial 10 27000 {'depth': 7, 'small': 50601, 'maps': 27000, 'events': 1763536, 'split': 46110, 'gap0': 22335, 'gap2': 140, 'gap8': 34} 11.717075291
+partial 10 27500 {'depth': 7, 'small': 51311, 'maps': 27500, 'events': 1766836, 'split': 46320, 'gap0': 22335, 'gap2': 140, 'gap8': 34} 11.820614333
+partial 10 28000 {'depth': 7, 'small': 53310, 'maps': 28000, 'events': 1878510, 'split': 49304, 'gap0': 23806, 'gap2': 154, 'gap8': 34} 12.360357833
+partial 10 28500 {'depth': 7, 'small': 54872, 'maps': 28500, 'events': 2082640, 'split': 54256, 'gap0': 27638, 'gap2': 209, 'gap8': 37} 13.271386541
+partial 10 29000 {'depth': 7, 'small': 56517, 'maps': 29000, 'events': 2123014, 'split': 55716, 'gap0': 27953, 'gap2': 209, 'gap8': 37} 13.571659666
+partial 10 29500 {'depth': 7, 'small': 57337, 'maps': 29500, 'events': 2132114, 'split': 56049, 'gap0': 27966, 'gap2': 209, 'gap8': 37} 13.692186291
+partial 10 30000 {'depth': 7, 'small': 58891, 'maps': 30000, 'events': 2406119, 'split': 61550, 'gap0': 32335, 'gap2': 268, 'gap8': 56} 14.665924
+partial 10 30500 {'depth': 7, 'small': 60492, 'maps': 30500, 'events': 2501244, 'split': 63958, 'gap0': 33637, 'gap2': 273, 'gap8': 56} 15.125113500000001
+PASS 10 {'depth': 7, 'small': 61363, 'maps': 30880, 'events': 2572587, 'split': 65427, 'gap0': 34606, 'gap2': 278, 'gap8': 60} 15.429177708000001

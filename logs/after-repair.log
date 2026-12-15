@@ -1,0 +1,10 @@
+Tue, 15 Dec 2026 06:37:20 +0800
+T/Surplus.lean: OK
+T/Surplus.lean: OK
+T/ExcessThreshold.lean: OK
+logs/T-Ten.sha256: OK
+logs/T-Ten.coverage: OK
+tests/InspectTTen.lean: OK
+logs/T-Ten-axioms.log: OK
+Tue, 15 Dec 2026 06:41:26 +0800
+Same complete report before and after restoring the frozen module.

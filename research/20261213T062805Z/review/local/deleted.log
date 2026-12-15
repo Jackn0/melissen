@@ -1,0 +1,72 @@
+3 0 {'visits': 259, 'events': 1633, 'used0': 130, 'ok': 130} depth 8 min margin 392173066205241475596288
+PASS 3 1 {'visits': 259, 'events': 1633, 'used0': 130, 'ok': 130}
+4 0 {'visits': 1797, 'events': 18711, 'used0': 778, 'ok': 899, 'used1': 121} depth 11 min margin 534028618811635138560
+4 1 {'visits': 4385, 'events': 58746, 'used0': 2119, 'ok': 2193, 'used1': 74} depth 12 min margin 1120551094526179139334
+4 2 {'visits': 1707, 'events': 15702, 'used0': 808, 'ok': 854, 'used1': 46} depth 10 min margin 8482749094176371644592
+PASS 4 3 {'visits': 7889, 'events': 93159, 'used0': 3705, 'ok': 3946, 'used1': 241}
+5 0 {'visits': 9989, 'events': 231951, 'used0': 3023, 'ok': 4995, 'used1': 1972} depth 13 min margin 125766845027876198032
+5 1 {'visits': 4041, 'events': 64790, 'used0': 1841, 'ok': 2021, 'used1': 180} depth 12 min margin 86906852655712865365
+5 2 {'visits': 14055, 'events': 347091, 'used0': 4417, 'ok': 7028, 'used1': 2611} depth 13 min margin 14060511615584078831
+5 3 {'visits': 3565, 'events': 54496, 'used0': 1716, 'ok': 1783, 'used1': 67} depth 12 min margin 7838599607892379185982
+5 4 {'visits': 1967, 'events': 22732, 'used0': 972, 'ok': 984, 'used1': 12} depth 11 min margin 20695516179717353495533
+5 5 {'visits': 5061, 'events': 83185, 'used0': 2531, 'ok': 2531} depth 12 min margin 66938103664886633852
+5 6 {'visits': 9543, 'events': 222751, 'used0': 2607, 'ok': 4772, 'used1': 2165} depth 13 min margin 124370150073684551360
+5 7 {'visits': 969, 'events': 10519, 'used0': 485, 'ok': 485} depth 10 min margin 3945164556992835723384
+5 8 {'visits': 1141, 'events': 12445, 'used0': 570, 'ok': 571, 'used1': 1} depth 10 min margin 4704807101083372814812
+5 9 {'visits': 3303, 'events': 48128, 'used0': 1610, 'ok': 1652, 'used1': 42} depth 12 min margin 3238703442840544567188
+5 10 {'visits': 1891, 'events': 20665, 'used0': 946, 'ok': 946} depth 10 min margin 546072747275778089998719
+5 11 {'visits': 3407, 'events': 53889, 'used0': 1455, 'ok': 1704, 'used1': 249} depth 11 min margin 54031082206173942871
+PASS 5 12 {'visits': 58932, 'events': 1172642, 'used0': 22173, 'ok': 29472, 'used1': 7299}
+6 0 {'visits': 42847, 'events': 1921672, 'used0': 2129, 'ok': 21424, 'used1': 19295} depth 16 min margin 76951361609691951532
+6 1 {'visits': 75873, 'events': 3680926, 'used0': 3051, 'ok': 37937, 'used1': 34886} depth 17 min margin 64617690378294647140
+6 2 {'visits': 34765, 'events': 1400062, 'used0': 2371, 'ok': 17383, 'used1': 15012} depth 15 min margin 581791889802626555751
+6 3 {'visits': 12251, 'events': 380422, 'used0': 2564, 'ok': 6126, 'used1': 3562} depth 14 min margin 1076886667333965397904
+6 4 {'visits': 23837, 'events': 858673, 'used0': 3899, 'ok': 11919, 'used1': 8020} depth 15 min margin 23400834068359351456
+6 5 {'visits': 13221, 'events': 334475, 'used0': 5459, 'ok': 6611, 'used1': 1152} depth 14 min margin 3426105624332521858
+6 6 {'visits': 212781, 'events': 14459163, 'used0': 3149, 'ok': 106391, 'used1': 75408, 'used5': 27834} depth 19 min margin 11614101774930884961
+6 7 {'visits': 74387, 'events': 3668028, 'used0': 3270, 'ok': 37194, 'used1': 33924} depth 17 min margin 112339626492235540300
+6 8 {'visits': 28001, 'events': 1069736, 'used0': 2538, 'ok': 14001, 'used1': 11463} depth 15 min margin 204189926548812497554
+6 9 {'visits': 2331, 'events': 34714, 'used0': 1158, 'ok': 1166, 'used1': 8} depth 11 min margin 3049782516866312207468
+6 10 {'visits': 6841, 'events': 143224, 'used0': 3106, 'ok': 3421, 'used1': 315} depth 12 min margin 791551047060093244438
+6 11 {'visits': 18851, 'events': 656806, 'used0': 2496, 'ok': 9426, 'used1': 6930} depth 15 min margin 324716209203557599504
+6 12 {'visits': 6181, 'events': 126886, 'used0': 2535, 'ok': 3091, 'used1': 556} depth 13 min margin 782955217413171841231
+6 13 {'visits': 3455, 'events': 58549, 'used0': 1706, 'ok': 1728, 'used1': 22} depth 12 min margin 6964336142842719737444
+6 14 {'visits': 9389, 'events': 212862, 'used0': 3604, 'ok': 4695, 'used1': 1091} depth 13 min margin 279500570331957649856
+6 15 {'visits': 58977, 'events': 2632786, 'used0': 6889, 'ok': 29489, 'used1': 22600} depth 17 min margin 106399305493301412901
+6 16 {'visits': 48751, 'events': 2131283, 'used0': 4651, 'ok': 24376, 'used1': 19725} depth 17 min margin 106664084199186000592
+6 17 {'visits': 60745, 'events': 2765319, 'used0': 6142, 'ok': 30373, 'used1': 24231} depth 17 min margin 86617240237865169942
+6 18 {'visits': 18329, 'events': 561836, 'used0': 4274, 'ok': 9165, 'used1': 4891} depth 15 min margin 87853408947440332358
+6 19 {'visits': 8805, 'events': 194319, 'used0': 3702, 'ok': 4403, 'used1': 701} depth 13 min margin 962601287486002544366
+6 20 {'visits': 1653, 'events': 20820, 'used0': 827, 'ok': 827} depth 11 min margin 8360709717205799473906
+6 21 {'visits': 24417, 'events': 745716, 'used0': 10766, 'ok': 12209, 'used1': 1443} depth 15 min margin 384835888354431683768
+6 22 {'visits': 40785, 'events': 1798768, 'used0': 2158, 'ok': 20393, 'used1': 18235} depth 16 min margin 199291196633662163404
+6 23 {'visits': 69659, 'events': 3288044, 'used0': 2982, 'ok': 34830, 'used1': 31848} depth 17 min margin 4366994191154975036
+6 24 {'visits': 5395, 'events': 106529, 'used0': 2698, 'ok': 2698} depth 12 min margin 1172703572816123518367
+6 25 {'visits': 945, 'events': 12075, 'used0': 473, 'ok': 473} depth 10 min margin 94729631231256521891456
+6 26 {'visits': 10867, 'events': 267048, 'used0': 4347, 'ok': 5434, 'used1': 1087} depth 13 min margin 292077640672422439847
+6 27 {'visits': 11101, 'events': 270998, 'used0': 4477, 'ok': 5551, 'used1': 1074} depth 13 min margin 204244029794941539698
+6 28 {'visits': 1107, 'events': 14342, 'used0': 554, 'ok': 554} depth 10 min margin 5935384223072505256549
+6 29 {'visits': 1789, 'events': 27718, 'used0': 890, 'ok': 895, 'used1': 5} depth 11 min margin 168533214625238351872
+6 30 {'visits': 2747, 'events': 48012, 'used0': 1374, 'ok': 1374} depth 12 min margin 1861037844248463046607
+6 31 {'visits': 23565, 'events': 863938, 'used0': 2507, 'ok': 11783, 'used1': 9276} depth 15 min margin 199590063317834101764
+6 32 {'visits': 16743, 'events': 535388, 'used0': 2849, 'ok': 8372, 'used1': 5523} depth 14 min margin 52859500587289470928
+6 33 {'visits': 2177, 'events': 32269, 'used0': 1089, 'ok': 1089} depth 11 min margin 1433662604026296625462
+6 34 {'visits': 6947, 'events': 146718, 'used0': 3213, 'ok': 3474, 'used1': 261} depth 12 min margin 8239435635792675430979
+6 35 {'visits': 1653, 'events': 21766, 'used0': 827, 'ok': 827} depth 11 min margin 8030558735308706937808
+6 36 {'visits': 233, 'events': 2301, 'used0': 117, 'ok': 117} depth 7 min margin 18751334424545964589056
+6 37 {'visits': 1609, 'events': 20819, 'used0': 805, 'ok': 805} depth 11 min margin 16316833631379862785736
+6 38 {'visits': 841, 'events': 9845, 'used0': 421, 'ok': 421} depth 10 min margin 47947336595123588420329
+6 39 {'visits': 16797, 'events': 507854, 'used0': 4142, 'ok': 8399, 'used1': 4257} depth 15 min margin 77209393268307609854
+6 40 {'visits': 7119, 'events': 150264, 'used0': 3134, 'ok': 3560, 'used1': 426} depth 13 min margin 1255547059807949772693
+6 41 {'visits': 1589, 'events': 19350, 'used0': 795, 'ok': 795} depth 10 min margin 6701220134901954293626
+6 42 {'visits': 32971, 'events': 1272869, 'used0': 2639, 'ok': 16486, 'used1': 13847} depth 15 min margin 799809422255031461
+6 43 {'visits': 10009, 'events': 266002, 'used0': 3069, 'ok': 5005, 'used1': 1936} depth 13 min margin 1118839067148955402576
+6 44 {'visits': 21461, 'events': 692257, 'used0': 6092, 'ok': 10731, 'used1': 4639} depth 14 min margin 11446966059233760792
+6 45 {'visits': 2581, 'events': 43768, 'used0': 1291, 'ok': 1291} depth 11 min margin 30590760180285701936816
+6 46 {'visits': 1649, 'events': 24449, 'used0': 825, 'ok': 825} depth 11 min margin 437161902107976007680
+6 47 {'visits': 999, 'events': 12799, 'used0': 500, 'ok': 500} depth 10 min margin 79547962826466330148864
+6 48 {'visits': 3121, 'events': 51346, 'used0': 1561, 'ok': 1561} depth 12 min margin 16771639899154269154058
+6 49 {'visits': 4863, 'events': 91086, 'used0': 2247, 'ok': 2432, 'used1': 185} depth 12 min margin 782955217413171841231
+6 50 {'visits': 7103, 'events': 151844, 'used0': 2940, 'ok': 3552, 'used1': 612} depth 13 min margin 250000621042156185920
+6 51 {'visits': 10241, 'events': 253285, 'used0': 3552, 'ok': 5121, 'used1': 1569} depth 13 min margin 801767279683949029002
+PASS 6 52 {'visits': 1105354, 'events': 49062028, 'used0': 144854, 'ok': 552703, 'used1': 380015, 'used5': 27834}

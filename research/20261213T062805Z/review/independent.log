@@ -1,0 +1,10 @@
+m 1 all 1 trunks 0 by peeled size {0: 1} trunk_sha256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+m 2 all 3 trunks 0 by peeled size {0: 3} trunk_sha256 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+m 3 all 13 trunks 1 by peeled size {0: 12, 3: 1} trunk_sha256 94fe6ce1037d26aeeb75f9abd499d452398a1de546532755a7c9fad3f330ba60
+m 4 all 68 trunks 6 by peeled size {0: 55, 3: 7, 4: 6} trunk_sha256 99302df9d164b218cd9fe4869404e0e6dd37a52c60a6ee6369adc515b079199a
+m 5 all 399 trunks 30 by peeled size {0: 273, 3: 42, 4: 54, 5: 30} trunk_sha256 a7c9fe059b2cd2a39c5be398d89055a6a6c51f80a9af80596cb0a69d925f9775
+m 6 all 2530 trunks 149 by peeled size {0: 1428, 3: 245, 4: 378, 5: 330, 6: 149} trunk_sha256 9a4acc3aed6904831fe220960ecc8a393d6ab28ea35cb88ba839976eb6abb78f
+PASS 3 trunks 1 sha256 c5c6d19a4b43898436e6798e19cd12966550115f978a9ee3abad10967e723d45 counts {'split': 660, 'minimum': 23, 'total': 549, 'outside': 88, 'prefix': 1}
+PASS 4 trunks 7 sha256 6b11e949f26f966a7c473d916ad4778cb211cec0c580af743562094761f9fb00 counts {'split': 6984, 'outside': 452, 'prefix': 31, 'minimum': 439, 'total': 6069}
+PASS 5 trunks 37 sha256 67ba35791dcac57477231d65f2a9f79951eb455cb76dc58f31818adb3cb0445b counts {'split': 54885, 'outside': 2392, 'prefix': 87, 'minimum': 3616, 'total': 48827}
+PASS 6 trunks 186 sha256 594b71e00e934fce8d82f7b2bfdce6805b896c96aec6e6d704c4a6c32561d204 counts {'split': 419068, 'outside': 10392, 'prefix': 384, 'minimum': 13716, 'total': 394762}

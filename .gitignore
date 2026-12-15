@@ -1,0 +1,14 @@
+/.verify/
+/.assets/
+/T/Tab7/Cell[0-9]*.lean
+/T/Tab8/Page[0-9]*.lean
+/T/Tab9/C*/Page[0-9]*.lean
+/T/Tab10/C*/Page[0-9]*.lean
+/six/.build/
+*.tar.xz
+
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+/outputs/

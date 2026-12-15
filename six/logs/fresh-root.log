@@ -1,0 +1,3 @@
+step leanchecker --fresh -v Six.Result
+replaying Six.Result with --fresh
+exit 0 duration 1527

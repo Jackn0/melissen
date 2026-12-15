@@ -1,0 +1,16 @@
+test_eq (validation.test_challenge.Challenge) ... ok
+test_examples (validation.test_challenge.Challenge) ... ok
+test_independent_radii (validation.test_challenge.Challenge) ... ok
+test_reject (validation.test_challenge.Challenge) ... ok
+test_tangent (validation.test_challenge.Challenge) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.836s
+
+OK
+PASS 345 pairs 15 greedy interval nested, rational witness feasible
+PASS 12 pairs 66 greedy interval nested, rational witness feasible
+PASS 13 pairs 78 greedy interval nested, rational witness feasible
+PASS 100 pairs 4950 greedy interval nested, rational witness feasible
+PASS prefix pairs 60378 greedy interval nested, rational witness feasible
+PASS 204 direct-radius vs inverse-radius intervals

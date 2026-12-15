@@ -1,0 +1,7 @@
+4 3 0 {'split': 2652, 'depth': 19, 'outside': 122, 'prefix': 4, 'size': 62, 'total': 2441, 'add': 24}
+4 4 0 {'split': 2585, 'depth': 17, 'outside': 99, 'prefix': 16, 'size': 258, 'total': 2213}
+4 4 1 {'split': 550, 'depth': 15, 'size': 33, 'prefix': 2, 'outside': 68, 'total': 448}
+4 4 2 {'split': 994, 'depth': 15, 'outside': 104, 'prefix': 7, 'size': 37, 'total': 847}
+4 4 3 {'split': 22, 'depth': 7, 'outside': 11, 'size': 7, 'total': 3, 'prefix': 2}
+4 4 4 {'split': 153, 'depth': 13, 'size': 13, 'outside': 35, 'total': 106}
+4 4 5 {'split': 28, 'depth': 8, 'size': 5, 'total': 11, 'outside': 13}

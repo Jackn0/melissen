@@ -1,0 +1,8 @@
+phi0 [0.010832977936952926,0.01083297793696203]
+v=1/2 factored lower estimate [0.019531973376782252,0.05195289523569757]
+branch 0 rate 0 {'split': 668, 'depth': 18, 'corner': 8, 'slope': 529, 'pure': 71, 'outside': 61}
+branch 0 rate 1 {'split': 1427, 'depth': 16, 'slope': 1017, 'pure': 218, 'outside': 193}
+branch 1 rate 0 {'split': 241, 'depth': 12, 'outside': 45, 'pure': 66, 'slope': 131}
+branch 1 rate 1 {'split': 571, 'depth': 15, 'outside': 103, 'pure': 146, 'slope': 323}
+branch 2 rate 0 {'split': 342, 'depth': 18, 'corner': 9, 'slope': 334}
+branch 2 rate 1 {'split': 362, 'depth': 14, 'slope': 362, 'corner': 1}

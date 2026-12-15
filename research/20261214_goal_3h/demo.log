@@ -1,0 +1,10 @@
+Greedy candidate   N=40   area=4.270615896695293228152993594125938612085   coverage=0.8551928393441009752162596635298804263955
+Construction and numeric formatting took 0.003250 s
+Scope relies on local research proofs, pending review.
+Ideal greedy prefixes 1..40 covered by R36_NINTH.md
+Optimal coverage lies in ['0.8551928393441009752162596635298804263955496', '0.8551928393441009752162596635298804263955497']
+Ideal greedy coverage gap is at most 0
+demo/layout.json   demo/layout.svg
+Verification took 0.007176 s   demo/certificate.json
+Greedy area bounds: ['4.270615896695293228152993594125938612084866', '4.270615896695293228152993594125938612084867']
+Rational witness coverage gap is at most 1.710808153820154830311313897453183103213122E-37

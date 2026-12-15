@@ -1,0 +1,170 @@
+{
+  "schema": "triangle-greedy-v1",
+  "input": {
+    "sides": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "n": 6,
+  "digits": 40,
+  "working_precision": 60,
+  "status": "greedy_candidate",
+  "order": "exact_radical",
+  "prefix_certificate": {
+    "criterion": "g_k/R >= 1/8",
+    "criterion_holds": true,
+    "through_n": 6,
+    "comparison": "exact_real_algebraic",
+    "proof": "apex/EIGHTH.md",
+    "sixth": {
+      "criterion": "g_k/R >= 1/6",
+      "criterion_holds": true,
+      "through_n": 6,
+      "proof": "apex/SIXTH.md"
+    },
+    "fifth": {
+      "criterion": "g_k/R >= 1/5",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "search/TFIFTH.md"
+    },
+    "quarter": {
+      "criterion": "g_k/R >= 1/4",
+      "criterion_holds": false,
+      "through_n": 4,
+      "proof": "endcap/QUARTER.md"
+    },
+    "chain": {
+      "criterion": "g_k/R >= 12/25",
+      "criterion_holds": false,
+      "through_n": 2,
+      "proof": "chain/CHAINS.md"
+    },
+    "width": {
+      "criterion": "g_k/R >= H/(H+sqrt(3)*R), H = minimum altitude",
+      "criterion_holds": false,
+      "through_n": 1,
+      "proof": "theory/PREFIX.md"
+    },
+    "scope": "Ideal greedy prefix only. Failure is inconclusive. Rounded coordinates and shrunken witnesses are not asserted optimal."
+  },
+  "optimality_proof": {
+    "through_n": 6,
+    "covers_requested_n": true,
+    "proof": "atlas/THIRTEEN.md",
+    "atlas_through": 13,
+    "atlas_proof": "atlas/THIRTEEN.md",
+    "scope": "Ideal greedy disks only. Coverage outside these sufficient conditions is undetermined."
+  },
+  "coverage_bounds": {
+    "optimal_coverage": [
+      "0.8116647425211539389004700436578064441933216",
+      "0.8116647425211539389004700436578064441933217"
+    ],
+    "ideal_greedy_coverage": [
+      "0.8116647425211539389004700436578064441933216",
+      "0.8116647425211539389004700436578064441933217"
+    ],
+    "ideal_greedy_gap_upper": "0",
+    "odd_upper": "0.9091180544375773828117907463030365348539613",
+    "power_upper": "0.9697077167351331919472522929690104024261491",
+    "wall_upper": "0.9216979707263031187553984308048053851287570",
+    "proofs": [
+      "theory/ODD.md",
+      "profile/PHYSICAL.md",
+      "radial/WALL.md"
+    ],
+    "units": "Fractions of triangle area. Gaps are additive upper bounds."
+  },
+  "metric": "sum_of_disk_areas",
+  "coordinates": "A=(0,0), B=(c,0), C_y>0; a=BC, b=CA, c=AB",
+  "vertices": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "5",
+      "0"
+    ],
+    [
+      "3.2",
+      "2.4"
+    ]
+  ],
+  "boundary_ids": "-1=BC, -2=CA, -3=AB; disks numbered from 0",
+  "triangle_area": "6",
+  "sum_r2": "1.550165470867825625828109841198099726083",
+  "total_area": "4.869988455126923633402820261946838665160",
+  "coverage": "0.8116647425211539389004700436578064441933",
+  "disks": [
+    {
+      "id": 0,
+      "x": "3.0",
+      "y": "1.0",
+      "r": "1",
+      "contacts": [
+        -3,
+        -2,
+        -1
+      ]
+    },
+    {
+      "id": 1,
+      "x": "1.55848155988774711200073763704485431085362991",
+      "y": "0.519493853295915704000245879014951436951209969",
+      "r": "0.5194938532959157040002458790149514369512",
+      "contacts": [
+        -3,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "x": "4.23606797749978969640917366873127623544061836",
+      "y": "0.381966011250105151795413165634361882279690820",
+      "r": "0.3819660112501051517954131656343618822797",
+      "contacts": [
+        -3,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "x": "0.809621590836715162668469779442977204308873106",
+      "y": "0.269873863612238387556156593147659068102957702",
+      "r": "0.2698738636122383875561565931476590681030",
+      "contacts": [
+        -3,
+        -2,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "x": "1.83508893593264826720044258222691258651217794",
+      "y": "1.15701085237043453039756579775198077418302131",
+      "r": "0.1754446796632413360022129111345629325609",
+      "contacts": [
+        -2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "x": "2.16227766016837933199889354443271853371955514",
+      "y": "0.175444679663241336002212911134562932560889721",
+      "r": "0.1754446796632413360022129111345629325609",
+      "contacts": [
+        -3,
+        0,
+        1
+      ]
+    }
+  ]
+}

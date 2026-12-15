@@ -1,0 +1,10 @@
+Hessian, affine majorant and one-dimensional minorant passed.
+2 finite-radius gap derivative passed.
+3 finite-radius gap derivative passed.
+Sealed-strip excess identity passed, including correction.
+Descartes reflection, thresholds [24, 25, 28, 33, 36, 40, 49, 52, 57, 60, 64, 72, 73, 76, 81, 84, 88, 96, 97, 100, 105, 108, 112, 121, 124, 128]
+arc_small28 38291 18
+arc_convex128 38291 99
+arc_large 4 checks 220183 accepted leaves
+strip_mix 104 checks 4124562 accepted leaves
+PASS

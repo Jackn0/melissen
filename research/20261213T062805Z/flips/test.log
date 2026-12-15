@@ -1,0 +1,10 @@
+ok 1/32 calls 1257 pass 45 out 584 depth 15 0.00
+ok 2/32 calls 15904 pass 3856 out 4097 depth 33 0.03
+ok 3/32 calls 185643 pass 66674 out 26149 depth 40 0.42
+ok 4/32 calls 1122870 pass 476207 out 85230 depth 41 2.71
+ok 5/32 calls 2578545 pass 1133764 out 155511 depth 41 6.36
+ok 6/32 calls 4062628 pass 1797732 out 233585 depth 41 10.09
+ok 7/32 calls 5353043 pass 2367313 out 309212 depth 41 13.32
+ok 8/32 calls 6370614 pass 2806758 out 378553 depth 41 15.82
+ok 9/32 calls 7207973 pass 3140829 out 463162 depth 41 17.79
+ok 10/32 calls 7950618 pass 3425110 out 550204 depth 41 19.52

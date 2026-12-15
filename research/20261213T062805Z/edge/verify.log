@@ -1,0 +1,4 @@
+pi [3.141592653589761,3.1415926535898215] phi_0 [0.010832977936952926,0.010832977936962473]
+wall 0 {'split': 137, 'positive': 74, 'value': 42, 'negative': 22}
+wall 1 {'split': 432, 'negative': 89, 'value': 224, 'positive': 120}
+triangle {'split': 340, 'depth': 18, 'slope0': 85, 'exterior': 19, 'slope1': 236, 'corner1': 1}

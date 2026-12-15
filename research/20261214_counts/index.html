@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三角形圆填充 · 圆数判据</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f0;color:#183839;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.65;font-variant-numeric:tabular-nums}
+main{max-width:1000px;padding:29px 28px 48px;margin:auto}
+header,.spread,.presets,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:17px;border-bottom:1px solid #d6ded5;font-size:13px;letter-spacing:.08em;font-weight:600}
+header span:last-child{font-weight:400;color:#526665}
+h1{font-size:clamp(26px,4.4vw,40px);letter-spacing:-.02em;margin:24px 0 4px;line-height:1.4}
+p{margin:4px 0;color:#506261}
+h2{margin:0;font-size:17px;font-weight:600}
+.inputs,.answers,.more{display:grid;gap:16px}
+.inputs{grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0 12px}
+label{font-size:13px;font-weight:500;color:#3d5755}
+input{width:100%;border:1px solid #c3d0ca;background:white;padding:10px 13px;font-size:21px;line-height:26px;margin-top:5px;border-radius:9px;color:inherit}
+button{cursor:pointer;background:none;border-radius:20px;padding:5px 15px;border:1px solid #c5d2cb;color:#284943;font:inherit;font-size:13px}
+input:focus-visible,button:focus-visible{outline:3px solid #4a9c9280}
+button:hover{background:#e3eee7}
+.presets{justify-content:flex-start;flex-wrap:wrap;gap:8px}
+.answers{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}
+article,section{border-radius:16px;padding:20px 23px}
+article{background:#164d4c;color:#effffa}
+article p{color:#d5eae6;font-size:14px}
+article+article{background:#e8ebdf;color:#25433e}
+article+article p{color:#475f53}
+strong{line-height:1.45;display:block;font-size:clamp(31px,5vw,48px);margin:8px 0 5px;overflow-wrap:anywhere;letter-spacing:-.01em}
+strong:before{content:"N ≤ ";font-size:.58em;opacity:.79;letter-spacing:0}
+small,.desc{font-size:13px;color:#586b67}
+.more{margin-top:16px;grid-template-columns:1.18fr 1fr}
+section{min-width:0;background:#fff;border:1px solid #dde4dc}
+#fig{display:flex;align-items:center;justify-content:center;min-height:185px;text-align:center}
+#fig svg{max-height:220px;width:100%}
+table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{text-align:right;font-size:14px;padding:5px 2px;font-weight:400;word-break:break-word;width:32%}
+td:first-child,th:first-child{text-align:left;width:36%}
+th{color:#4a615d;font-size:13px;border-bottom:1px solid #d8e0d9}
+tfoot td{border-top:1px solid #d8e0d9;font-weight:650;color:#155351}
+.legend{font-size:13px;color:#405756;justify-content:flex-start;flex-wrap:wrap;margin-top:11px}
+.legend span:before{content:"";display:inline-block;vertical-align:middle;width:10px;height:10px;margin-right:5px;border-radius:100%;background:var(--co)}
+aside{background:#f1e7d6;color:#6f481a;margin-top:16px;border-radius:10px;padding:12px 18px;font-size:14px}
+details{padding:13px 1px;border-bottom:1px solid #d3dcd3;margin-top:8px}
+summary{cursor:pointer;font-weight:550}
+details p{padding:5px 10px;font-size:14px}
+#err{color:#9b321f}
+[hidden]{display:none!important}
+@media(max-width:720px){main{padding:17px 14px}header{letter-spacing:0}header span:last-child{font-size:11px}.inputs{gap:9px}.answers,.more{grid-template-columns:1fr;gap:12px}article,section{padding:16px 17px}input{padding:9px;font-size:18px}#fig{min-height:110px}.presets{gap:6px}button{padding:4px 10px}h2{font-size:16px}strong{font-size:37px}}
+</style>
+<main>
+<header><span>三角形圆填充研究</span><span>离线计算 · 边长可等比缩放</span></header>
+<h1>给定三边，能保证到第几个圆？</h1>
+<p>输入正整数、小数或分数。按前期研究稿计算，两个范围都包含上限。</p>
+<div class="inputs">
+<label>边长 a<input id="a" value="1" maxlength="80" autocomplete="off"></label>
+<label>边长 b<input id="b" value="10" maxlength="80" autocomplete="off"></label>
+<label>边长 c<input id="c" value="10" maxlength="80" autocomplete="off"></label>
+</div>
+<div class="presets">
+<button data-s="1 1 1">等边</button><button data-s="3 4 5">3 · 4 · 5</button>
+<button data-s="32 33 33">32 · 33 · 33</button><button data-s="1 10 10">1 · 10 · 10</button>
+<button data-s="1 100 100">1 · 100 · 100</button></div>
+<p id="err" role="alert"></p>
+<div id="output">
+<div class="answers" aria-live="polite">
+<article><h2>贪心构造可保证全局最优</h2><strong id="greedy"></strong><p id="source"></p></article>
+<article><h2>理论精确算法的半径判据</h2><strong id="theory"></strong><p>按 R/160 计数。算法允许非贪心布局，模板规模上界高达 10<sup>600</sup>，实际无法穷举。</p></article>
+</div>
+<div class="more">
+<section><h2>半径至少为 R/9 的贪心圆</h2><div class="legend"><span style="--co:#146462">内切圆</span><span style="--co:#68b4aa">沿角平分线</span><span style="--co:#e5a650">两侧空隙</span></div>
+<div id="fig"></div><p id="figcap" class="desc"></p></section>
+<section><h2>各区域达标圆数</h2>
+<table><thead><tr><th>区域</th><th>≥ R/9</th><th>≥ R/160</th></tr></thead>
+<tbody id="counts"></tbody><tfoot id="total"></tfoot></table>
+<small>R 是原三角形的内切半径。角 A、B、C 分别正对边 a、b、c。</small></section>
+</div>
+<aside>这些是现有研究稿给出的充分条件，尚待外部独立审查。超过上限只说明判据失效，不能据此断定贪心会失败。此页不求解大规模非贪心最优布局。</aside>
+<details><summary>计数原理与精度</summary>
+<p>先计入一个内切圆。对每个顶角，沿角平分线逐个放入与两边相切的圆，半径按固定比例 q 递减。每一步又形成两个对称的贴边空隙。</p>
+<p>在 R/9 这列，每个贴边空隙最多只会有一个达标圆。另一列还要继续算更小的圆，利用相切圆曲率递推，每侧仅需考察 104 个可能的位置。各位置沿角链等比缩放，可以成批计数。</p>
+<p>计算使用大整数区间，临界等号用代数符号比较。示意图和计数分开，示意图使用浮点数。边长输入按准确的有理数解释，每边最多 80 个字符。</p>
+</details>
+</div>
+</main>
+<script id="math">
+"use strict";
+function fraction(s) {
+  const a=s.trim();
+  if (/^\d+\/\d+$/.test(a)){
+    let [p,q]=a.split('/').map(BigInt);
+    if(p>0n && q>0n) return [p,q];
+  }else if(/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(a)){
+    let [p,d=""]=a.split(".");
+    let n=BigInt(p+d);
+    if(n>0n)return [n,10n**BigInt(d.length)];
+  }
+  throw Error("请填写三条正边长，例如 3、0.5 或 1/2。");
+}
+function integerSides(raw) {
+  const f=raw.map(fraction);
+  const den=f.reduce((x,a)=>x*a[1],1n);
+  const s=f.map(([n,d])=>n*(den/d));
+  if(s.some(x=>2n*x>=s[0]+s[1]+s[2]))throw Error("任意两边之和都必须大于第三边。");
+  return s;
+}
+const polys=[];
+function enumerate(a,b,c,s){
+  let d=a.map((v,i)=>v+b[i]+c[i]+2n*s[i]);
+  if(d[0]+d[1]+d[2]>=160n)return;
+  polys.push(d);
+  for(const [u,v] of [[a,b],[b,c],[c,a]])enumerate(u,v,d,s.map((r,i)=>r+u[i]+v[i]));
+}
+enumerate([0n,0n,0n],[1n,0n,0n],[0n,0n,1n],[0n,1n,0n]);
+if(polys.length!==104)throw Error("曲率表校验失败");
+const axis=[0n,0n,1n];
+// y = z^2 = (Q+P-2 sqrt(PQ))/(Q-P). Test K y^k >= A y + B z + C.
+function exact(P,Q,K,[A,B,C],k) {
+  const R=P*Q,d=Q-P,t=Q+P;
+  const product=([a,b],[c,e])=>[a*c+b*e*R,a*e+b*c];
+  const nn=([a,b])=> b>=0n ? a>=0n||b*b*R>=a*a : a>=0n&&a*a>=b*b*R;
+  let v=[1n,0n];
+  for(let i=0n;i<k;i++)v=product(v,[t,-2n]);
+  const m=d**(k-1n),w=[K*v[0]-(A*t+C*d)*m,K*v[1]+2n*A*m];
+  if(!nn(w))return false;
+  if(B===0n)return true;
+  let [a,b]=product(w,w),p=B*B*m*m*d;
+  return nn([a-p*t,b+2n*p]);
+}
+function corner(a,b,c){
+  const P=(a+b-c)*(a+c-b),Q=4n*b*c;
+  for(let bits=BigInt(Q.toString(2).length+80);;bits*=2n){
+    const D=1n<<bits,T=D*D;
+    let l=0n,h=D;
+    while(h-l>1n){
+      const m=(h+l)>>1n,u=m*m;
+      if((T-u)**2n*Q>=(T+u)**2n*P)l=m;else h=m;
+    }
+    const mul=([a,b],[c,d])=>[(a*c)>>bits,(b*d+D-1n)>>bits];
+    const [lo,hi]=mul([l,h],[l,h]);
+    const power=[];
+    let e=[lo,hi],k=1n;
+    while(160n*e[1]>=D){
+      power.push([e,k]);const next=mul(e,e);
+      if(next[1]>=e[1])break;
+      e=next;k*=2n;
+    }
+    if(160n*e[1]>=D)continue;
+    let retry=false;
+    function count(K,p){
+      const [A,B,C]=p, L=A*lo+B*l+C*D,U=A*hi+B*h+C*D;
+      let x=[D,D],n=0n;
+      for(let i=power.length-1;i>=0;i--){
+        const [f,j]=power[i],v=mul(x,f);
+        if(K*v[1]<L)continue;
+        if(K*v[0]<U){
+          if(n+j>8n){retry=true;return 0n}
+          if(!exact(P,Q,K,p,n+j))continue;
+        }
+        x=v;n+=j;
+      }
+      return n;
+    }
+    const main=count(9n,axis), side=count(9n,polys[0]);
+    let total=count(160n,axis);
+    for(const p of polys)total+=2n*count(160n,p);
+    if(!retry)return {main,side,nine:main+2n*side,full:total};
+  }
+}
+function solve(raw) {
+  const s=integerSides(raw);
+  const rows=s.map((a,i)=>corner(a,s[(i+1)%3],s[(i+2)%3]));
+  const nine=rows.reduce((x,r)=>x+r.nine,1n);
+  const full=rows.reduce((x,r)=>x+r.full,1n);
+  return {s,rows,nine,full,greedy:nine<13n?13n:nine};
+}
+</script>
+<script>
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US');
+const inputs=['a','b','c'].map(el);
+function draw({s,rows,nine}){
+  const fig=el("fig");
+  el("figcap").textContent="按 R/9 判据计入 "+fmt(nine)+" 个圆。"+(nine<13n?"其余保证来自独立的 13 圆结论。":"");
+  if(nine>1400n){fig.textContent="圆数较多，已省略绘图。";return}
+  const order=[0,1,2].sort((i,j)=>Number(s[i])-Number(s[j]));
+  const [a,b,c]=order.map(i=>Number(s[i])/Number(s[order[2]]));
+  const p=(a+b+c)/2;
+  let x=(b*b+1-a*a)/2,H=2*Math.sqrt(p*(p-a)*(p-b)*(p-c));
+  if(!(H>=0.012)){fig.textContent="三角形太扁，已省略绘图。";return}
+  const R=H/(2*p),V=[[0,0],[1,0],[x,H]],I=[(b+c*x)/(2*p),R];
+  const part=['<svg role="img" aria-label="三角形中半径达标的贪心圆" viewBox="-0.025 -0.025 1.05 '+(H+.05)+'">'];
+  part.push('<path d="M0 '+H+'H1L'+x+' 0Z" fill="#f5f7f2" stroke="#163d3a" stroke-width="0.003"/>');
+  function disk(xx,y,r,color){
+    part.push('<circle cx="'+xx+'" cy="'+(H-y)+'" r="'+r+'" fill="'+color+'"/>');
+  }
+  disk(I[0],I[1],R,"#146462");
+  for(let i=0;i<3;i++){
+    const [X,Y]=V[i],row=rows[order[i]];
+    const sin=R/Math.hypot(I[0]-X,I[1]-Y),q=(1-sin)/(1+sin);
+    for(let j=1;j<=Number(row.main);j++){
+      const ratio=q**j,rr=R*ratio;
+      disk(X+(I[0]-X)*ratio,Y+(I[1]-Y)*ratio,rr,"#68b4aa");
+      if(j>Number(row.side))continue;
+      for(let k=0;k<3;k++)if(k!==i){
+        const dx=V[k][0]-X,dy=V[k][1]-Y,length=Math.hypot(dx,dy);
+        const ux=dx/length,uy=dy/length;
+        const along=(I[0]-X)*ux+(I[1]-Y)*uy;
+        const r=rr/(1+Math.sqrt(q))**2;
+        const t=along*q**(j-.5);
+        disk(X+ux*t+(I[0]-X-ux*along)*r/R,Y+uy*t+(I[1]-Y-uy*along)*r/R,r,"#e5a650");
+      }
+    }
+  }
+  fig.innerHTML=part.join("")+"</svg>";
+}
+function update(){
+  try{
+    const r=solve(inputs.map(x=>x.value));
+    el("greedy").textContent=fmt(r.greedy);
+    el("theory").textContent=fmt(r.full);
+    el("source").textContent=r.nine<13n?
+      "R/9 判据覆盖 "+fmt(r.nine)+" 个圆。通用于所有三角形的 13 圆结论给出了更高保证。":
+      "前 "+fmt(r.nine)+" 个圆的半径都达到 R/9。可以依次放入当前最大的圆。";
+    function tr(name,v,w){return "<tr><td>"+name+"</td><td>"+fmt(v)+"</td><td>"+fmt(w)+"</td></tr>"}
+    el("counts").innerHTML=tr("内切圆",1n,1n)+r.rows.map((row,i)=>tr("角 "+"ABC"[i],row.nine,row.full)).join("");
+    el("total").innerHTML=tr("达标合计",r.nine,r.full);
+    draw(r);el("err").textContent="";el("output").hidden=false;
+  }catch(e){el("output").hidden=true;el("err").textContent=e.message}
+}
+for(const i of inputs)i.addEventListener("input",update);
+for(const b of document.querySelectorAll("button"))b.addEventListener("click",()=>{b.dataset.s.split(" ").forEach((x,i)=>inputs[i].value=x);update()});
+update();
+</script>
+</html>

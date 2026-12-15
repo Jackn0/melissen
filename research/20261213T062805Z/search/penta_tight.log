@@ -1,0 +1,10 @@
+ok u*1024<=2 nodes 271 valid 126 skipped 10 events 104379 depth 8
+ok u*1024<=4 nodes 542 valid 252 skipped 20 events 207218 depth 8
+ok u*1024<=8 nodes 811 valid 377 skipped 30 events 308590 depth 8
+ok u*1024<=16 nodes 1078 valid 501 skipped 40 events 407058 depth 8
+ok u*1024<=32 nodes 1345 valid 625 skipped 50 events 503776 depth 8
+ok u*1024<=64 nodes 1798 valid 841 skipped 61 events 694264 depth 9
+ok u*1024<=128 nodes 4881 valid 2369 skipped 75 events 2270885 depth 17
+ok u*1024<=256 nodes 5584 valid 2711 skipped 85 events 2564894 depth 17
+ok u*1024<=512 nodes 6695 valid 3257 skipped 95 events 3009828 depth 17
+ok u*1024<=1024 nodes 8524 valid 4075 skipped 192 events 3655943 depth 17

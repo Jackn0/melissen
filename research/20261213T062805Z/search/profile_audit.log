@@ -1,0 +1,5 @@
+PASS centered Taylor subintervals 235
+integral, floor 10^14 185432276393334 185432276393334
+beta times integral, floor 10^14 100504293805187 100504293805187
+initial-term direct moments margin, floor 10^14 8551705750780
+initial n<=3 by 100 intervals in sqrt(q)
